@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-01",
+ "proverb": {
+  "id": 554,
+  "dialect": "adyghe",
+  "circassian": "Бланэм илъэгъуи иубыти зыхъурэп",
+  "latin": "Blanem ilheghwi iubıti zıkhurep",
+  "english": "To see the deer and to catch it are not the same thing.",
+  "arabic": "رؤية الغزال وصيده ليسا شيئًا واحدًا.",
+  "theme": "Wisdom & knowledge",
+  "source": "أمثال شركسية / Адыгэ Гушыӏэжъыхэр, International Circassian Club (adiga.org), 2008 (PDF supplied by MA)",
+  "other_dialect_form": ""
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Бланэм",
+    "en": "the deer",
+    "ar": "الغزال",
+    "note_en": "Noun бланэ 'deer' with the oblique-case suffix -м.",
+    "note_ar": "الاسم «бланэ» (الغزال) مع لاحقة الحالة المائلة -м.",
+    "unsure": false
+   },
+   {
+    "cyr": "илъэгъуи",
+    "en": "seeing it",
+    "ar": "رؤيته",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "иубыти",
+    "en": "and catching it",
+    "ar": "وصيده",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "зыхъурэп",
+    "en": "is not the same",
+    "ar": "ليس شيئًا واحدًا",
+    "note_en": "Negative present-tense verb built on хъун 'to become', with зы 'one' and the negative suffix -п.",
+    "note_ar": "فعل منفي في الحاضر من «хъун» (يصبح) مع «зы» (واحد) ولاحقة النفي -п.",
+    "unsure": false
+   }
+  ],
+  "meaning_en": "Seeing the prize is not the same as winning it. Wishing or spotting an opportunity is one thing, and achieving it takes effort and skill.",
+  "meaning_ar": "رؤية الغنيمة ليست كامتلاكها. أن ترى الفرصة شيء، وأن تنالها يحتاج إلى جهد ومهارة.",
+  "caption": "Бланэм илъэгъуи иубыти зыхъурэп\n\nTo see the deer and to catch it are not the same thing. Spotting a chance is easy; seizing it takes patience and skill.\n\nБланэм илъэгъуи иубыти зыхъурэп\n\nرؤية الغزال وصيده ليسا شيئًا واحدًا. أن ترى الفرصة سهل، أما اقتناصها فيحتاج إلى صبر ومهارة.\n\nA Circassian proverb every day.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "CircassianProverbs",
+   "Proverbs",
+   "Wisdom",
+   "Caucasus",
+   "AdygeKhabze",
+   "الشركس",
+   "أمثال_شركسية",
+   "حكمة",
+   "الأديغة",
+   "القوقاز"
+  ],
+  "design": {
+   "bg": "#232A63",
+   "bg2": "#0C0E2C",
+   "ink": "#EDEBFF",
+   "accent": "#9DBBFF",
+   "muted": "#B4B3D6",
+   "layout": "split",
+   "font": "display",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"270\" cy=\"120\" r=\"70\" fill=\"currentColor\" fill-opacity=\"0.12\"/><g fill=\"currentColor\"><ellipse cx=\"190\" cy=\"250\" rx=\"85\" ry=\"42\"/><polygon points=\"250,225 285,150 315,160 285,255\"/><ellipse cx=\"312\" cy=\"150\" rx=\"30\" ry=\"18\" transform=\"rotate(-25 312 150)\"/><polygon points=\"105,235 90,215 112,225\"/></g><g stroke=\"currentColor\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"140\" y1=\"282\" x2=\"132\" y2=\"345\"/><line x1=\"165\" y1=\"288\" x2=\"168\" y2=\"345\"/><line x1=\"225\" y1=\"288\" x2=\"222\" y2=\"345\"/><line x1=\"250\" y1=\"280\" x2=\"262\" y2=\"345\"/></g><g stroke=\"currentColor\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"><polyline points=\"302,135 296,95 280,70\"/><polyline points=\"296,95 310,72\"/><polyline points=\"296,112 276,98\"/><polyline points=\"318,135 330,98 350,78\"/><polyline points=\"330,98 318,76\"/><polyline points=\"328,114 350,108\"/></g><line x1=\"40\" y1=\"350\" x2=\"360\" y2=\"350\" stroke=\"currentColor\" stroke-width=\"3\" stroke-opacity=\"0.5\"/><g fill=\"currentColor\" fill-opacity=\"0.35\"><polygon points=\"50,350 70,290 90,350\"/><polygon points=\"80,350 105,270 130,350\"/><polygon points=\"320,350 340,300 360,350\"/></g></svg>",
+   "angle": 165,
+   "style": "indigo"
+  }
+ },
+ "caption": "Бланэм илъэгъуи иубыти зыхъурэп\n\nرؤية الغزال وصيده ليسا شيئًا واحدًا.\nTo see the deer and to catch it are not the same thing.\n\nБланэм илъэгъуи иубыти зыхъурэп\n\nTo see the deer and to catch it are not the same thing. Spotting a chance is easy; seizing it takes patience and skill.\n\nБланэм илъэгъуи иубыти зыхъурэп\n\nرؤية الغزال وصيده ليسا شيئًا واحدًا. أن ترى الفرصة سهل، أما اقتناصها فيحتاج إلى صبر ومهارة.\n\nA Circassian proverb every day.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#Circassian #Adyghe #CircassianProverbs #Proverbs #Wisdom #Caucasus #AdygeKhabze #الشركس #أمثال_شركسية #حكمة #الأديغة #القوقاز",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
