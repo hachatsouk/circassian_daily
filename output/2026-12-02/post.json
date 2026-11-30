@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-02",
+ "proverb": {
+  "id": 1008,
+  "dialect": "adyghe",
+  "circassian": "ЛӀыр зыгъэлӀырэр шъуз",
+  "latin": "L'ır zıghel'ırer shhuz",
+  "english": "It is the woman who makes a man a man.",
+  "arabic": "المرأة هي التي تجعل الرجل رجلًا.",
+  "theme": "Family",
+  "source": "Çerkes Atasözleri [Адыгэ ГущыӀэжъхэр-Псалъэжьхэр], e-book, Adana, 2023, ISBN 978-605-65691-2-8 (PDF supplied by MA)",
+  "other_dialect_form": ""
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "ЛӀыр",
+    "en": "the man",
+    "ar": "الرجل",
+    "note_en": "Noun лӀы 'man' with the absolutive suffix -р.",
+    "note_ar": "الاسم лӀы «رجل» مع لاحقة الحالة المطلقة -р.",
+    "unsure": false
+   },
+   {
+    "cyr": "зыгъэлӀырэр",
+    "en": "the one who makes a man",
+    "ar": "التي تجعله رجلًا",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "шъуз",
+    "en": "the woman",
+    "ar": "المرأة",
+    "note_en": "Noun root meaning 'woman'; it stands as the predicate.",
+    "note_ar": "اسم جذره يعني «امرأة»؛ ويأتي هنا خبرًا.",
+    "unsure": false
+   }
+  ],
+  "meaning_en": "A man's character and standing are shaped by the woman beside him, whether mother, wife or sister. The proverb honours the quiet influence of women on the family and on a man's worth.",
+  "meaning_ar": "تتشكل شخصية الرجل ومكانته بالمرأة التي إلى جانبه، أمًّا كانت أو زوجة أو أختًا. ويكرّم المثل أثر المرأة الهادئ في الأسرة وفي قيمة الرجل.",
+  "caption": "ЛӀыр зыгъэлӀырэр шъуз\nIt is the woman who makes a man a man.\nA Circassian proverb on the role of women in the family.\n\nЛӀыр зыгъэлӀырэр шъуз\nالمرأة هي التي تجعل الرجل رجلًا.\nمثل شركسي عن مكانة المرأة ودورها في الأسرة.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "CircassianProverbs",
+   "Proverb",
+   "Family",
+   "Wisdom",
+   "Caucasus",
+   "Adygea",
+   "شركسي",
+   "أمثال_شركسية",
+   "حكمة",
+   "الأسرة"
+  ],
+  "design": {
+   "bg": "#F4ECD8",
+   "bg2": "#E6D7B8",
+   "ink": "#2B2118",
+   "accent": "#9C2F1F",
+   "muted": "#6B5B4A",
+   "layout": "framed",
+   "font": "serif",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"currentColor\" stroke=\"currentColor\"><polygon points=\"60,190 200,80 340,190\" fill-opacity=\"0.25\" stroke-opacity=\"0.9\" stroke-width=\"6\"/><rect x=\"90\" y=\"190\" width=\"220\" height=\"150\" fill-opacity=\"0.12\" stroke-opacity=\"0.9\" stroke-width=\"6\"/><path d=\"M170 340 L170 270 Q200 235 230 270 L230 340 Z\" fill-opacity=\"0.3\" stroke-opacity=\"0\"/><path d=\"M200 325 Q178 300 200 268 Q206 290 222 280 Q232 305 200 325 Z\" fill-opacity=\"0.95\" stroke-opacity=\"0\"/><circle cx=\"140\" cy=\"232\" r=\"14\" fill-opacity=\"0.9\" stroke-opacity=\"0\"/><path d=\"M122 300 L126 252 Q140 244 154 252 L158 300 Z\" fill-opacity=\"0.9\" stroke-opacity=\"0\"/><circle cx=\"262\" cy=\"232\" r=\"14\" fill-opacity=\"0.9\" stroke-opacity=\"0\"/><path d=\"M262 248 Q244 256 238 300 L286 300 Q280 256 262 248 Z\" fill-opacity=\"0.9\" stroke-opacity=\"0\"/><circle cx=\"200\" cy=\"150\" r=\"10\" fill-opacity=\"0.8\" stroke-opacity=\"0\"/><line x1=\"40\" y1=\"340\" x2=\"360\" y2=\"340\" stroke-opacity=\"0.9\" stroke-width=\"6\"/><polyline points=\"60,370 90,355 120,370 150,355 180,370 210,355 240,370 270,355 300,370 330,355 360,370\" fill=\"none\" stroke-opacity=\"0.6\" stroke-width=\"4\"/><polyline points=\"60,40 90,25 120,40 150,25 180,40 210,25 240,40 270,25 300,40 330,25 360,40\" fill=\"none\" stroke-opacity=\"0.6\" stroke-width=\"4\"/></g></svg>",
+   "light": true,
+   "grad": "radial",
+   "style": "parchment"
+  }
+ },
+ "caption": "ЛӀыр зыгъэлӀырэр шъуз\n\nالمرأة هي التي تجعل الرجل رجلًا.\nIt is the woman who makes a man a man.\n\nЛӀыр зыгъэлӀырэр шъуз\nIt is the woman who makes a man a man.\nA Circassian proverb on the role of women in the family.\n\nЛӀыр зыгъэлӀырэр шъуз\nالمرأة هي التي تجعل الرجل رجلًا.\nمثل شركسي عن مكانة المرأة ودورها في الأسرة.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#Circassian #Adyghe #CircassianProverbs #Proverb #Family #Wisdom #Caucasus #Adygea #شركسي #أمثال_شركسية #حكمة #الأسرة",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
