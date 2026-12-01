@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-04",
+ "proverb": {
+  "id": 329,
+  "dialect": "kabardian",
+  "circassian": "Уемызэш, умышыни лӀы ухъунщ",
+  "latin": "Wyemızesh, umıshıni l'ı ukhunsch",
+  "english": "Do not tire and do not fear, and you will become a man.",
+  "arabic": "لا تملَّ ولا تخف تصِر رجلًا.",
+  "theme": "Courage, war & peace",
+  "source": "Адыгэ псалъэжьхэр, section on counsel, upbringing and knowledge (circassian.ucoz.com)",
+  "other_dialect_form": ""
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Уемызэш",
+    "en": "do not tire",
+    "ar": "لا تملَّ",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "умышыни",
+    "en": "and do not fear",
+    "ar": "ولا تخف",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "лӀы",
+    "en": "man",
+    "ar": "رجل",
+    "note_en": "Noun meaning 'man'.",
+    "note_ar": "اسم بمعنى «رجل».",
+    "unsure": false
+   },
+   {
+    "cyr": "ухъунщ",
+    "en": "you will become",
+    "ar": "ستصبح",
+    "note_en": "Form of the verb хъун 'to become', with the second-person prefix у-.",
+    "note_ar": "صيغة من الفعل «хъун» أي «صار»، مع بادئة المخاطب «у-».",
+    "unsure": false
+   }
+  ],
+  "meaning_en": "Perseverance and fearlessness are what make a person a true man. Manhood is earned by not giving in to weariness or fear.",
+  "meaning_ar": "المثابرة وعدم الخوف هما ما يصنعان الرجل الحقيقي. فالرجولة تُنال بالصبر وبترك الخوف.",
+  "caption": "Do not tire and do not fear, and you will become a man.\nA Circassian proverb on courage and endurance.\n\nلا تملَّ ولا تخف تصِر رجلًا.\nمثل شركسي عن الشجاعة والمثابرة.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "Kabardian",
+   "CircassianProverbs",
+   "Proverb",
+   "Courage",
+   "Wisdom",
+   "Caucasus",
+   "شركسي",
+   "أمثال_شركسية",
+   "حكمة",
+   "شجاعة"
+  ],
+  "design": {
+   "bg": "#EEF5F8",
+   "bg2": "#C9DCE6",
+   "ink": "#13303F",
+   "accent": "#1F6F8B",
+   "muted": "#4E6B78",
+   "layout": "split",
+   "font": "sans",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"200\" cy=\"170\" r=\"52\" fill=\"currentColor\" fill-opacity=\"0.9\"/><circle cx=\"200\" cy=\"170\" r=\"70\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"3\"/><g stroke=\"currentColor\" stroke-opacity=\"0.6\" stroke-width=\"4\" stroke-linecap=\"round\"><line x1=\"200\" y1=\"70\" x2=\"200\" y2=\"50\"/><line x1=\"130\" y1=\"100\" x2=\"116\" y2=\"86\"/><line x1=\"270\" y1=\"100\" x2=\"284\" y2=\"86\"/><line x1=\"100\" y1=\"170\" x2=\"80\" y2=\"170\"/><line x1=\"300\" y1=\"170\" x2=\"320\" y2=\"170\"/></g><polygon points=\"0,330 90,210 150,280 220,180 300,290 340,240 400,330\" fill=\"currentColor\" fill-opacity=\"0.35\"/><polygon points=\"0,360 70,270 130,330 210,250 290,340 350,290 400,360 400,400 0,400\" fill=\"currentColor\" fill-opacity=\"0.65\"/><polygon points=\"190,250 210,250 205,215 200,200 195,215\" fill=\"currentColor\"/><line x1=\"60\" y1=\"385\" x2=\"340\" y2=\"385\" stroke=\"currentColor\" stroke-opacity=\"0.8\" stroke-width=\"3\"/></svg>",
+   "light": true,
+   "angle": 180,
+   "style": "snow"
+  }
+ },
+ "caption": "Уемызэш, умышыни лӀы ухъунщ\n\nلا تملَّ ولا تخف تصِر رجلًا.\nDo not tire and do not fear, and you will become a man.\n\nDo not tire and do not fear, and you will become a man.\nA Circassian proverb on courage and endurance.\n\nلا تملَّ ولا تخف تصِر رجلًا.\nمثل شركسي عن الشجاعة والمثابرة.\n\nKabardian dialect (East Circassian) · اللهجة القباردية (الشركسية الشرقية)\n\n#Circassian #Adyghe #Kabardian #CircassianProverbs #Proverb #Courage #Wisdom #Caucasus #شركسي #أمثال_شركسية #حكمة #شجاعة",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
