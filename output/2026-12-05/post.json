@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-05",
+ "proverb": {
+  "id": 765,
+  "dialect": "adyghe",
+  "circassian": "Сабый зимыӀэм зи имыӀэу къыщэхъу",
+  "latin": "Sabıy zimı'em zi imı'eu qıschekhu",
+  "english": "To the childless, it seems they have nothing at all.",
+  "arabic": "من لا ولد له يرى أنه لا يملك شيئًا.",
+  "theme": "Family",
+  "source": "Çerkes Atasözleri [Адыгэ ГущыӀэжъхэр-Псалъэжьхэр], e-book, Adana, 2023, ISBN 978-605-65691-2-8 (PDF supplied by MA)",
+  "other_dialect_form": "Сабий зимыӀэм имыӀэӀауэ къыщохъу"
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Сабый",
+    "en": "child",
+    "ar": "طفل",
+    "note_en": "A noun meaning 'child'.",
+    "note_ar": "اسم معناه «طفل».",
+    "unsure": false
+   },
+   {
+    "cyr": "зимыӀэм",
+    "en": "one who has none",
+    "ar": "من لا يملك",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "зи",
+    "en": "anything, a single thing",
+    "ar": "شيئًا",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "имыӀэу",
+    "en": "having nothing",
+    "ar": "دون أن يملك",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "къыщэхъу",
+    "en": "it appears, it",
+    "ar": "له",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   }
+  ],
+  "meaning_en": "A home without children can feel empty, however much else a person owns. The proverb places family and descendants above all other possessions.",
+  "meaning_ar": "ويجعل المثل الأسرة والذرية فوق كل ما سواهما من الممتلكات.",
+  "caption": "Сабый зимыӀэм зи имыӀэу къыщэхъу\n\nA Circassian proverb on family: children are the true wealth of a home.\n\nСабый зимыӀэм зи имыӀэу къыщэхъу\n«من لا ولد له يرى أنه لا يملك شيئًا.»\nمثل شركسي عن الأسرة: الأطفال هم الثروة الحقيقية للبيت.",
+  "hashtags": [
+   "CircassianProverbs",
+   "Circassian",
+   "Adyghe",
+   "Adyghe_language",
+   "Proverbs",
+   "Family",
+   "أمثال_شركسية",
+   "شركسي",
+   "الأديغة",
+   "عائلة",
+   "حكمة",
+   "Адыгэбзэ"
+  ],
+  "design": {
+   "bg": "#86202A",
+   "bg2": "#420B12",
+   "ink": "#FBEFE3",
+   "accent": "#F2C14E",
+   "muted": "#E6BDB4",
+   "layout": "left",
+   "font": "serif",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 250 C100 230 160 240 230 225 C290 212 340 190 385 150\" stroke-width=\"10\"/><path d=\"M230 225 C250 260 262 290 262 330\" stroke-width=\"6\" stroke-opacity=\"0.7\"/><path d=\"M90 238 C80 200 60 180 40 170\" stroke-width=\"5\" stroke-opacity=\"0.7\"/><path d=\"M310 200 C330 230 350 245 372 250\" stroke-width=\"5\" stroke-opacity=\"0.7\"/><path d=\"M135 232 C150 270 170 290 190 300\" stroke-width=\"4\" stroke-opacity=\"0.6\"/></g><path d=\"M105 210 C105 270 150 295 200 295 C250 295 295 270 295 210 Z\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"6\"/><ellipse cx=\"200\" cy=\"210\" rx=\"95\" ry=\"20\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"6\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-opacity=\"0.6\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M125 235 C160 250 200 252 240 245\"/><path d=\"M140 258 C170 270 210 272 250 262\"/><path d=\"M118 215 L150 225 M170 228 L215 230 M235 228 L282 215\"/></g><ellipse cx=\"200\" cy=\"212\" rx=\"60\" ry=\"10\" fill=\"currentColor\" fill-opacity=\"0.25\"/><g fill=\"currentColor\" fill-opacity=\"0.75\"><path d=\"M40 170 C28 150 40 135 58 140 C60 155 52 165 40 170 Z\"/><path d=\"M372 250 C390 245 396 230 386 218 C370 222 366 238 372 250 Z\"/><path d=\"M262 330 C246 336 240 350 250 360 C266 356 270 342 262 330 Z\" fill-opacity=\"0.5\"/></g><path d=\"M300 70 A55 55 0 1 0 345 140 A44 44 0 1 1 300 70 Z\" fill=\"currentColor\" fill-opacity=\"0.85\"/><g fill=\"currentColor\" fill-opacity=\"0.6\"><circle cx=\"70\" cy=\"70\" r=\"4\"/><circle cx=\"130\" cy=\"110\" r=\"3\"/><circle cx=\"200\" cy=\"60\" r=\"4\"/><circle cx=\"240\" cy=\"120\" r=\"3\"/><circle cx=\"40\" cy=\"120\" r=\"3\"/></g><g stroke=\"currentColor\" stroke-width=\"3\" stroke-opacity=\"0.5\" fill=\"none\"><line x1=\"60\" y1=\"370\" x2=\"340\" y2=\"370\"/><polygon points=\"200,355 212,370 200,385 188,370\"/></g></svg>",
+   "angle": 135,
+   "style": "pomegranate"
+  }
+ },
+ "caption": "Сабый зимыӀэм зи имыӀэу къыщэхъу\n\nمن لا ولد له يرى أنه لا يملك شيئًا.\nTo the childless, it seems they have nothing at all.\n\nСабый зимыӀэм зи имыӀэу къыщэхъу\n\nA Circassian proverb on family: children are the true wealth of a home.\n\nСабый зимыӀэм зи имыӀэу къыщэхъу\n«من لا ولد له يرى أنه لا يملك شيئًا.»\nمثل شركسي عن الأسرة: الأطفال هم الثروة الحقيقية للبيت.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#CircassianProverbs #Circassian #Adyghe #Adyghe_language #Proverbs #Family #أمثال_شركسية #شركسي #الأديغة #عائلة #حكمة #Адыгэбзэ",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
