@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-06",
+ "proverb": {
+  "id": 489,
+  "dialect": "adyghe",
+  "circassian": "Ныбджэгъу делэ уиӀэн нахьи пый Ӏуш уиӀэмэ нахьышӀу",
+  "latin": "Nıbjeghu déle wi'en nahi pıy 'ush wi'eme nahısh'u",
+  "english": "Better to have a wise enemy than a foolish friend.",
+  "arabic": "عدوٌّ عاقل خيرٌ من صديقٍ أحمق.",
+  "theme": "Friendship & enmity",
+  "source": "Blyagoz & Blyagoz, Русско-адыгейский разговорник (Maykop, 1990), proverb appendix, pp. 277–287 (PDF supplied by MA)",
+  "other_dialect_form": ""
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Ныбджэгъу",
+    "en": "friend, companion",
+    "ar": "صديق، رفيق",
+    "note_en": "Noun meaning 'friend'; it is the subject of the first half of the comparison.",
+    "note_ar": "اسم بمعنى «صديق»، وهو المقارَن به في النصف الأول من الحكمة.",
+    "unsure": false
+   },
+   {
+    "cyr": "делэ",
+    "en": "foolish, silly",
+    "ar": "أحمق، غبي",
+    "note_en": "Adjective meaning 'foolish'; it follows the noun it describes.",
+    "note_ar": "صفة بمعنى «أحمق»، وتأتي بعد الاسم الذي تصفه.",
+    "unsure": false
+   },
+   {
+    "cyr": "уиӀэн",
+    "en": "to have, your having",
+    "ar": "أن يكون لك",
+    "note_en": "Verb 'to have' in the infinitive form (-н) with the second-person prefix у- 'you'.",
+    "note_ar": "فعل «امتلك» بصيغة المصدر (-н) مع بادئة المخاطب у- «أنت».",
+    "unsure": false
+   },
+   {
+    "cyr": "нахьи",
+    "en": "than",
+    "ar": "من (للمقارنة)",
+    "note_en": "Particle 'than' that introduces the item being compared against.",
+    "note_ar": "أداة تعني «من» في المقارنة، وتُدخل الطرف المقارَن به.",
+    "unsure": false
+   },
+   {
+    "cyr": "пый",
+    "en": "enemy, foe",
+    "ar": "عدو",
+    "note_en": "Noun meaning 'enemy'.",
+    "note_ar": "اسم بمعنى «عدو».",
+    "unsure": false
+   },
+   {
+    "cyr": "Ӏуш",
+    "en": "wise, clever",
+    "ar": "عاقل، حكيم",
+    "note_en": "Adjective meaning 'wise' or 'clever'; it follows the noun it describes.",
+    "note_ar": "صفة بمعنى «عاقل» أو «حكيم»، وتأتي بعد الاسم الذي تصفه.",
+    "unsure": false
+   },
+   {
+    "cyr": "уиӀэмэ",
+    "en": "if you have",
+    "ar": "إن كان لك",
+    "note_en": "Verb 'to have' in the conditional form (-мэ) with the second-person prefix у- 'you'.",
+    "note_ar": "فعل «امتلك» بصيغة الشرط (-мэ) مع بادئة المخاطب у- «أنت».",
+    "unsure": false
+   },
+   {
+    "cyr": "нахьышӀу",
+    "en": "better",
+    "ar": "أفضل",
+    "note_en": "Comparative of шӀу 'good', formed with the comparative element нахьы-.",
+    "note_ar": "صيغة تفضيل من шӀу «جيد»، مكوّنة بعنصر المقارنة нахьы-.",
+    "unsure": false
+   }
+  ],
+  "meaning_en": "A wise opponent is worth more than a foolish friend. Good judgment matters more in a companion than warm feeling alone.",
+  "meaning_ar": "العدو العاقل أفضل من الصديق الأحمق. فالحكمة في الرفيق أهم من الود وحده.",
+  "caption": "Better to have a wise enemy than a foolish friend. 🗡️\nA Circassian proverb on friendship, enmity and sound judgment.\n\nعدوٌّ عاقل خيرٌ من صديقٍ أحمق.\nحكمة شركسية عن الصداقة والعداوة وأهمية العقل.",
+  "hashtags": [
+   "CircassianProverbs",
+   "Adyghe",
+   "Circassian",
+   "Adyga",
+   "ProverbOfTheDay",
+   "Wisdom",
+   "Friendship",
+   "الشركس",
+   "الأديغة",
+   "أمثال_شركسية",
+   "حكمة",
+   "الصداقة"
+  ],
+  "design": {
+   "bg": "#E3E8CF",
+   "bg2": "#C3CDA2",
+   "ink": "#26301A",
+   "accent": "#55692A",
+   "muted": "#5E6650",
+   "layout": "left",
+   "font": "serif",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-linecap=\"round\" fill=\"none\"><line x1=\"120\" y1=\"80\" x2=\"245\" y2=\"238\" stroke-width=\"9\"/><line x1=\"280\" y1=\"80\" x2=\"155\" y2=\"238\" stroke-width=\"9\"/><line x1=\"245\" y1=\"238\" x2=\"290\" y2=\"295\" stroke-width=\"12\"/><line x1=\"155\" y1=\"238\" x2=\"110\" y2=\"295\" stroke-width=\"12\"/><line x1=\"222\" y1=\"256\" x2=\"268\" y2=\"220\" stroke-width=\"8\"/><line x1=\"178\" y1=\"256\" x2=\"132\" y2=\"220\" stroke-width=\"8\"/><circle cx=\"200\" cy=\"160\" r=\"38\" stroke-width=\"5\"/><circle cx=\"200\" cy=\"160\" r=\"50\" stroke-width=\"2\" stroke-opacity=\"0.5\"/><polygon points=\"200,138 222,160 200,182 178,160\" stroke-width=\"4\"/><polyline points=\"60,345 80,330 100,345 120,330 140,345 160,330 180,345 200,330 220,345 240,330 260,345 280,330 300,345 320,330 340,345\" stroke-width=\"3\" stroke-opacity=\"0.7\"/></g><g fill=\"currentColor\"><circle cx=\"294\" cy=\"300\" r=\"9\"/><circle cx=\"106\" cy=\"300\" r=\"9\"/><circle cx=\"200\" cy=\"160\" r=\"6\"/><circle cx=\"200\" cy=\"45\" r=\"5\" fill-opacity=\"0.7\"/><circle cx=\"70\" cy=\"150\" r=\"4\" fill-opacity=\"0.5\"/><circle cx=\"330\" cy=\"150\" r=\"4\" fill-opacity=\"0.5\"/><circle cx=\"100\" cy=\"372\" r=\"4\" fill-opacity=\"0.6\"/><circle cx=\"200\" cy=\"372\" r=\"4\" fill-opacity=\"0.6\"/><circle cx=\"300\" cy=\"372\" r=\"4\" fill-opacity=\"0.6\"/></g></svg>",
+   "light": true,
+   "angle": 200,
+   "style": "sage"
+  }
+ },
+ "caption": "Ныбджэгъу делэ уиӀэн нахьи пый Ӏуш уиӀэмэ нахьышӀу\n\nعدوٌّ عاقل خيرٌ من صديقٍ أحمق.\nBetter to have a wise enemy than a foolish friend.\n\nBetter to have a wise enemy than a foolish friend. 🗡️\nA Circassian proverb on friendship, enmity and sound judgment.\n\nعدوٌّ عاقل خيرٌ من صديقٍ أحمق.\nحكمة شركسية عن الصداقة والعداوة وأهمية العقل.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#CircassianProverbs #Adyghe #Circassian #Adyga #ProverbOfTheDay #Wisdom #Friendship #الشركس #الأديغة #أمثال_شركسية #حكمة #الصداقة",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg",
+  "slide_08.jpg",
+  "slide_09.jpg",
+  "slide_10.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
