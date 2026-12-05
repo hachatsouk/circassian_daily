@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-07",
+ "proverb": {
+  "id": 162,
+  "dialect": "kabardian",
+  "circassian": "Зым и мыгъуэ, зым и махуэщ",
+  "latin": "Zım i mıghwe, zım i maxwesch",
+  "english": "One man's misfortune is another man's good day.",
+  "arabic": "مصيبةُ واحدٍ يومُ سعدٍ لآخر.",
+  "theme": "Life, time & fate",
+  "source": "Qardenghwsch' & Jaimoukha, Circassian Proverbs & Sayings (2009)",
+  "other_dialect_form": ""
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Зым",
+    "en": "of one (person)",
+    "ar": "لواحد",
+    "note_en": "From зы 'one' with the oblique case ending -м; with и it forms the possessive 'one's'.",
+    "note_ar": "من «зы» أي «واحد» مع لاحقة الحالة المائلة «-м»؛ ومع «и» تدل على الملكية: «لواحدٍ».",
+    "unsure": false
+   },
+   {
+    "cyr": "и",
+    "en": "his, its (possessive)",
+    "ar": "له (للملكية)",
+    "note_en": "Third-person possessive prefix, placed before the thing possessed.",
+    "note_ar": "بادئة ملكية للغائب، تأتي قبل الشيء المملوك.",
+    "unsure": false
+   },
+   {
+    "cyr": "мыгъуэ",
+    "en": "misfortune, woe",
+    "ar": "مصيبة، شقاء",
+    "note_en": "Noun meaning 'misfortune'; here it is the thing possessed in 'зым и мыгъуэ'.",
+    "note_ar": "اسم بمعنى «مصيبة»؛ وهو هنا المملوك في عبارة «зым и мыгъуэ».",
+    "unsure": false
+   },
+   {
+    "cyr": "зым",
+    "en": "of another (person)",
+    "ar": "لآخر",
+    "note_en": "From зы 'one' with the oblique case ending -м; the second 'one' stands for 'another'.",
+    "note_ar": "من «зы» أي «واحد» مع لاحقة الحالة المائلة «-м»؛ وتدل هنا على «آخر».",
+    "unsure": false
+   },
+   {
+    "cyr": "и",
+    "en": "his, its (possessive)",
+    "ar": "له (للملكية)",
+    "note_en": "Third-person possessive prefix, placed before the thing possessed.",
+    "note_ar": "بادئة ملكية للغائب، تأتي قبل الشيء المملوك.",
+    "unsure": false
+   },
+   {
+    "cyr": "махуэщ",
+    "en": "is a (good) day",
+    "ar": "هو يوم (سعد)",
+    "note_en": "Made of махуэ 'day' and the copula -щ 'is'.",
+    "note_ar": "مكوّنة من «махуэ» أي «يوم» والرابطة «-щ» أي «هو».",
+    "unsure": false
+   }
+  ],
+  "meaning_en": "The proverb observes that fortune is not shared equally: what is a loss for one person can be a gain for another. It reflects on how fate and time turn differently for each person.",
+  "meaning_ar": "يلاحظ المثل أن الحظ لا يُقسَّم بالتساوي، فما هو خسارة لشخص قد يكون مكسبًا لآخر. ويتأمل في اختلاف مجرى القدر والزمن من إنسان إلى آخر.",
+  "caption": "Зым и мыгъуэ, зым и махуэщ\n\n\nOne man's misfortune is another man's good day. A Circassian proverb on fate and the different turns of fortune.\n\nمصيبةُ واحدٍ يومُ سعدٍ لآخر.\nمثل شركسي عن القدر واختلاف أحوال الناس.",
+  "hashtags": [
+   "CircassianProverbs",
+   "Circassian",
+   "Adyghe",
+   "Kabardian",
+   "Proverbs",
+   "Wisdom",
+   "Fate",
+   "أمثال_شركسية",
+   "الشركس",
+   "حكمة",
+   "أمثال",
+   "АдыгэУэре"
+  ],
+  "design": {
+   "bg": "#222020",
+   "bg2": "#0E0D0C",
+   "ink": "#F5F0E6",
+   "accent": "#C9A227",
+   "muted": "#A39A8C",
+   "layout": "framed",
+   "font": "display",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"currentColor\" stroke=\"currentColor\"><rect x=\"192\" y=\"110\" width=\"16\" height=\"230\" stroke=\"none\" fill-opacity=\"0.9\"/><polygon points=\"200,340 140,365 260,365\" stroke=\"none\" fill-opacity=\"0.9\"/><circle cx=\"200\" cy=\"100\" r=\"14\" stroke=\"none\"/><line x1=\"90\" y1=\"190\" x2=\"310\" y2=\"130\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/><line x1=\"90\" y1=\"190\" x2=\"50\" y2=\"270\" stroke-width=\"3\" fill=\"none\" stroke-opacity=\"0.7\"/><line x1=\"90\" y1=\"190\" x2=\"130\" y2=\"270\" stroke-width=\"3\" fill=\"none\" stroke-opacity=\"0.7\"/><path d=\"M40 270 H140 Q130 305 90 305 Q50 305 40 270 Z\" stroke=\"none\"/><line x1=\"310\" y1=\"130\" x2=\"270\" y2=\"210\" stroke-width=\"3\" fill=\"none\" stroke-opacity=\"0.7\"/><line x1=\"310\" y1=\"130\" x2=\"350\" y2=\"210\" stroke-width=\"3\" fill=\"none\" stroke-opacity=\"0.7\"/><path d=\"M260 210 H360 Q350 245 310 245 Q270 245 260 210 Z\" stroke=\"none\"/><circle cx=\"310\" cy=\"175\" r=\"20\" stroke=\"none\" fill-opacity=\"0.85\"/><line x1=\"310\" y1=\"140\" x2=\"310\" y2=\"148\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"275\" y1=\"175\" x2=\"283\" y2=\"175\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"337\" y1=\"175\" x2=\"345\" y2=\"175\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"285\" y1=\"150\" x2=\"291\" y2=\"156\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"335\" y1=\"150\" x2=\"329\" y2=\"156\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"70\" cy=\"255\" r=\"14\" stroke=\"none\" fill-opacity=\"0.6\"/><circle cx=\"92\" cy=\"243\" r=\"18\" stroke=\"none\" fill-opacity=\"0.6\"/><circle cx=\"114\" cy=\"255\" r=\"14\" stroke=\"none\" fill-opacity=\"0.6\"/><rect x=\"66\" y=\"250\" width=\"52\" height=\"19\" stroke=\"none\" fill-opacity=\"0.6\"/></g></svg>",
+   "grad": "radial",
+   "style": "charcoal"
+  }
+ },
+ "caption": "Зым и мыгъуэ, зым и махуэщ\n\nمصيبةُ واحدٍ يومُ سعدٍ لآخر.\nOne man's misfortune is another man's good day.\n\nЗым и мыгъуэ, зым и махуэщ\n\n\nOne man's misfortune is another man's good day. A Circassian proverb on fate and the different turns of fortune.\n\nمصيبةُ واحدٍ يومُ سعدٍ لآخر.\nمثل شركسي عن القدر واختلاف أحوال الناس.\n\nKabardian dialect (East Circassian) · اللهجة القباردية (الشركسية الشرقية)\n\n#CircassianProverbs #Circassian #Adyghe #Kabardian #Proverbs #Wisdom #Fate #أمثال_شركسية #الشركس #حكمة #أمثال #АдыгэУэре",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg",
+  "slide_08.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
