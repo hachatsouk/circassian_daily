@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-08",
+ "proverb": {
+  "id": 768,
+  "dialect": "adyghe",
+  "circassian": "Сэмэркъоуми нэ къырефы",
+  "latin": "Semerqoumi ne qıréfı",
+  "english": "Even a joke can put out an eye.",
+  "arabic": "حتى المزاح قد يفقأ عينًا.",
+  "theme": "Speech & silence",
+  "source": "Çerkes Atasözleri [Адыгэ ГущыӀэжъхэр-Псалъэжьхэр], e-book, Adana, 2023, ISBN 978-605-65691-2-8 (PDF supplied by MA)",
+  "other_dialect_form": "СэмэркъауэкӀэ нэ къраху"
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Сэмэркъоуми",
+    "en": "even a joke",
+    "ar": "حتى المزاح",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "нэ",
+    "en": "eye",
+    "ar": "عين",
+    "note_en": "A noun meaning 'eye', shown here in its bare root form.",
+    "note_ar": "اسم بمعنى «عين»، ورد هنا في صيغة الجذر المجردة.",
+    "unsure": false
+   },
+   {
+    "cyr": "къырефы",
+    "en": "puts out, can destroy",
+    "ar": "يفقأ",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   }
+  ],
+  "meaning_en": "Even words spoken in fun can cause real and lasting harm. The proverb teaches care in speech, since a careless joke may wound as badly as a blow.",
+  "meaning_ar": "حتى الكلام الذي يُقال على سبيل المزاح قد يُحدث أذى حقيقيًا ودائمًا. يعلّم المثل الحذر في الكلام، فالمزحة غير المقصودة قد تجرح كما تجرح الضربة.",
+  "caption": "Сэмэркъоуми нэ къырефы\nEven a joke can put out an eye.\nPlayful words can still do real harm, so choose them with care.\n\nСэмэркъоуми нэ къырефы\nحتى المزاح قد يفقأ عينًا.\nقد تؤذي الكلمة المازحة أذى حقيقيًا، فاختر كلماتك بعناية.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "CircassianProverbs",
+   "Proverb",
+   "ProverbOfTheDay",
+   "SpeechAndSilence",
+   "Adiga",
+   "Caucasus",
+   "شركسي",
+   "أمثال_شركسية",
+   "حكمة",
+   "المزاح"
+  ],
+  "design": {
+   "bg": "#C8643B",
+   "bg2": "#8E3B21",
+   "ink": "#FFF6EC",
+   "accent": "#FFE1B0",
+   "muted": "#F8D3BC",
+   "layout": "centered",
+   "font": "sans",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40 220 Q200 110 360 220 Q200 330 40 220 Z\" fill=\"currentColor\" fill-opacity=\"0.08\"/><circle cx=\"200\" cy=\"220\" r=\"52\" stroke-opacity=\"0.9\"/><circle cx=\"200\" cy=\"220\" r=\"32\" stroke-opacity=\"0.4\" stroke-width=\"3\"/><line x1=\"200\" y1=\"100\" x2=\"200\" y2=\"130\" stroke-opacity=\"0.6\"/><line x1=\"130\" y1=\"115\" x2=\"145\" y2=\"140\" stroke-opacity=\"0.6\"/><line x1=\"270\" y1=\"115\" x2=\"255\" y2=\"140\" stroke-opacity=\"0.6\"/><line x1=\"345\" y1=\"50\" x2=\"232\" y2=\"198\" stroke-width=\"8\"/></g><circle cx=\"200\" cy=\"220\" r=\"20\" fill=\"currentColor\"/><polygon points=\"222,208 250,200 238,228\" fill=\"currentColor\"/><polygon points=\"345,50 372,44 362,76\" fill=\"currentColor\" fill-opacity=\"0.7\"/><g fill=\"currentColor\" fill-opacity=\"0.6\"><polygon points=\"80,350 92,338 104,350 92,362\"/><polygon points=\"140,350 152,338 164,350 152,362\"/><polygon points=\"200,350 212,338 224,350 212,362\"/><polygon points=\"260,350 272,338 284,350 272,362\"/><polygon points=\"320,350 332,338 344,350 332,362\"/></g></svg>",
+   "angle": 150,
+   "style": "terracotta"
+  }
+ },
+ "caption": "Сэмэркъоуми нэ къырефы\n\nحتى المزاح قد يفقأ عينًا.\nEven a joke can put out an eye.\n\nСэмэркъоуми нэ къырефы\nEven a joke can put out an eye.\nPlayful words can still do real harm, so choose them with care.\n\nСэмэркъоуми нэ къырефы\nحتى المزاح قد يفقأ عينًا.\nقد تؤذي الكلمة المازحة أذى حقيقيًا، فاختر كلماتك بعناية.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#Circassian #Adyghe #CircassianProverbs #Proverb #ProverbOfTheDay #SpeechAndSilence #Adiga #Caucasus #شركسي #أمثال_شركسية #حكمة #المزاح",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
