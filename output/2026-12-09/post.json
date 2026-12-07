@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-09",
+ "proverb": {
+  "id": 587,
+  "dialect": "adyghe",
+  "circassian": "Янэ еплъи ыпхъу къащ, ятэ еплъи ыкъу дакӀу",
+  "latin": "Yane yeplhi ıpkhu qasch, yate yeplhi ıqu dak'u",
+  "english": "Look at the mother, then marry her daughter; look at the father, then marry his son.",
+  "arabic": "انظر إلى أمها وتزوَّج ابنتها، وانظر إلى أبيه وتزوَّجي ابنه.",
+  "theme": "Family",
+  "source": "أمثال شركسية / Адыгэ Гушыӏэжъыхэр, International Circassian Club (adiga.org), 2008 (PDF supplied by MA)",
+  "other_dialect_form": ""
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Янэ",
+    "en": "his/her mother",
+    "ar": "أمّه / أمّها",
+    "note_en": "Form of анэ 'mother' with the third-person possessive prefix я-.",
+    "note_ar": "صيغة من «анэ» (أم) مع بادئة الملكية للغائب «я-».",
+    "unsure": false
+   },
+   {
+    "cyr": "еплъи",
+    "en": "look at, then",
+    "ar": "انظر إلى، ثم",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "ыпхъу",
+    "en": "her daughter",
+    "ar": "ابنتها",
+    "note_en": "Form of пхъу 'daughter' with the third-person possessive prefix ы-.",
+    "note_ar": "صيغة من «пхъу» (بنت) مع بادئة الملكية للغائب «ы-».",
+    "unsure": false
+   },
+   {
+    "cyr": "къащ",
+    "en": "take (her), marry",
+    "ar": "خذها، تزوّج",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "ятэ",
+    "en": "his/her father",
+    "ar": "أبوه / أبوها",
+    "note_en": "Form of атэ 'father' with the third-person possessive prefix я-.",
+    "note_ar": "صيغة من «атэ» (أب) مع بادئة الملكية للغائب «я-».",
+    "unsure": false
+   },
+   {
+    "cyr": "еплъи",
+    "en": "look at, then",
+    "ar": "انظري إلى، ثم",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "ыкъу",
+    "en": "his son",
+    "ar": "ابنه",
+    "note_en": "Form of къу 'son' with the third-person possessive prefix ы-.",
+    "note_ar": "صيغة من «къу» (ابن) مع بادئة الملكية للغائب «ы-».",
+    "unsure": false
+   },
+   {
+    "cyr": "дакӀу",
+    "en": "go to him, marry",
+    "ar": "اذهبي إليه، تزوّجي",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   }
+  ],
+  "meaning_en": "The proverb teaches that a person's upbringing and character come from the family. Before marriage, look at the parents of the future spouse.",
+  "meaning_ar": "يعلّم المثل أن تربية المرء وطباعه تأتي من أسرته.",
+  "caption": "Look at the mother, then marry her daughter; look at the father, then marry his son. A Circassian proverb on family and upbringing.\n\nانظر إلى أمها وتزوَّج ابنتها، وانظر إلى أبيه وتزوَّجي ابنه. مثل شركسي عن الأسرة والتنشئة.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "CircassianProverbs",
+   "Proverbs",
+   "Family",
+   "Wisdom",
+   "AdygaXabze",
+   "شركس",
+   "الشراكسة",
+   "أمثال_شركسية",
+   "حكمة",
+   "عائلة"
+  ],
+  "design": {
+   "bg": "#232A63",
+   "bg2": "#0C0E2C",
+   "ink": "#EDEBFF",
+   "accent": "#9DBBFF",
+   "muted": "#B4B3D6",
+   "layout": "split",
+   "font": "display",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"200\" cy=\"200\" r=\"170\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"200\" r=\"150\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"2\"/><rect x=\"192\" y=\"190\" width=\"16\" height=\"150\" fill=\"currentColor\" fill-opacity=\"0.9\"/><polyline points=\"200,250 140,200 110,150\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"200,250 260,200 290,150\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"200\" y1=\"200\" x2=\"200\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"110\" cy=\"140\" r=\"28\" fill=\"currentColor\" fill-opacity=\"0.75\"/><circle cx=\"290\" cy=\"140\" r=\"28\" fill=\"currentColor\" fill-opacity=\"0.75\"/><circle cx=\"200\" cy=\"95\" r=\"30\" fill=\"currentColor\"/><circle cx=\"150\" cy=\"100\" r=\"14\" fill=\"currentColor\" fill-opacity=\"0.5\"/><circle cx=\"250\" cy=\"100\" r=\"14\" fill=\"currentColor\" fill-opacity=\"0.5\"/><polygon points=\"200,300 215,320 200,340 185,320\" fill=\"currentColor\" fill-opacity=\"0.5\"/><polyline points=\"120,345 160,345 200,360 240,345 280,345\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.8\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "angle": 165,
+   "style": "indigo"
+  }
+ },
+ "caption": "Янэ еплъи ыпхъу къащ, ятэ еплъи ыкъу дакӀу\n\nانظر إلى أمها وتزوَّج ابنتها، وانظر إلى أبيه وتزوَّجي ابنه.\nLook at the mother, then marry her daughter; look at the father, then marry his son.\n\nLook at the mother, then marry her daughter; look at the father, then marry his son. A Circassian proverb on family and upbringing.\n\nانظر إلى أمها وتزوَّج ابنتها، وانظر إلى أبيه وتزوَّجي ابنه. مثل شركسي عن الأسرة والتنشئة.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#Circassian #Adyghe #CircassianProverbs #Proverbs #Family #Wisdom #AdygaXabze #شركس #الشراكسة #أمثال_شركسية #حكمة #عائلة",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg",
+  "slide_08.jpg",
+  "slide_09.jpg",
+  "slide_10.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
