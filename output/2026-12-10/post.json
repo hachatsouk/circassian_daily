@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-10",
+ "proverb": {
+  "id": 332,
+  "dialect": "kabardian",
+  "circassian": "Узэчэнджэщын умыгъуэтмэ, уи пыӀэ гъэтӀыси ечэнджэщыж",
+  "latin": "Uzechenjeschın umıghwetme, wi pı'e ghet'ısi yechenjeschızh",
+  "english": "If you find no one to consult, set down your hat and consult it.",
+  "arabic": "إن لم تجد من تستشيره فضع قبّعتك أمامك واستشرها.",
+  "theme": "Wisdom & knowledge",
+  "source": "Адыгэ псалъэжьхэр, section on counsel, upbringing and knowledge (circassian.ucoz.com)",
+  "other_dialect_form": ""
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Узэчэнджэщын",
+    "en": "someone to consult with",
+    "ar": "من تستشيره",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "умыгъуэтмэ",
+    "en": "if you do not find",
+    "ar": "إن لم تجد",
+    "note_en": "Verb from the root гъуэт 'find', with the conditional ending -мэ and the negative prefix мы-.",
+    "note_ar": "فعل من الجذر гъуэт بمعنى «وجد»، مع لاحقة الشرط -мэ وبادئة النفي мы-.",
+    "unsure": false
+   },
+   {
+    "cyr": "уи",
+    "en": "your",
+    "ar": "your → قبّعتك (ملكيتك)",
+    "note_en": "Second-person singular possessive word.",
+    "note_ar": "كلمة ملكية للمخاطب المفرد.",
+    "unsure": false
+   },
+   {
+    "cyr": "пыӀэ",
+    "en": "hat, cap",
+    "ar": "قبّعة",
+    "note_en": "Noun meaning a hat or cap.",
+    "note_ar": "اسم بمعنى القبّعة أو الطاقية.",
+    "unsure": false
+   },
+   {
+    "cyr": "гъэтӀыси",
+    "en": "having set down",
+    "ar": "بعد أن تضعها",
+    "note_en": "Causative form with the prefix гъэ- on the root тӀыс 'sit'.",
+    "note_ar": "صيغة سببية ببادئة гъэ- على الجذر тӀыс بمعنى «جلس».",
+    "unsure": false
+   },
+   {
+    "cyr": "ечэнджэщыж",
+    "en": "consult it too",
+    "ar": "واستشرها",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   }
+  ],
+  "meaning_en": "When no wise adviser is at hand, a person can still pause and reflect. Setting the hat down and talking the matter over with it stands for stepping back and thinking a problem through.",
+  "meaning_ar": "إذا لم يتوافر مستشار حكيم، يستطيع المرء أن يتوقف ويتأمل. ووضع القبّعة أمامه ومشاورتها يرمز إلى التروّي والتفكير في المسألة.",
+  "caption": "If you find no one to consult, set down your hat and consult it.\nA Kabardian proverb on pausing to think a matter through.\n\nإن لم تجد من تستشيره فضع قبّعتك أمامك واستشرها.\nمَثَل قبردي عن التروّي والتفكير في الأمر.\n\nUзэчэнджэщын умыгъуэтмэ, уи пыӀэ гъэтӀыси ечэнджэщыж",
+  "hashtags": [
+   "CircassianProverbs",
+   "Adyghe",
+   "Kabardian",
+   "Circassian",
+   "ProverbOfTheDay",
+   "Wisdom",
+   "الشركس",
+   "أمثال_شركسية",
+   "حكمة",
+   "الأديغة",
+   "Adyghebze",
+   "CircassianCulture"
+  ],
+  "design": {
+   "bg": "#F4ECD8",
+   "bg2": "#E6D7B8",
+   "ink": "#2B2118",
+   "accent": "#9C2F1F",
+   "muted": "#6B5B4A",
+   "layout": "framed",
+   "font": "serif",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"currentColor\" stroke=\"currentColor\"><ellipse cx=\"200\" cy=\"330\" rx=\"140\" ry=\"14\" fill-opacity=\"0.18\" stroke-opacity=\"0\"/><rect x=\"150\" y=\"270\" width=\"100\" height=\"50\" rx=\"6\" fill-opacity=\"0.35\" stroke-opacity=\"0\"/><path d=\"M110 270 Q105 170 150 140 Q200 110 250 140 Q295 170 290 270 Z\" fill-opacity=\"0.9\" stroke-opacity=\"0\"/><ellipse cx=\"200\" cy=\"270\" rx=\"90\" ry=\"16\" fill-opacity=\"0.6\" stroke-opacity=\"0\"/><path d=\"M135 175 Q200 140 265 175\" fill=\"none\" stroke-opacity=\"0.35\" stroke-width=\"4\"/><path d=\"M125 215 Q200 180 275 215\" fill=\"none\" stroke-opacity=\"0.35\" stroke-width=\"4\"/><path d=\"M200 60 L212 85 L200 110 L188 85 Z\" fill-opacity=\"0.8\" stroke-opacity=\"0\"/><circle cx=\"150\" cy=\"85\" r=\"6\" fill-opacity=\"0.6\" stroke-opacity=\"0\"/><circle cx=\"250\" cy=\"85\" r=\"6\" fill-opacity=\"0.6\" stroke-opacity=\"0\"/><line x1=\"60\" y1=\"345\" x2=\"340\" y2=\"345\" stroke-opacity=\"0.5\" stroke-width=\"3\"/></g></svg>",
+   "light": true,
+   "grad": "radial",
+   "style": "parchment"
+  }
+ },
+ "caption": "Узэчэнджэщын умыгъуэтмэ, уи пыӀэ гъэтӀыси ечэнджэщыж\n\nإن لم تجد من تستشيره فضع قبّعتك أمامك واستشرها.\nIf you find no one to consult, set down your hat and consult it.\n\nIf you find no one to consult, set down your hat and consult it.\nA Kabardian proverb on pausing to think a matter through.\n\nإن لم تجد من تستشيره فضع قبّعتك أمامك واستشرها.\nمَثَل قبردي عن التروّي والتفكير في الأمر.\n\nUзэчэнджэщын умыгъуэтмэ, уи пыӀэ гъэтӀыси ечэнджэщыж\n\nKabardian dialect (East Circassian) · اللهجة القباردية (الشركسية الشرقية)\n\n#CircassianProverbs #Adyghe #Kabardian #Circassian #ProverbOfTheDay #Wisdom #الشركس #أمثال_شركسية #حكمة #الأديغة #Adyghebze #CircassianCulture",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg",
+  "slide_08.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
