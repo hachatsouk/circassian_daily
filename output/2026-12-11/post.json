@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-11",
+ "proverb": {
+  "id": 530,
+  "dialect": "adyghe",
+  "circassian": "Псэ зыпыт къупшъхьэм лы къытекӀэжьы",
+  "latin": "Pse zıpıt qupshhhem lı qıték'ezchı",
+  "english": "On a bone that still has life in it, flesh grows again.",
+  "arabic": "العظم الذي فيه روح يكسوه اللحم من جديد.",
+  "theme": "Life, time & fate",
+  "source": "Çerkes Atasözleri [Адыгэ ГущыӀэжъхэр-Псалъэжьхэр], e-book, Adana, 2023, ISBN 978-605-65691-2-8 (PDF supplied by MA)",
+  "other_dialect_form": "Псэ зыпыт къупщхьэм лы къытокӀэж"
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Псэ",
+    "en": "life, soul",
+    "ar": "روح، حياة",
+    "note_en": "Noun meaning 'soul, life', given here in its bare stem form.",
+    "note_ar": "اسم يعني «الروح، الحياة»، وقد ورد هنا في صيغة الجذع المجرّد.",
+    "unsure": false
+   },
+   {
+    "cyr": "зыпыт",
+    "en": "that still remains in it",
+    "ar": "الذي لا يزال فيه",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "къупшъхьэм",
+    "en": "on the bone",
+    "ar": "على العظم",
+    "note_en": "The noun къупшъхьэ 'bone' with the oblique case suffix -м.",
+    "note_ar": "الاسم къупшъхьэ «عظم» مع لاحقة الحالة المائلة -м.",
+    "unsure": false
+   },
+   {
+    "cyr": "лы",
+    "en": "flesh, meat",
+    "ar": "لحم",
+    "note_en": "Noun meaning 'flesh, meat', given here in its bare stem form.",
+    "note_ar": "اسم يعني «اللحم»، وقد ورد هنا في صيغة الجذع المجرّد.",
+    "unsure": false
+   },
+   {
+    "cyr": "къытекӀэжьы",
+    "en": "grows back upon it",
+    "ar": "ينمو عليه من جديد",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   }
+  ],
+  "meaning_en": "As long as life remains in a body, a person or a cause, it can recover and be restored. The proverb teaches hope: where the spirit endures, strength returns with time.",
+  "meaning_ar": "ما دامت الروح باقية في الجسد أو الإنسان أو القضية، فإن التعافي والعودة ممكنان. يعلّم المثل الأمل: حيث تبقى الروح، تعود القوة مع الزمن.",
+  "caption": "Псэ зыпыт къупшъхьэм лы къытекӀэжьы\n\nOn a bone that still has life in it, flesh grows again. A Circassian proverb on hope, endurance and renewal.\n\nالعظم الذي فيه روح يكسوه اللحم من جديد. مثل شركسي عن الأمل والصبر والتجدد.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "CircassianProverbs",
+   "ProverbOfTheDay",
+   "Adiga",
+   "Cherkess",
+   "Wisdom",
+   "Hope",
+   "الشركس",
+   "أمثال_شركسية",
+   "حكمة",
+   "الأديغة"
+  ],
+  "design": {
+   "bg": "#12402F",
+   "bg2": "#071F17",
+   "ink": "#F3EBD3",
+   "accent": "#D4A84B",
+   "muted": "#A9C2B4",
+   "layout": "centered",
+   "font": "display",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\"><circle cx=\"200\" cy=\"200\" r=\"170\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"200\" r=\"150\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.15\" stroke-width=\"2\"/><rect x=\"90\" y=\"250\" width=\"220\" height=\"30\" rx=\"15\" fill=\"currentColor\" fill-opacity=\"0.85\"/><circle cx=\"92\" cy=\"248\" r=\"19\" fill=\"currentColor\" fill-opacity=\"0.85\"/><circle cx=\"92\" cy=\"282\" r=\"19\" fill=\"currentColor\" fill-opacity=\"0.85\"/><circle cx=\"308\" cy=\"248\" r=\"19\" fill=\"currentColor\" fill-opacity=\"0.85\"/><circle cx=\"308\" cy=\"282\" r=\"19\" fill=\"currentColor\" fill-opacity=\"0.85\"/><path d=\"M200 250 C200 215 190 180 200 140\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M200 175 C230 165 250 175 258 142 C226 142 205 154 200 175 Z\" fill=\"currentColor\" fill-opacity=\"0.7\"/><path d=\"M197 205 C168 195 148 205 140 172 C172 172 192 184 197 205 Z\" fill=\"currentColor\" fill-opacity=\"0.7\"/><path d=\"M200 140 C188 120 194 100 200 80 C212 100 214 120 200 140 Z\" fill=\"currentColor\" fill-opacity=\"0.9\"/><line x1=\"60\" y1=\"315\" x2=\"340\" y2=\"315\" stroke=\"currentColor\" stroke-opacity=\"0.4\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"110\" y1=\"332\" x2=\"290\" y2=\"332\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+   "angle": 170,
+   "style": "forest"
+  }
+ },
+ "caption": "Псэ зыпыт къупшъхьэм лы къытекӀэжьы\n\nالعظم الذي فيه روح يكسوه اللحم من جديد.\nOn a bone that still has life in it, flesh grows again.\n\nПсэ зыпыт къупшъхьэм лы къытекӀэжьы\n\nOn a bone that still has life in it, flesh grows again. A Circassian proverb on hope, endurance and renewal.\n\nالعظم الذي فيه روح يكسوه اللحم من جديد. مثل شركسي عن الأمل والصبر والتجدد.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#Circassian #Adyghe #CircassianProverbs #ProverbOfTheDay #Adiga #Cherkess #Wisdom #Hope #الشركس #أمثال_شركسية #حكمة #الأديغة",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
