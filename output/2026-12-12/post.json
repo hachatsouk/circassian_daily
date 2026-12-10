@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-12",
+ "proverb": {
+  "id": 661,
+  "dialect": "adyghe",
+  "circassian": "Жьым къыхьырэр псым ехьыжьы",
+  "latin": "Zchım qıhırer psım yehızchı",
+  "english": "What the wind brings, the water carries away.",
+  "arabic": "ما تأتي به الريح يأخذه الماء.",
+  "theme": "Life, time & fate",
+  "source": "Çerkes Atasözleri [Адыгэ ГущыӀэжъхэр-Псалъэжьхэр], e-book, Adana, 2023, ISBN 978-605-65691-2-8 (PDF supplied by MA)",
+  "other_dialect_form": "Жьым къихьыр псым ехьыж"
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Жьым",
+    "en": "the wind (as agent)",
+    "ar": "الريح (فاعل)",
+    "note_en": "Root жьы 'wind' with the oblique-case suffix -м.",
+    "note_ar": "الجذر жьы بمعنى «الريح» مع لاحقة الحالة المائلة -м.",
+    "unsure": false
+   },
+   {
+    "cyr": "къыхьырэр",
+    "en": "what it brings",
+    "ar": "ما تجلبه",
+    "note_en": "Verb form built on the preverb къы- 'hither' and the root хьы 'carry'.",
+    "note_ar": "صيغة فعلية مبنية على السابقة къы- «إلى هنا» والجذر хьы «حمل».",
+    "unsure": false
+   },
+   {
+    "cyr": "псым",
+    "en": "the water (as agent)",
+    "ar": "الماء (فاعل)",
+    "note_en": "Root псы 'water' with the oblique-case suffix -м.",
+    "note_ar": "الجذر псы بمعنى «الماء» مع لاحقة الحالة المائلة -м.",
+    "unsure": false
+   },
+   {
+    "cyr": "ехьыжьы",
+    "en": "carries it away",
+    "ar": "يأخذه بعيدًا",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   }
+  ],
+  "meaning_en": "What comes easily or by chance can leave just as easily. Gains that rest on no firm foundation are soon carried off by time and circumstance.",
+  "meaning_ar": "ما يأتي بسهولة أو بالصدفة قد يذهب بالسهولة نفسها. والمكاسب التي لا أساس متينًا لها يأخذها الزمن والظروف سريعًا.",
+  "caption": "Жьым къыхьырэр псым ехьыжьы\n\nWhat the wind brings, the water carries away. A Circassian proverb on how fleeting easy gains are.\n\nЖьым къыхьырэр псым ехьыжьы\n\nما تأتي به الريح يأخذه الماء. مثل شركسي عن زوال المكاسب التي تأتي بلا أساس.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "CircassianProverbs",
+   "Proverbs",
+   "Wisdom",
+   "Caucasus",
+   "شركسي",
+   "أمثال",
+   "حكمة",
+   "الأديغة",
+   "الشركس",
+   "Adiga"
+  ],
+  "design": {
+   "bg": "#EEF5F8",
+   "bg2": "#C9DCE6",
+   "ink": "#13303F",
+   "accent": "#1F6F8B",
+   "muted": "#4E6B78",
+   "layout": "split",
+   "font": "sans",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"8\"><path d=\"M40 90 C110 60 170 120 240 90 C290 70 320 80 340 100 C360 120 335 145 315 130\" stroke-opacity=\"0.9\"/><path d=\"M70 140 C130 115 190 170 260 140 C300 125 330 150 310 170\" stroke-opacity=\"0.7\"/><path d=\"M30 190 C90 170 140 205 200 190 C240 180 265 190 280 205\" stroke-opacity=\"0.5\"/></g><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"7\"><path d=\"M30 270 C65 240 100 300 135 270 C170 240 205 300 240 270 C275 240 310 300 345 270 C360 258 372 262 380 270\" stroke-opacity=\"0.95\"/><path d=\"M30 310 C65 280 100 340 135 310 C170 280 205 340 240 310 C275 280 310 340 345 310 C360 298 372 302 380 310\" stroke-opacity=\"0.7\"/><path d=\"M30 350 C65 320 100 380 135 350 C170 320 205 380 240 350 C275 320 310 380 345 350\" stroke-opacity=\"0.45\"/></g><g fill=\"currentColor\"><circle cx=\"320\" cy=\"215\" r=\"7\" fill-opacity=\"0.8\"/><circle cx=\"290\" cy=\"228\" r=\"5\" fill-opacity=\"0.6\"/><circle cx=\"262\" cy=\"222\" r=\"4\" fill-opacity=\"0.5\"/><polygon points=\"150,215 170,195 190,215 170,235\" fill-opacity=\"0.85\"/><polygon points=\"100,225 112,212 124,225 112,238\" fill-opacity=\"0.6\"/></g></svg>",
+   "light": true,
+   "angle": 180,
+   "style": "snow"
+  }
+ },
+ "caption": "Жьым къыхьырэр псым ехьыжьы\n\nما تأتي به الريح يأخذه الماء.\nWhat the wind brings, the water carries away.\n\nЖьым къыхьырэр псым ехьыжьы\n\nWhat the wind brings, the water carries away. A Circassian proverb on how fleeting easy gains are.\n\nЖьым къыхьырэр псым ехьыжьы\n\nما تأتي به الريح يأخذه الماء. مثل شركسي عن زوال المكاسب التي تأتي بلا أساس.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#Circassian #Adyghe #CircassianProverbs #Proverbs #Wisdom #Caucasus #شركسي #أمثال #حكمة #الأديغة #الشركس #Adiga",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
