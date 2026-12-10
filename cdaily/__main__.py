@@ -13,7 +13,7 @@ Options: --date YYYY-MM-DD, --id N (a specific proverb), --mock (no Claude call)
 import argparse, datetime as dt, getpass, json, os, shutil, subprocess, sys
 from zoneinfo import ZoneInfo
 from . import ai, publish as pub, render
-from .core import DIALECT_LABEL, OUT, ROOT, env, load_env, load_state, pick_proverb, save_state
+from .core import DIALECT_LABEL, OUT, ROOT, env, load_env, load_state, load_proverbs, month_for, observance_for, pick_proverb, save_state
 
 
 def today():
@@ -52,7 +52,16 @@ def prepare(args):
 def prepare_day(args, day):
     folder = OUT / day
     folder.mkdir(parents=True, exist_ok=True)
-    p = pick_proverb(load_state(), args.id, exclude=planned_ids())
+    state, ob = load_state(), observance_for(day)
+    mon = month_for(day)
+    if mon:                                                            # the 1st: the month's name instead of a proverb
+        return prepare_month(day, folder, mon)
+    p = None
+    if ob and not args.id:                                             # a Circassian day: its own related proverb
+        done = {int(k) for k in state["posted"] if str(k).isdigit()} | planned_ids()
+        pid = next((i for i in ob["proverb_ids"] if i not in done), None)
+        p = pick_proverb(state, pid) if pid else None
+    p = p or pick_proverb(state, args.id, exclude=planned_ids())
     c = ai.build_content(p, mock=args.mock)
     c["design"] = render.style_for(day, c["design"])                   # a different look every day
     feed = render.slides(p, c, render.FEED)
@@ -71,6 +80,19 @@ def prepare_day(args, day):
                + " ".join("#" + t for t in c["hashtags"]))
     post = {"date": day, "proverb": p, "content": c, "caption": caption,
             "slides": [f.name for f in feed_files], "story": story.name, "reel": reel.name}
+    if ob:                                                             # plus a second feed post about the day itself
+        pages = render.obs_slides(ob, day)
+        obs_files = [folder / f"obs_{i:02d}.jpg" for i in range(1, len(pages) + 1)]
+        render.screenshot(pages, obs_files, render.FEED)
+        tags = " ".join("#" + t for t in ob["hashtags"])
+        if ob.get("type") == "proverbs":
+            rows = {r["id"]: r for r in load_proverbs()}
+            body = f'{ob["intro_en"]}\n{ob["intro_ar"]}\n\n' + "\n".join(f'• {rows[i]["english"]}' for i in ob["showcase_ids"])
+        else:
+            body = f'{ob["slides"][0]["en"]}\n\n{ob["slides"][0]["ar"]}'
+        post["observance"] = {"id": ob["id"], "title": ob["title_en"], "slides": [f.name for f in obs_files],
+                              "caption": f'{ob["title_en"]} · {ob["date_en"]}\n{ob["title_ar"]} · {ob["date_ar"]}\n\n{body}\n\n{tags}'}
+        print(f"{day}: {ob['title_en']}: proverb #{p['id']} and a {len(obs_files)}-slide post about the day.")
     (folder / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=1), encoding="utf-8")
     unsure = [w["cyr"] for w in c["words"] if w["unsure"]]
     print(f"Prepared {day}: proverb #{p['id']} ({p['dialect']}), {len(feed_files)} slides, reel and story in {folder}")
@@ -79,9 +101,32 @@ def prepare_day(args, day):
     return post
 
 
-def due_at(day):
-    """POST_TIME on that day if it is still ahead of us, otherwise None (post now)."""
-    t = env("POST_TIME", "")
+def prepare_month(day, folder, m):
+    feed, tall = render.month_slides(m, day, render.FEED), render.month_slides(m, day, render.TALL)
+    feed_files = [folder / f"slide_{i:02d}.jpg" for i in range(1, len(feed) + 1)]
+    tall_files = [folder / f"frame_{i:02d}.jpg" for i in range(1, len(tall) + 1)]
+    render.screenshot(feed, feed_files, render.FEED)
+    render.screenshot(tall, tall_files, render.TALL)
+    story = folder / "story.jpg"
+    story.write_bytes(tall_files[0].read_bytes())
+    reel = pub.make_reel(tall_files, folder / "reel.mp4", float(env("REEL_SECONDS_PER_SLIDE", "3.5")))
+    for f in tall_files:
+        f.unlink()
+    same = m["kab"] == m["ady"]
+    names = f'{m["kab"]}' if same else f'{m["kab"]} (Kabardian)\n{m["ady"]} (Adyghe)'
+    ins = f'\n\n{m["insight_en"]}\n{m["insight_ar"]}' if m.get("insight_en") else ""
+    caption = (f'{names}\n\n{m["en"]} · {m["ar"]}{ins}\n\nCircassian Month · شهر شركسي\n\n'
+               + "#Circassian #CircassianMonths #Adyghe #Kabardian")
+    post = {"date": day, "month": {"key": f"month-{day[:7]}", "name": m["en"]}, "proverb": None, "caption": caption,
+            "slides": [f.name for f in feed_files], "story": story.name, "reel": reel.name}
+    (folder / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"Prepared {day}: month of {m['en']} ({m['kab']} / {m['ady']}), {len(feed_files)} slides, reel and story.")
+    return post
+
+
+def due_at(day, t=None):
+    """POST_TIME (or the time given) on that day if it is still ahead of us, otherwise None (post now)."""
+    t = t or env("POST_TIME", "")
     if not t:
         return None
     tz = ZoneInfo(env("TIMEZONE", "Asia/Amman"))
@@ -103,9 +148,10 @@ def publish_day(args, day):
         raise SystemExit(f"Nothing prepared for {day}. Run: python -m cdaily prepare")
     post = json.loads(f.read_text(encoding="utf-8"))
     state = load_state()
-    pid = str(post["proverb"]["id"])
+    mon = post.get("month")
+    pid = mon["key"] if mon else str(post["proverb"]["id"])
     if pid in state["posted"] and not args.force:
-        print(f"{day}: proverb #{pid} is already with Buffer ({state['posted'][pid]}), skipping.")
+        print(f"{day}: {pid} is already with Buffer ({state['posted'][pid]}), skipping.")
         return
     base = env("MEDIA_BASE_URL", required=True).rstrip("/") + "/" + day + "/"
     slides = [base + s for s in post["slides"]]
@@ -113,11 +159,13 @@ def publish_day(args, day):
     if args.dry_run:
         print("Dry run. Would send to Buffer:\n carousel:", *slides, "\n reel:", reel, "\n story:", story, "\n\n" + post["caption"])
         return
-    pub.wait_public(slides + [story, reel])
+    obs = post.get("observance")
+    obs_urls = [base + x for x in obs["slides"]] if obs else []
+    pub.wait_public(slides + [story, reel] + obs_urls)
     when = due_at(day)
     if not when and day != today():
         raise SystemExit(f"{day}: its posting time has passed but it is not today; refusing to post it now.")
-    alt = post["proverb"]["english"]
+    alt = mon["name"] + " in Circassian" if mon else post["proverb"]["english"]
     bfile = folder / "buffer.json"
     ids = json.loads(bfile.read_text(encoding="utf-8")) if bfile.exists() else {}      # pieces already with Buffer
     pieces = [
@@ -125,10 +173,14 @@ def publish_day(args, day):
         ("reel", "reel", post["caption"], [{"video": {"url": reel}}]),
         ("story", "story", "", [{"image": {"url": story, "metadata": {"altText": alt}}}]),
     ]
+    if obs:                                            # the post about the day, later the same day
+        pieces.append(("observance", "post", obs["caption"],
+                       [{"image": {"url": u, "metadata": {"altText": obs["title"]}}} for u in obs_urls]))
     for name, kind, text, assets in pieces:
         if name in ids:
             continue                                   # never send the same piece twice
-        ids[name] = pub.create_post(kind, text, assets, when)
+        at = due_at(day, env("OBS_POST_TIME", "12:00")) if name == "observance" else when
+        ids[name] = pub.create_post(kind, text, assets, at)
         bfile.write_text(json.dumps(ids, indent=1), encoding="utf-8")
     state["posted"][pid] = day
     save_state(state)
@@ -182,6 +234,9 @@ def rerender_pending(args):
             raise SystemExit(f"{day} is today or past; refusing to redraw it (it may already be on Instagram).")
         folder = OUT / day
         post = json.loads((folder / "post.json").read_text(encoding="utf-8"))
+        if post.get("month"):
+            print(f"{day}: a month post, not redrawn by this command.")
+            continue
         p, c = post["proverb"], post["content"]
         feed, tall = render.slides(p, c, render.FEED), render.slides(p, c, render.TALL)
         feed_files = [folder / f"slide_{i:02d}_{tag}.jpg" for i in range(1, len(feed) + 1)]

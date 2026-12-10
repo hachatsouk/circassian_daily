@@ -43,6 +43,27 @@ def save_state(state):
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def month_for(day):
+    """On the 1st of a month: that month's Circassian name (data/months.json), which takes the place of the proverb. Otherwise None."""
+    if day[8:] != "01":
+        return None
+    f = ROOT / "data" / "months.json"
+    if not f.exists():
+        return None
+    for m in json.loads(f.read_text(encoding="utf-8")):
+        if m.get("enabled", True) and m["month"] == int(day[5:7]):
+            return m
+    return None
+
+
+def observance_for(day):
+    """The observance (a Circassian day) that falls on this date, or None. Edit data/observances.json to add or switch off days."""
+    f = ROOT / "data" / "observances.json"
+    if not f.exists():
+        return None
+    return next((o for o in json.loads(f.read_text(encoding="utf-8")) if o.get("enabled", True) and o["date"] == day[5:]), None)
+
+
 def pick_proverb(state, proverb_id=None, exclude=()):
     """Next unposted proverb in a fixed shuffled order (so reruns pick the same one)."""
     rows = load_proverbs()
@@ -50,7 +71,7 @@ def pick_proverb(state, proverb_id=None, exclude=()):
         return next(r for r in rows if r["id"] == int(proverb_id))
     order = rows[:]
     random.Random(1864).shuffle(order)
-    done = set(map(int, state["posted"])) | set(exclude)
+    done = {int(k) for k in state["posted"] if str(k).isdigit()} | set(exclude)
     for r in order:
         if r["id"] not in done:
             return r

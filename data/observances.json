@@ -1,0 +1,347 @@
+[
+ {
+  "id": "language-day",
+  "date": "03-14",
+  "enabled": true,
+  "tone": "celebration",
+  "title_en": "International Circassian Language Day",
+  "title_ar": "اليوم العالمي للُّغة الشركسية",
+  "native": "Адыгабзэ · Адыгэбзэ",
+  "date_en": "14 March",
+  "date_ar": "١٤ آذار",
+  "proverb_ids": [
+   553,
+   580,
+   40
+  ],
+  "hashtags": [
+   "CircassianLanguage",
+   "Adyghe",
+   "Kabardian",
+   "Circassian"
+  ],
+  "slides": [
+   {
+    "en": "On 14 March 1855 the first Circassian alphabet was published, in Tbilisi, by the educator Umar Bersey. This day remembers it.",
+    "ar": "في ١٤ آذار ١٨٥٥ نُشرت في تبليسي أولى الأبجديات الشركسية، على يد المربّي عمر بيرسي. وفي هذا اليوم نتذكّر ذلك."
+   },
+   {
+    "en": "That alphabet was based on the Arabic script. Today Circassian is written mainly in a modified Cyrillic alphabet, and Latin letters are also used in the diaspora.",
+    "ar": "كانت تلك الأبجدية قائمة على الحروف العربية. وتُكتب الشركسية اليوم بأبجدية سيريلية معدَّلة في الأساس، كما تُستخدم الحروف اللاتينية في الشتات."
+   },
+   {
+    "en": "Adyghe and Kabardian are the two literary standards of Circassian, and speakers call both Adyghe. UNESCO lists the language as vulnerable, so every word spoken, written and passed on counts.",
+    "ar": "الأديغية والقبردية هما المعياران الأدبيان للُّغة الشركسية، ويسمّي أهلهما اللغتين معاً «أديغة». وتصنّف اليونسكو اللغة ضمن اللغات «الضعيفة»، لذا فكل كلمة تُقال وتُكتب وتُنقل إلى الأبناء لها وزنها."
+   }
+  ]
+ },
+ {
+  "id": "flag-day",
+  "date": "04-25",
+  "enabled": true,
+  "tone": "celebration",
+  "title_en": "Circassian Flag Day",
+  "title_ar": "يوم العلم الشركسي",
+  "native": "Адыгэ нып",
+  "date_en": "25 April",
+  "date_ar": "٢٥ نيسان",
+  "proverb_ids": [
+   619,
+   789,
+   415
+  ],
+  "hashtags": [
+   "CircassianFlag",
+   "Circassian",
+   "Adyghe",
+   "Kabardian"
+  ],
+  "slides": [
+   {
+    "en": "Every 25 April Circassians around the world mark Flag Day. It was declared in 2010 by the Adyghe Parliament (Adyghe Khase) of Adygea, which called on the diaspora to observe it.",
+    "ar": "في ٢٥ نيسان من كل عام يحتفل الشركس حول العالم بيوم العلم. أعلنه عام ٢٠١٠ البرلمان الشركسي (أديغه خاسه) في أديغيا، ودعا الشتات كلّه إلى إحيائه."
+   },
+   {
+    "en": "The flag is a green field with twelve golden stars and three crossed golden arrows. It was created in the early 1830s and adopted in 1836. The Republic of Adygea has used it as its official flag since 1992.",
+    "ar": "العلم حقلٌ أخضر عليه اثنتا عشرة نجمة ذهبية وثلاثة سهام ذهبية متقاطعة. صُمّم في مطلع ثلاثينيات القرن التاسع عشر واعتُمد عام ١٨٣٦، وتعتمده جمهورية أديغيا علماً رسمياً لها منذ عام ١٩٩٢."
+   },
+   {
+    "en": "The twelve stars are traditionally read as the Circassian tribes. On this day, communities from Maykop to the diaspora gather for concerts, dances and processions carrying the flag.",
+    "ar": "تُقرأ النجوم الاثنتا عشرة تقليدياً على أنها قبائل الشركس. وفي هذا اليوم تجتمع الجاليات، من مايكوب إلى بلدان الشتات، في حفلات ورقصات ومسيرات يُرفع فيها العلم."
+   }
+  ]
+ },
+ {
+  "id": "remembrance-day",
+  "date": "05-21",
+  "enabled": true,
+  "tone": "mourning",
+  "title_en": "Circassian Day of Remembrance and Mourning",
+  "title_ar": "يوم الذكرى والحداد الشركسي",
+  "native": "Шъыгъо-шӏэжъ маф",
+  "date_en": "21 May",
+  "date_ar": "٢١ أيار",
+  "proverb_ids": [
+   77,
+   81,
+   169
+  ],
+  "hashtags": [
+   "CircassianDayOfMourning",
+   "May21",
+   "Circassian",
+   "Adyghe"
+  ],
+  "slides": [
+   {
+    "en": "On 21 May 1864 Russia held a victory parade at Qbaada, today's Krasnaya Polyana, to mark the end of the Russo-Circassian War. For Circassians it was a tragedy.",
+    "ar": "في ٢١ أيار ١٨٦٤ أقام الجيش الروسي عرضاً عسكرياً احتفالاً بالنصر في قباده (كراسنايا بوليانا اليوم) إيذاناً بانتهاء الحرب الروسية الشركسية. أما بالنسبة إلى الشركس فقد كان يوم مأساة."
+   },
+   {
+    "en": "Most of the Circassian people were killed or driven from their homeland, mainly to the Ottoman Empire. Historians' estimates of the loss run from 80 to 97 percent of the population.",
+    "ar": "قُتل معظم الشعب الشركسي أو هُجِّر من وطنه، وكانت وجهة أغلبهم الدولة العثمانية. وتتراوح تقديرات المؤرخين لحجم الخسارة بين ٨٠٪ و٩٧٪ من السكان."
+   },
+   {
+    "en": "Since 1990 Circassians have set this day aside to remember the victims. It is marked in Adygea, Kabardino-Balkaria and Karachay-Cherkessia, and in Turkey, Jordan, Germany, the United States and across the diaspora.",
+    "ar": "منذ عام ١٩٩٠ يخصّص الشركس هذا اليوم لإحياء ذكرى الضحايا. ويُحيا في أديغيا وقبردينو بلقاريا وقراشاي تشركيسيا، وفي تركيا والأردن وألمانيا والولايات المتحدة وسائر بلدان الشتات."
+   }
+  ]
+ },
+ {
+  "id": "costume-day",
+  "date": "09-28",
+  "enabled": true,
+  "tone": "celebration",
+  "title_en": "Day of the Circassian National Costume",
+  "title_ar": "يوم الزيّ الشركسي التقليدي",
+  "native": "",
+  "date_en": "28 September",
+  "date_ar": "٢٨ أيلول",
+  "proverb_ids": [
+   360,
+   347,
+   486
+  ],
+  "hashtags": [
+   "CircassianCostume",
+   "Circassian",
+   "Adyghe",
+   "Kabardian"
+  ],
+  "slides": [
+   {
+    "en": "Every 28 September, museums and cultural centres in Adygea, Kabardino-Balkaria and Shapsugia hold exhibitions of historical costume, fashion shows and competitions for designers.",
+    "ar": "في ٢٨ أيلول من كل عام تقيم المتاحف والمراكز الثقافية في أديغيا وقبردينو بلقاريا وشابسوغيا معارض للأزياء التاريخية وعروض أزياء ومسابقات للمصمّمين."
+   },
+   {
+    "en": "The date is the birthday of Yuri Stash, born in 1931 and remembered as Adygea's first national Circassian couturier. The day was launched on the initiative of the Adyghe Khase.",
+    "ar": "التاريخ هو يوم ميلاد يوري ستاش المولود عام ١٩٣١، ويُذكر بوصفه أول مصمّم أزياء قومي شركسي في أديغيا. وقد انطلق هذا اليوم بمبادرة من «أديغه خاسه»."
+   },
+   {
+    "en": "The women's dress, the sae, is traditionally decorated with gold embroidery and forged clasps and worn with a tall hat. The men's costume stands for dignity.",
+    "ar": "يُزيَّن فستان المرأة، «الساي»، تقليدياً بالتطريز الذهبي وبمشابك مطروقة، وتُلبس معه قبعة عالية. أما الزيّ الرجالي فهو رمزٌ للوقار والكرامة."
+   }
+  ]
+ },
+ {
+  "id": "new-year",
+  "date": "03-21",
+  "enabled": true,
+  "tone": "celebration",
+  "title_en": "Circassian New Year",
+  "title_ar": "رأس السنة الشركسية",
+  "native": "",
+  "date_en": "21 March",
+  "date_ar": "٢١ آذار",
+  "proverb_ids": [
+   556,
+   125,
+   631
+  ],
+  "hashtags": [
+   "CircassianNewYear",
+   "Circassian",
+   "Adyghe",
+   "Nowruz"
+  ],
+  "slides": [
+   {
+    "en": "The Circassian New Year arrives with the spring equinox, on the night of 21–22 March, and the festivities can last up to three days. It marks the renewal of nature and the start of a new cycle.",
+    "ar": "تحلّ السنة الشركسية الجديدة مع الاعتدال الربيعي، في ليلة ٢١–٢٢ آذار، وقد تمتد الاحتفالات إلى ثلاثة أيام. وهي رمزٌ لتجدّد الطبيعة وبداية دورة جديدة."
+   },
+   {
+    "en": "Dances, called jagu, are at the heart of the celebration. Traditional foods include pies with cheese and the meat of a black sheep, and villages hold torchlight marches led by an elder.",
+    "ar": "الرقصات، المعروفة بـ«جَغو»، هي قلب الاحتفال. ومن أطعمته التقليدية فطائر الجبن ولحم الخروف الأسود، وتُقام في القرى مسيرات بالمشاعل يتقدّمها كبير القرية."
+   },
+   {
+    "en": "Today the main festival is held in Maykop, Adygea, with a ritual tree, a concert and Circassian dishes. It is a revived tradition and Circassians differ on its place today: it is not celebrated in Kabardino-Balkaria or Karachay-Cherkessia.",
+    "ar": "يُقام المهرجان الرئيسي اليوم في مايكوب بأديغيا، مع «شجرة الطقوس» وحفل غنائي وأطباق شركسية. وهو تقليد أُعيد إحياؤه، ويختلف الشركس في مكانته اليوم؛ فلا يُحتفل به في قبردينو بلقاريا ولا في قراشاي تشركيسيا."
+   }
+  ]
+ },
+ {
+  "id": "womens-day",
+  "date": "03-08",
+  "enabled": true,
+  "tone": "celebration",
+  "type": "proverbs",
+  "title_en": "International Women's Day",
+  "title_ar": "اليوم العالمي للمرأة",
+  "native": "",
+  "date_en": "8 March",
+  "date_ar": "٨ آذار",
+  "proverb_ids": [
+   796,
+   831,
+   612
+  ],
+  "showcase_ids": [
+   796,
+   612,
+   831,
+   806
+  ],
+  "intro_en": "Circassian proverbs for International Women's Day.",
+  "intro_ar": "أمثال شركسية في اليوم العالمي للمرأة.",
+  "hashtags": [
+   "WomensDay",
+   "Circassian",
+   "CircassianProverbs",
+   "Adyghe"
+  ],
+  "slides": []
+ },
+ {
+  "id": "health-day",
+  "date": "04-07",
+  "enabled": true,
+  "tone": "celebration",
+  "type": "proverbs",
+  "title_en": "World Health Day",
+  "title_ar": "يوم الصحة العالمي",
+  "native": "",
+  "date_en": "7 April",
+  "date_ar": "٧ نيسان",
+  "proverb_ids": [
+   642,
+   435,
+   778
+  ],
+  "showcase_ids": [
+   642,
+   702,
+   435,
+   764
+  ],
+  "intro_en": "Circassian proverbs for World Health Day.",
+  "intro_ar": "أمثال شركسية في يوم الصحة العالمي.",
+  "hashtags": [
+   "WorldHealthDay",
+   "Circassian",
+   "CircassianProverbs",
+   "Adyghe"
+  ],
+  "slides": []
+ },
+ {
+  "id": "mens-day",
+  "date": "11-19",
+  "enabled": true,
+  "tone": "celebration",
+  "type": "proverbs",
+  "title_en": "International Men's Day",
+  "title_ar": "اليوم العالمي للرجل",
+  "native": "",
+  "date_en": "19 November",
+  "date_ar": "١٩ تشرين الثاني",
+  "proverb_ids": [
+   354,
+   290,
+   718
+  ],
+  "showcase_ids": [
+   290,
+   1070,
+   354,
+   718
+  ],
+  "intro_en": "Circassian proverbs for International Men's Day.",
+  "intro_ar": "أمثال شركسية في اليوم العالمي للرجل.",
+  "hashtags": [
+   "MensDay",
+   "Circassian",
+   "CircassianProverbs",
+   "Adyghe"
+  ],
+  "slides": []
+ },
+ {
+  "id": "childrens-day",
+  "date": "11-20",
+  "enabled": true,
+  "tone": "celebration",
+  "type": "proverbs",
+  "title_en": "Universal Children's Day",
+  "title_ar": "اليوم العالمي للطفل",
+  "native": "",
+  "date_en": "20 November",
+  "date_ar": "٢٠ تشرين الثاني",
+  "proverb_ids": [
+   846,
+   617,
+   614
+  ],
+  "showcase_ids": [
+   617,
+   846,
+   614,
+   249
+  ],
+  "intro_en": "Circassian proverbs for Universal Children's Day.",
+  "intro_ar": "أمثال شركسية في اليوم العالمي للطفل.",
+  "hashtags": [
+   "ChildrensDay",
+   "Circassian",
+   "CircassianProverbs",
+   "Adyghe"
+  ],
+  "slides": []
+ },
+ {
+  "id": "dighaghaz",
+  "date": "12-22",
+  "enabled": true,
+  "tone": "celebration",
+  "title_en": "Dighaghaz, the Winter Solstice",
+  "title_ar": "ديغاغاز: الانقلاب الشتوي",
+  "native": "Дыгъэгъазэ · Тыгъэгъаз",
+  "date_en": "22 December",
+  "date_ar": "٢٢ كانون الأول",
+  "proverb_ids": [
+   558,
+   509,
+   853
+  ],
+  "hashtags": [
+   "Dighaghaz",
+   "WinterSolstice",
+   "Circassian",
+   "Adyghe",
+   "Kabardian"
+  ],
+  "slides": [
+   {
+    "en": "Dighaghaz is the old Circassian name for December, \"the turning of the sun\". On the solstice, 22 December, the sun reaches its lowest point and begins her return, bringing warmth back to the earth.",
+    "ar": "«ديغاغاز» هو الاسم الشركسي القديم لشهر كانون الأول، ومعناه «انعطاف الشمس». ففي الانقلاب الشتوي، ٢٢ كانون الأول، تبلغ الشمس أدنى نقطة لها ثم تبدأ رحلة العودة، فتعيد الدفء إلى الأرض."
+   },
+   {
+    "en": "In Circassian belief the sun was a goddess, Dighe. That night families stayed awake together. A hawthorn branch with seven forks was decorated in the courtyard, crowned with a round of smoked red cheese, and a beeswax candle was set on each fork.",
+    "ar": "في المعتقد الشركسي كانت الشمس إلهة اسمها «ديغه». وفي تلك الليلة يسهر أهل البيت معاً. تُزيَّن في الفناء غصن زعرور ذو سبع شُعَب، يعلوه قرص من الجبن الأحمر المدخّن، وتُثبَّت على كل شعبة شمعة من شمع العسل."
+   },
+   {
+    "en": "The youngest married woman of the house lit the candles, facing east. The elder then spoke the prayer and toast, the branch was carried indoors, and the family sat to a great feast.",
+    "ar": "كانت أصغر النساء المتزوجات في البيت تُشعل الشموع وهي متجهة نحو الشرق. ثم يلقي كبير الأسرة الدعاء والنخب، ويُدخَل الغصن إلى البيت، وتجتمع العائلة على مأدبة كبيرة."
+   }
+  ]
+ }
+]

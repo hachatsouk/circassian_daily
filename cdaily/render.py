@@ -140,10 +140,13 @@ def _foot(p, right=""):
 KINDS = {"proverb": ("Circassian Proverb", "مثل شركسي")}
 
 
-def _kind(p):
-    en, ar = KINDS.get(p.get("kind", "proverb"), KINDS["proverb"])
+def _label(en, ar):
     return (f'<div class="kind"><span class="k-en">{html.escape(en)}</span><span class="k-dot">·</span>'
             f'<span class="ar">{html.escape(ar)}</span></div>')
+
+
+def _kind(p):
+    return _label(*KINDS.get(p.get("kind", "proverb"), KINDS["proverb"]))
 
 
 def cover(p, c, size):
@@ -201,6 +204,104 @@ def slides(p, c, size):
     for i in range(0, len(words), per):
         out.append(word_slide(p, c, words[i:i + per], i + 1, len(words), size))
     out.append(closing(p, c, size))
+    return out
+
+
+# ---------- observance posts (a Circassian day, written and checked in data/observances.json) ----------
+OBS_LABEL = ("Circassian Observance", "مناسبة شركسية")
+OBS_MOTIF = ('<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3">'
+             '<path d="M100 10 L190 100 L100 190 L10 100 Z"/><path d="M100 40 L160 100 L100 160 L40 100 Z"/>'
+             '<path d="M100 70 L130 100 L100 130 L70 100 Z"/><circle cx="100" cy="100" r="6" fill="currentColor"/></svg>')
+
+
+def obs_design(ob, day):
+    """A sober look for a day of mourning; otherwise a rotating look that differs from that day's proverb post."""
+    if ob.get("tone") == "mourning":
+        return dict(bg="#1C1B1A", bg2="#0A0A09", ink="#EFEAE0", accent="#B9B2A3", muted="#9A948A", font="display",
+                    layout="centered", grad="radial", motif_svg=OBS_MOTIF)
+    st = STYLES[(_dt.date.fromisoformat(day).toordinal() + 3) % len(STYLES)]
+    return dict({k: v for k, v in st.items() if k != "name"}, layout="centered", motif_svg=OBS_MOTIF)
+
+
+def _obs_top(ob):
+    logo = _logo() or f'<div class="brand">{HANDLE}</div>'
+    return f'<div class="top">{logo}<div class="chip">{html.escape(ob["date_en"])}</div></div>'
+
+
+def _obs_foot(label_ar=None):
+    return (f'<div class="foot"><div>{HANDLE}</div>'
+            f'<div class="ar" style="font-size:26px">{html.escape(label_ar or OBS_LABEL[1])}</div></div>')
+
+
+def obs_cover(ob, d, size, sub_en="", sub_ar=""):
+    native = f'<div class="lat">{html.escape(ob["native"])}</div>' if ob.get("native") else ""
+    body = (_obs_top(ob) + '<div class="body">' + _label(*OBS_LABEL) +
+            f'<div class="cyr" style="font-size:{_fit(ob["title_en"], 84, 56, 24, 60)}px">{html.escape(ob["title_en"])}</div>'
+            f'{native}<div class="rule"></div>'
+            f'<div class="ar" style="font-size:{_fit(ob["title_ar"], 64, 46, 20, 50)}px">{html.escape(ob["title_ar"])}</div>'
+            f'<div class="kicker">{html.escape(ob["date_en"])} · <span class="ar" style="letter-spacing:0">{html.escape(ob["date_ar"])}</span></div>'
+            + (f'<div class="note">{html.escape(sub_en)}</div><div class="note ar">{html.escape(sub_ar)}</div>' if sub_en else "")
+            + '</div>' + _obs_foot())
+    return _page(body, d, size)
+
+
+def obs_text(ob, i, d, size):
+    sl, n = ob["slides"][i], len(ob["slides"])
+    last = f'<div class="kicker" style="margin-top:14px">Follow {HANDLE}</div>' if i == n - 1 else ""
+    body = (_obs_top(ob) + f'<div class="body"><div class="kicker">{i + 1} / {n}</div>'
+            f'<div class="en" style="font-size:{_fit(sl["en"], 46, 38, 120, 260)}px">{html.escape(sl["en"])}</div>'
+            '<div class="rule"></div>'
+            f'<div class="ar" style="font-size:{_fit(sl["ar"], 44, 36, 120, 260)}px">{html.escape(sl["ar"])}</div>{last}</div>'
+            + _obs_foot(ob.get("foot_ar")))
+    return _page(body, d, size)
+
+
+def obs_proverb(ob, row, i, n, d, size):
+    """One proverb of a 'proverbs' observance: Circassian, transliteration, Arabic, English."""
+    last = f'<div class="kicker" style="margin-top:14px">Follow {HANDLE}</div>' if i == n - 1 else ""
+    cyr = row["circassian"]
+    body = (_obs_top(ob) + f'<div class="body"><div class="kicker">{i + 1} / {n}</div>'
+            f'<div class="cyr" style="font-size:{_fit(cyr, 70, 46, 28, 90)}px">{html.escape(cyr)}</div>'
+            f'<div class="lat">{html.escape(row["latin"])}</div><div class="rule"></div>'
+            f'<div class="ar" style="font-size:{_fit(row["arabic"], 52, 38, 40, 140)}px">{html.escape(row["arabic"])}</div>'
+            f'<div class="en" style="font-size:{_fit(row["english"], 44, 34, 60, 170)}px">{html.escape(row["english"])}</div>{last}</div>'
+            + _obs_foot())
+    return _page(body, d, size)
+
+
+def obs_slides(ob, day, size=FEED):
+    d = obs_design(ob, day)
+    if ob.get("type") == "proverbs":
+        from .core import load_proverbs
+        rows = {r["id"]: r for r in load_proverbs()}
+        ids = ob["showcase_ids"]
+        sub = dict(ob, slides=[])
+        return [obs_cover(dict(ob, native=ob.get("native") or ""), d, size, ob["intro_en"], ob["intro_ar"])] + \
+               [obs_proverb(ob, rows[i], k, len(ids), d, size) for k, i in enumerate(ids)]
+    return [obs_cover(ob, d, size)] + [obs_text(ob, i, d, size) for i in range(len(ob["slides"]))]
+
+
+MONTH_LABEL = ("Circassian Month", "شهر شركسي")
+
+
+def month_slides(m, day, size=FEED):
+    """The 1st of the month: the month's name in Kabardian and Adyghe, then (when written) an insight slide."""
+    d = obs_design({}, day)
+    ob = {"date_en": f"1 {m['en']}"}
+    same = m["kab"] == m["ady"]
+    def line(txt, tag):
+        return (f'<div class="cyr" style="font-size:{_fit(txt, 112, 72, 10, 16)}px">{html.escape(txt)}</div>'
+                f'<div class="kicker">{tag}</div>')
+    names = line(m["kab"], "Kabardian · Adyghe" if same else "Kabardian · قبردي")
+    if not same:
+        names += '<div class="rule"></div>' + line(m["ady"], "Adyghe · أديغي")
+    body = (_obs_top(ob) + '<div class="body">' + _label(*MONTH_LABEL) + names + '<div class="rule"></div>'
+            f'<div class="en" style="font-size:54px">{html.escape(m["en"])}</div>'
+            f'<div class="ar" style="font-size:54px">{html.escape(m["ar"])}</div></div>' + _obs_foot(MONTH_LABEL[1]))
+    out = [_page(body, d, size)]
+    if m.get("insight_en"):
+        ob = dict(ob, foot_ar=MONTH_LABEL[1], slides=[{"en": m["insight_en"], "ar": m["insight_ar"]}])
+        out.append(obs_text(ob, 0, d, size))
     return out
 
 

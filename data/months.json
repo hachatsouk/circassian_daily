@@ -1,0 +1,122 @@
+[
+ {
+  "month": 1,
+  "kab": "щылэ маз",
+  "ady": "щылэ маз",
+  "en": "January",
+  "ar": "كانون الثاني",
+  "insight_en": "",
+  "insight_ar": "",
+  "enabled": true
+ },
+ {
+  "month": 2,
+  "kab": "мэзай",
+  "ady": "мэзай",
+  "en": "February",
+  "ar": "شباط",
+  "insight_en": "",
+  "insight_ar": "",
+  "enabled": true
+ },
+ {
+  "month": 3,
+  "kab": "гъэтхапэ",
+  "ady": "гъэтхапэ",
+  "en": "March",
+  "ar": "آذار",
+  "insight_en": "",
+  "insight_ar": "",
+  "enabled": true
+ },
+ {
+  "month": 4,
+  "kab": "гъэтхэкумазэ",
+  "ady": "мэлылъфэгъу",
+  "en": "April",
+  "ar": "نيسان",
+  "insight_en": "",
+  "insight_ar": "",
+  "enabled": true
+ },
+ {
+  "month": 5,
+  "kab": "вэныгъуэ",
+  "ady": "жъоныгъуакӏ",
+  "en": "May",
+  "ar": "أيار",
+  "insight_en": "",
+  "insight_ar": "",
+  "enabled": true
+ },
+ {
+  "month": 6,
+  "kab": "мэкъуэгъуэ",
+  "ady": "мэкъуогъу",
+  "en": "June",
+  "ar": "حزيران",
+  "insight_en": "",
+  "insight_ar": "",
+  "enabled": true
+ },
+ {
+  "month": 7,
+  "kab": "бэдзэуэгъу",
+  "ady": "бэдзэогъу",
+  "en": "July",
+  "ar": "تموز",
+  "insight_en": "",
+  "insight_ar": "",
+  "enabled": true
+ },
+ {
+  "month": 8,
+  "kab": "шыщхьэӏу",
+  "ady": "шышъхьэӏу",
+  "en": "August",
+  "ar": "آب",
+  "insight_en": "",
+  "insight_ar": "",
+  "enabled": true
+ },
+ {
+  "month": 9,
+  "kab": "ӏуэныгъуэ",
+  "ady": "ӏоныгъу",
+  "en": "September",
+  "ar": "أيلول",
+  "insight_en": "",
+  "insight_ar": "",
+  "enabled": true
+ },
+ {
+  "month": 10,
+  "kab": "жэпуэгъуэ",
+  "ady": "чъэпыогъу",
+  "en": "October",
+  "ar": "تشرين الأول",
+  "insight_en": "",
+  "insight_ar": "",
+  "enabled": true
+ },
+ {
+  "month": 11,
+  "kab": "шэкӏуэгъуэ",
+  "ady": "шэкӏогъу",
+  "en": "November",
+  "ar": "تشرين الثاني",
+  "insight_en": "",
+  "insight_ar": "",
+  "enabled": true
+ },
+ {
+  "month": 12,
+  "kab": "дыгъэгъаз",
+  "ady": "тыгъэгъаз",
+  "en": "December",
+  "ar": "كانون الأول",
+  "insight_en": "Dighaghaz, \"the turning of the sun\", is the old name for December. The winter solstice, on 22 December, is when the sun turns back toward the earth.",
+  "insight_ar": "«ديغاغاز»، أي «انعطاف الشمس»، هو الاسم القديم لشهر كانون الأول. ففي الانقلاب الشتوي، ٢٢ كانون الأول، تعود الشمس متجهة نحو الأرض.",
+  "enabled": true
+ }
+]
