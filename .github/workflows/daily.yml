@@ -1,7 +1,7 @@
 name: Daily proverb
 on:
   schedule:
-    # GitHub's timer is unreliable, so each run keeps the next 3 days queued in Buffer, each at 08:00 Amman.
+    # GitHub's timer is unreliable, so each run keeps the next 3 days queued in Buffer, each at 12:00 Amman.
     # 3 days = 9 Buffer posts; Buffer's plan allows 10 scheduled posts, so never raise DAYS_AHEAD above 3.
     # If Buffer refuses anything the run stops with an error; nothing is ever posted early.
     - cron: "17 2 * * *"       # 05:17 in Amman
@@ -24,7 +24,8 @@ jobs:
       MEDIA_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/output
       TIMEZONE: Asia/Amman
       DAYS_AHEAD: "3"
-      POST_TIME: "08:00"
+      POST_TIME: "12:00"
+      OBS_POST_TIME: "18:00"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
