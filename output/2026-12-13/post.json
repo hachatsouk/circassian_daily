@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-13",
+ "proverb": {
+  "id": 576,
+  "dialect": "adyghe",
+  "circassian": "УышӀэнгъэ хахъумэ уигулъытэ хигъахъо",
+  "latin": "Wısh'enghe xakhume wigulhıte xighakho",
+  "english": "As your knowledge grows, so does your understanding.",
+  "arabic": "كلما ازددت علمًا ازددت حكمة.",
+  "theme": "Wisdom & knowledge",
+  "source": "أمثال شركسية / Адыгэ Гушыӏэжъыхэр, International Circassian Club (adiga.org), 2008 (PDF supplied by MA)",
+  "other_dialect_form": ""
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "УышӀэнгъэ",
+    "en": "your knowledge",
+    "ar": "معرفتك",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "хахъумэ",
+    "en": "as it grows",
+    "ar": "كلما ازداد",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "уигулъытэ",
+    "en": "your understanding",
+    "ar": "فهمك",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "хигъахъо",
+    "en": "it increases too",
+    "ar": "يزداد أيضًا",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   }
+  ],
+  "meaning_en": "Knowledge and understanding grow together. The more a person learns, the deeper and wiser their understanding becomes.",
+  "meaning_ar": "المعرفة والفهم ينموان معًا. كلما تعلّم الإنسان أكثر، ازداد فهمه عمقًا وحكمة.",
+  "caption": "УышӀэнгъэ хахъумэ уигулъытэ хигъахъо\nAs your knowledge grows, so does your understanding.\n\nA Circassian proverb on wisdom and learning.\n\nكلما ازددت علمًا ازددت حكمة.\nمثل شركسي عن الحكمة والمعرفة.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "CircassianProverbs",
+   "Proverb",
+   "Wisdom",
+   "Knowledge",
+   "ProverbOfTheDay",
+   "Caucasus",
+   "شركسي",
+   "الشركس",
+   "حكمة",
+   "أمثال"
+  ],
+  "design": {
+   "bg": "#86202A",
+   "bg2": "#420B12",
+   "ink": "#FBEFE3",
+   "accent": "#F2C14E",
+   "muted": "#E6BDB4",
+   "layout": "left",
+   "font": "serif",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"2\"><circle cx=\"200\" cy=\"190\" r=\"60\"/><circle cx=\"200\" cy=\"190\" r=\"100\"/><circle cx=\"200\" cy=\"190\" r=\"140\"/><circle cx=\"200\" cy=\"190\" r=\"180\"/></g><line x1=\"60\" y1=\"340\" x2=\"340\" y2=\"340\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M190 340 C192 300 196 270 200 230 C204 270 208 300 210 340 Z\" fill=\"currentColor\"/><g stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M200 280 C170 270 150 250 140 225\"/><path d=\"M200 265 C230 255 250 235 262 210\"/><path d=\"M200 235 C185 215 178 195 178 170\"/><path d=\"M200 230 C215 210 222 190 222 165\"/></g><g fill=\"currentColor\"><circle cx=\"138\" cy=\"218\" r=\"16\"/><circle cx=\"264\" cy=\"203\" r=\"16\"/><circle cx=\"178\" cy=\"160\" r=\"16\"/><circle cx=\"222\" cy=\"155\" r=\"16\"/><circle cx=\"200\" cy=\"120\" r=\"20\"/></g><g fill=\"currentColor\" fill-opacity=\"0.5\"><circle cx=\"150\" cy=\"260\" r=\"8\"/><circle cx=\"250\" cy=\"250\" r=\"8\"/><circle cx=\"160\" cy=\"195\" r=\"7\"/><circle cx=\"242\" cy=\"185\" r=\"7\"/></g><polygon points=\"200,50 208,66 200,82 192,66\" fill=\"currentColor\"/></svg>",
+   "angle": 135,
+   "style": "pomegranate"
+  }
+ },
+ "caption": "УышӀэнгъэ хахъумэ уигулъытэ хигъахъо\n\nكلما ازددت علمًا ازددت حكمة.\nAs your knowledge grows, so does your understanding.\n\nУышӀэнгъэ хахъумэ уигулъытэ хигъахъо\nAs your knowledge grows, so does your understanding.\n\nA Circassian proverb on wisdom and learning.\n\nكلما ازددت علمًا ازددت حكمة.\nمثل شركسي عن الحكمة والمعرفة.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#Circassian #Adyghe #CircassianProverbs #Proverb #Wisdom #Knowledge #ProverbOfTheDay #Caucasus #شركسي #الشركس #حكمة #أمثال",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
