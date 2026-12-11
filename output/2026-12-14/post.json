@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-14",
+ "proverb": {
+  "id": 709,
+  "dialect": "adyghe",
+  "circassian": "КӀыщ ощынчъэ",
+  "latin": "K'ısch oschınchhe",
+  "english": "The blacksmith's own shop has no axe.",
+  "arabic": "دكّان الحدّاد بلا فأس.",
+  "theme": "Work & patience",
+  "source": "Çerkes Atasözleri [Адыгэ ГущыӀэжъхэр-Псалъэжьхэр], e-book, Adana, 2023, ISBN 978-605-65691-2-8 (PDF supplied by MA)",
+  "other_dialect_form": "КӀыщ уэщыншэщ"
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "КӀыщ",
+    "en": "blacksmith's (shop)",
+    "ar": "دكّان الحدّاد",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "ощынчъэ",
+    "en": "has no axe",
+    "ar": "بلا فأس",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   }
+  ],
+  "meaning_en": "The proverb describes a craftsman whose own workshop lacks the very tool he makes for others. It reminds that people who serve others' needs often leave their own needs for later.",
+  "meaning_ar": "يصف المثل صانعًا تخلو ورشته من الأداة التي يصنعها لغيره. ويذكّر بأن من يقضي حاجات الآخرين كثيرًا ما يؤجّل حاجاته هو.",
+  "caption": "КӀыщ ощынчъэ (K'ısch oschınchhe)\nThe blacksmith's own shop has no axe.\nAn Adyghe proverb on work and patience: the maker of tools often goes without them himself.\n\nКӀыщ ощынчъэ\nدكّان الحدّاد بلا فأس.\nمثل أديغي عن العمل والصبر: صانع الأدوات كثيرًا ما يبقى بلا أداة لنفسه.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "CircassianProverbs",
+   "ProverbOfTheDay",
+   "Blacksmith",
+   "WorkAndPatience",
+   "Adyghabze",
+   "Caucasus",
+   "شركسي",
+   "أمثال_شركسية",
+   "حكمة",
+   "القوقاز"
+  ],
+  "design": {
+   "bg": "#E3E8CF",
+   "bg2": "#C3CDA2",
+   "ink": "#26301A",
+   "accent": "#55692A",
+   "muted": "#5E6650",
+   "layout": "left",
+   "font": "serif",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"200\" cy=\"200\" r=\"170\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"200\" r=\"150\" fill=\"currentColor\" fill-opacity=\"0.06\"/><g fill=\"currentColor\"><polygon points=\"100,230 40,242 100,262\"/><rect x=\"100\" y=\"230\" width=\"200\" height=\"32\" rx=\"3\"/><polygon points=\"150,262 250,262 236,312 164,312\"/><rect x=\"125\" y=\"312\" width=\"150\" height=\"32\" rx=\"3\"/></g><g fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.6\" stroke-width=\"5\" stroke-dasharray=\"10 8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"150\" y1=\"80\" x2=\"260\" y2=\"195\"/><polygon points=\"120,70 175,50 200,100 150,110\"/></g><g fill=\"currentColor\" fill-opacity=\"0.8\"><circle cx=\"290\" cy=\"205\" r=\"5\"/><circle cx=\"320\" cy=\"180\" r=\"4\"/><circle cx=\"310\" cy=\"225\" r=\"3\"/><circle cx=\"270\" cy=\"180\" r=\"3\"/></g><g stroke=\"currentColor\" stroke-opacity=\"0.7\" stroke-width=\"3\" stroke-linecap=\"round\"><line x1=\"335\" y1=\"150\" x2=\"350\" y2=\"135\"/><line x1=\"300\" y1=\"160\" x2=\"308\" y2=\"142\"/><line x1=\"345\" y1=\"200\" x2=\"362\" y2=\"198\"/></g></svg>",
+   "light": true,
+   "angle": 200,
+   "style": "sage"
+  }
+ },
+ "caption": "КӀыщ ощынчъэ\n\nدكّان الحدّاد بلا فأس.\nThe blacksmith's own shop has no axe.\n\nКӀыщ ощынчъэ (K'ısch oschınchhe)\nThe blacksmith's own shop has no axe.\nAn Adyghe proverb on work and patience: the maker of tools often goes without them himself.\n\nКӀыщ ощынчъэ\nدكّان الحدّاد بلا فأس.\nمثل أديغي عن العمل والصبر: صانع الأدوات كثيرًا ما يبقى بلا أداة لنفسه.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#Circassian #Adyghe #CircassianProverbs #ProverbOfTheDay #Blacksmith #WorkAndPatience #Adyghabze #Caucasus #شركسي #أمثال_شركسية #حكمة #القوقاز",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
