@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-15",
+ "proverb": {
+  "id": 933,
+  "dialect": "kabardian",
+  "circassian": "ХъуэхъукӀэ узэхыхьэу, хъуэнкӀэ узэхэмыкӀыж",
+  "latin": "Khwekhuk'e uzexıheu, khwenk'e uzexemık'ızh",
+  "english": "Do not come in with a blessing and go out with a curse.",
+  "arabic": "لا تدخل بالدعاء وتخرج بالشتيمة.",
+  "theme": "Honour & character",
+  "source": "Çerkes Atasözleri [Адыгэ ГущыӀэжъхэр-Псалъэжьхэр], e-book, Adana, 2023, ISBN 978-605-65691-2-8 (PDF supplied by MA)",
+  "other_dialect_form": ""
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "ХъуэхъукӀэ",
+    "en": "with a blessing",
+    "ar": "بالدعاء",
+    "note_en": "Instrumental case form of хъуэхъу 'blessing', with the suffix -кӀэ.",
+    "note_ar": "صيغة الحالة الأداتية من «хъуэхъу» (دعاء، تهنئة) مع اللاحقة -кӀэ.",
+    "unsure": false
+   },
+   {
+    "cyr": "узэхыхьэу",
+    "en": "you enter",
+    "ar": "تدخل",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "хъуэнкӀэ",
+    "en": "with a curse",
+    "ar": "بالشتيمة",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "узэхэмыкӀыж",
+    "en": "you do not go out",
+    "ar": "ولا تخرج",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   }
+  ],
+  "meaning_en": "A person should not enter a place with kind words and leave it with insults. Good conduct is kept from the greeting to the farewell.",
+  "meaning_ar": "لا ينبغي للإنسان أن يدخل مكانًا بالكلام الطيب ثم يخرج منه بالشتائم. فحسن الخلق يلازم المرء من التحية إلى الوداع.",
+  "caption": "Khwekhuk'e uzexıheu, khwenk'e uzexemık'ızh\nDo not come in with a blessing and go out with a curse.\nA reminder that character shows from the greeting to the farewell.\n\nХъуэхъукӀэ узэхыхьэу، хъуэнкӀэ узэхэмыкӀыж\nلا تدخل بالدعاء وتخرج بالشتيمة.\nتذكير بأن الخلق يظهر من التحية حتى الوداع.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "Kabardian",
+   "CircassianProverbs",
+   "Proverbs",
+   "Honour",
+   "Character",
+   "الشركس",
+   "الأمثال_الشركسية",
+   "أمثال",
+   "شركسي",
+   "Адыгэ"
+  ],
+  "design": {
+   "bg": "#222020",
+   "bg2": "#0E0D0C",
+   "ink": "#F5F0E6",
+   "accent": "#C9A227",
+   "muted": "#A39A8C",
+   "layout": "framed",
+   "font": "display",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M120 340 L120 180 A80 80 0 0 1 280 180 L280 340\"/><path d=\"M150 340 L150 185 A50 50 0 0 1 250 185 L250 340\" stroke-opacity=\"0.6\"/><line x1=\"90\" y1=\"340\" x2=\"310\" y2=\"340\"/></g><circle cx=\"200\" cy=\"72\" r=\"26\" fill=\"currentColor\" fill-opacity=\"0.9\"/><g stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-opacity=\"0.7\"><line x1=\"200\" y1=\"28\" x2=\"200\" y2=\"18\"/><line x1=\"160\" y1=\"72\" x2=\"150\" y2=\"72\"/><line x1=\"240\" y1=\"72\" x2=\"250\" y2=\"72\"/><line x1=\"169\" y1=\"41\" x2=\"162\" y2=\"34\"/><line x1=\"231\" y1=\"41\" x2=\"238\" y2=\"34\"/></g><path d=\"M200 340 L200 220\" stroke=\"currentColor\" stroke-width=\"6\" stroke-opacity=\"0.5\" fill=\"none\"/><path d=\"M200 300 Q170 290 165 262 Q195 266 200 300 Z\" fill=\"currentColor\" fill-opacity=\"0.6\"/><path d=\"M200 270 Q230 260 235 232 Q205 236 200 270 Z\" fill=\"currentColor\" fill-opacity=\"0.6\"/><polygon points=\"60,360 340,360 340,372 60,372\" fill=\"currentColor\" fill-opacity=\"0.4\"/></svg>",
+   "grad": "radial",
+   "style": "charcoal"
+  }
+ },
+ "caption": "ХъуэхъукӀэ узэхыхьэу, хъуэнкӀэ узэхэмыкӀыж\n\nلا تدخل بالدعاء وتخرج بالشتيمة.\nDo not come in with a blessing and go out with a curse.\n\nKhwekhuk'e uzexıheu, khwenk'e uzexemık'ızh\nDo not come in with a blessing and go out with a curse.\nA reminder that character shows from the greeting to the farewell.\n\nХъуэхъукӀэ узэхыхьэу، хъуэнкӀэ узэхэмыкӀыж\nلا تدخل بالدعاء وتخرج بالشتيمة.\nتذكير بأن الخلق يظهر من التحية حتى الوداع.\n\nKabardian dialect (East Circassian) · اللهجة القباردية (الشركسية الشرقية)\n\n#Circassian #Adyghe #Kabardian #CircassianProverbs #Proverbs #Honour #Character #الشركس #الأمثال_الشركسية #أمثال #شركسي #Адыгэ",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
