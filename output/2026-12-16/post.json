@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-16",
+ "proverb": {
+  "id": 934,
+  "dialect": "kabardian",
+  "circassian": "Хьилэр псалъэри лӀыгъэм и лъэр щӀиудащ",
+  "latin": "Hiler psalheri l'ıghem i lher sch'iudasch",
+  "english": "Cunning spoke, and tripped up courage.",
+  "arabic": "تكلَّمت الحيلة فأوقعت الشجاعة.",
+  "theme": "Courage, war & peace",
+  "source": "Çerkes Atasözleri [Адыгэ ГущыӀэжъхэр-Псалъэжьхэр], e-book, Adana, 2023, ISBN 978-605-65691-2-8 (PDF supplied by MA)",
+  "other_dialect_form": ""
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Хьилэр",
+    "en": "cunning, the trick",
+    "ar": "الحيلة",
+    "note_en": "Хьилэ 'cunning' with the absolutive suffix -р.",
+    "note_ar": "хьилэ بمعنى الحيلة مع لاحقة الحالة المطلقة -р.",
+    "unsure": false
+   },
+   {
+    "cyr": "псалъэри",
+    "en": "spoke, and",
+    "ar": "تكلّمت و",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "лӀыгъэм",
+    "en": "courage's, of courage",
+    "ar": "الشجاعة",
+    "note_en": "лӀыгъэ 'courage' with the oblique case suffix -м.",
+    "note_ar": "лӀыгъэ بمعنى الشجاعة مع لاحقة الحالة المائلة -м.",
+    "unsure": false
+   },
+   {
+    "cyr": "и",
+    "en": "its",
+    "ar": "له",
+    "note_en": "Third-person possessive prefix, 'his, her, its'.",
+    "note_ar": "بادئة الملكية للغائب بمعنى «له» أو «لها».",
+    "unsure": false
+   },
+   {
+    "cyr": "лъэр",
+    "en": "foot, leg",
+    "ar": "الرِّجل",
+    "note_en": "лъэ 'foot' with the absolutive suffix -р.",
+    "note_ar": "лъэ بمعنى الرِّجل مع لاحقة الحالة المطلقة -р.",
+    "unsure": false
+   },
+   {
+    "cyr": "щӀиудащ",
+    "en": "tripped, struck down",
+    "ar": "أوقعت، عثّرت",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   }
+  ],
+  "meaning_en": "Cunning can bring down even the bravest. Courage alone is not always enough against a well-placed trick.",
+  "meaning_ar": "الحيلة قد تُسقط أشجع الناس، فالشجاعة وحدها لا تكفي دائمًا في مواجهة خديعة مُحكمة.",
+  "caption": "Хьилэр псалъэри лӀыгъэм и лъэр щӀиудащ\n\"Cunning spoke, and tripped up courage.\" A Circassian proverb on the power of wit against bravery.\n\nتكلَّمت الحيلة فأوقعت الشجاعة.\nمثل شركسي عن قوة الحيلة أمام الشجاعة.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "Kabardian",
+   "CircassianProverbs",
+   "ProverbOfTheDay",
+   "Proverbs",
+   "Wisdom",
+   "الشركس",
+   "أمثال_شركسية",
+   "حكمة",
+   "الأديغة",
+   "Adyga"
+  ],
+  "design": {
+   "bg": "#C8643B",
+   "bg2": "#8E3B21",
+   "ink": "#FFF6EC",
+   "accent": "#FFE1B0",
+   "muted": "#F8D3BC",
+   "layout": "centered",
+   "font": "sans",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g><circle cx=\"200\" cy=\"200\" r=\"170\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"200\" r=\"150\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"2\"/></g><g><polygon points=\"95,95 165,170 235,170 305,95 295,240 200,330 105,240\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"6\" stroke-linejoin=\"round\"/><polygon points=\"125,135 160,180 125,215\" fill=\"currentColor\" fill-opacity=\"0.45\"/><polygon points=\"275,135 240,180 275,215\" fill=\"currentColor\" fill-opacity=\"0.45\"/><polygon points=\"150,215 175,228 160,240\" fill=\"currentColor\"/><polygon points=\"250,215 225,228 240,240\" fill=\"currentColor\"/><polygon points=\"180,285 220,285 200,315\" fill=\"currentColor\"/></g><g><line x1=\"40\" y1=\"365\" x2=\"360\" y2=\"365\" stroke=\"currentColor\" stroke-opacity=\"0.6\" stroke-width=\"4\"/><line x1=\"60\" y1=\"350\" x2=\"60\" y2=\"380\" stroke=\"currentColor\" stroke-opacity=\"0.6\" stroke-width=\"4\"/><line x1=\"340\" y1=\"350\" x2=\"340\" y2=\"380\" stroke=\"currentColor\" stroke-opacity=\"0.6\" stroke-width=\"4\"/></g></svg>",
+   "angle": 150,
+   "style": "terracotta"
+  }
+ },
+ "caption": "Хьилэр псалъэри лӀыгъэм и лъэр щӀиудащ\n\nتكلَّمت الحيلة فأوقعت الشجاعة.\nCunning spoke, and tripped up courage.\n\nХьилэр псалъэри лӀыгъэм и лъэр щӀиудащ\n\"Cunning spoke, and tripped up courage.\" A Circassian proverb on the power of wit against bravery.\n\nتكلَّمت الحيلة فأوقعت الشجاعة.\nمثل شركسي عن قوة الحيلة أمام الشجاعة.\n\nKabardian dialect (East Circassian) · اللهجة القباردية (الشركسية الشرقية)\n\n#Circassian #Adyghe #Kabardian #CircassianProverbs #ProverbOfTheDay #Proverbs #Wisdom #الشركس #أمثال_شركسية #حكمة #الأديغة #Adyga",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg",
+  "slide_08.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
