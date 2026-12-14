@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-17",
+ "proverb": {
+  "id": 195,
+  "dialect": "kabardian",
+  "circassian": "Бэлэрыгъ и Ӏыхьэр хьэм фӀешх",
+  "latin": "Belerıgh i 'ıher hem f'éshx",
+  "english": "The careless man's share is eaten by the dog.",
+  "arabic": "نصيبُ الغافل يأكله الكلب.",
+  "theme": "Work & patience",
+  "source": "Адыгэ псалъэжьхэр, section on counsel, upbringing and knowledge (circassian.ucoz.com)",
+  "other_dialect_form": "Бэлэрэгъ иӀахь хьэм шӀуешхы"
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Бэлэрыгъ",
+    "en": "the careless one",
+    "ar": "الغافل",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "и",
+    "en": "his, her",
+    "ar": "له، لها",
+    "note_en": "Possessive prefix meaning 'his' or 'her'.",
+    "note_ar": "بادئة ملكية بمعنى «له» أو «لها».",
+    "unsure": false
+   },
+   {
+    "cyr": "Ӏыхьэр",
+    "en": "the share, portion",
+    "ar": "النصيب",
+    "note_en": "Noun Ӏыхьэ 'share' with the absolutive suffix -р.",
+    "note_ar": "الاسم Ӏыхьэ «نصيب» مع لاحقة الحالة المطلقة -р.",
+    "unsure": false
+   },
+   {
+    "cyr": "хьэм",
+    "en": "the dog (does the eating)",
+    "ar": "الكلب (هو الذي يأكل)",
+    "note_en": "Noun хьэ 'dog' with the ergative suffix -м, marking the doer of the action.",
+    "note_ar": "الاسم хьэ «كلب» مع لاحقة الفاعل -м التي تدل على من يقوم بالفعل.",
+    "unsure": false
+   },
+   {
+    "cyr": "фӀешх",
+    "en": "eats it",
+    "ar": "يأكله",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   }
+  ],
+  "meaning_en": "What belongs to a person is lost when it is left unattended. Attention and steady effort protect one's own portion.",
+  "meaning_ar": "ما يخصّ المرء يضيع إذا تُرك دون عناية. والانتباه والجهد المتواصل يحفظان نصيبه.",
+  "caption": "Бэлэрыгъ и Ӏыхьэр хьэм фӀешх\nThe careless man's share is eaten by the dog. A Circassian proverb on work and patience: what is left unattended is lost.\n\nنصيبُ الغافل يأكله الكلب.\nمثل شركسي عن العمل والصبر: ما يُترك دون عناية يضيع.",
+  "hashtags": [
+   "Circassian",
+   "CircassianProverbs",
+   "Adyghe",
+   "Kabardian",
+   "Proverbs",
+   "Wisdom",
+   "شركس",
+   "الأديغة",
+   "أمثال",
+   "حكمة",
+   "АдыгэЦӀыхуэ",
+   "ПцӀыхьэ"
+  ],
+  "design": {
+   "bg": "#232A63",
+   "bg2": "#0C0E2C",
+   "ink": "#EDEBFF",
+   "accent": "#9DBBFF",
+   "muted": "#B4B3D6",
+   "layout": "split",
+   "font": "display",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"currentColor\" stroke=\"currentColor\"><circle cx=\"200\" cy=\"200\" r=\"170\" fill-opacity=\"0.06\" stroke-opacity=\"0.3\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"200\" r=\"150\" fill=\"none\" stroke-opacity=\"0.2\" stroke-width=\"1\"/><path d=\"M110 285 Q200 355 290 285 Z\" fill-opacity=\"0.8\" stroke=\"none\"/><rect x=\"100\" y=\"277\" width=\"200\" height=\"10\" rx=\"5\" fill-opacity=\"0.9\" stroke=\"none\"/><ellipse cx=\"200\" cy=\"268\" rx=\"60\" ry=\"9\" fill-opacity=\"0.5\" stroke=\"none\"/><ellipse cx=\"185\" cy=\"170\" rx=\"60\" ry=\"30\" fill-opacity=\"0.9\" stroke=\"none\"/><circle cx=\"250\" cy=\"150\" r=\"24\" fill-opacity=\"0.9\" stroke=\"none\"/><polygon points=\"240,134 232,100 254,126\" fill-opacity=\"0.9\" stroke=\"none\"/><polygon points=\"256,128 272,100 276,134\" fill-opacity=\"0.7\" stroke=\"none\"/><ellipse cx=\"282\" cy=\"160\" rx=\"16\" ry=\"11\" fill-opacity=\"0.9\" stroke=\"none\"/><path d=\"M130 160 Q95 130 100 100\" fill=\"none\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-opacity=\"0.9\"/><rect x=\"140\" y=\"185\" width=\"14\" height=\"70\" rx=\"6\" fill-opacity=\"0.9\" stroke=\"none\"/><rect x=\"215\" y=\"185\" width=\"14\" height=\"70\" rx=\"6\" fill-opacity=\"0.9\" stroke=\"none\"/><rect x=\"232\" y=\"175\" width=\"14\" height=\"80\" rx=\"6\" fill-opacity=\"0.7\" stroke=\"none\"/><circle cx=\"256\" cy=\"146\" r=\"3\" fill-opacity=\"0.2\" stroke=\"none\"/><circle cx=\"60\" cy=\"60\" r=\"8\" fill-opacity=\"0.4\" stroke=\"none\"/><circle cx=\"340\" cy=\"60\" r=\"8\" fill-opacity=\"0.4\" stroke=\"none\"/><circle cx=\"60\" cy=\"340\" r=\"8\" fill-opacity=\"0.4\" stroke=\"none\"/><circle cx=\"340\" cy=\"340\" r=\"8\" fill-opacity=\"0.4\" stroke=\"none\"/></g></svg>",
+   "angle": 165,
+   "style": "indigo"
+  }
+ },
+ "caption": "Бэлэрыгъ и Ӏыхьэр хьэм фӀешх\n\nنصيبُ الغافل يأكله الكلب.\nThe careless man's share is eaten by the dog.\n\nБэлэрыгъ и Ӏыхьэр хьэм фӀешх\nThe careless man's share is eaten by the dog. A Circassian proverb on work and patience: what is left unattended is lost.\n\nنصيبُ الغافل يأكله الكلب.\nمثل شركسي عن العمل والصبر: ما يُترك دون عناية يضيع.\n\nKabardian dialect (East Circassian) · اللهجة القباردية (الشركسية الشرقية)\n\n#Circassian #CircassianProverbs #Adyghe #Kabardian #Proverbs #Wisdom #شركس #الأديغة #أمثال #حكمة #АдыгэЦӀыхуэ #ПцӀыхьэ",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
