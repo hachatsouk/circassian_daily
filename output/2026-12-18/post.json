@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-18",
+ "proverb": {
+  "id": 848,
+  "dialect": "adyghe",
+  "circassian": "ЧӀым нахь хьылъэ щыӀэп",
+  "latin": "Ch'ım nah hılhe schı'ep",
+  "english": "Nothing is heavier than the earth.",
+  "arabic": "لا شيء أثقل من التراب.",
+  "theme": "Life, time & fate",
+  "source": "Çerkes Atasözleri [Адыгэ ГущыӀэжъхэр-Псалъэжьхэр], e-book, Adana, 2023, ISBN 978-605-65691-2-8 (PDF supplied by MA)",
+  "other_dialect_form": "ЩӀы нэхъ хьэлъэ щыӀэкъым"
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "ЧӀым",
+    "en": "than the earth",
+    "ar": "من الأرض",
+    "note_en": "Noun чӀы 'earth, soil' with the oblique case suffix -м.",
+    "note_ar": "الاسم чӀы «الأرض، التراب» مع لاحقة الحالة المائلة -м.",
+    "unsure": false
+   },
+   {
+    "cyr": "нахь",
+    "en": "more, than (comparative)",
+    "ar": "أكثر، من (للمقارنة)",
+    "note_en": "Particle that marks comparison, placed after the noun being compared with.",
+    "note_ar": "أداة تدل على المقارنة، تأتي بعد الاسم المقارَن به.",
+    "unsure": false
+   },
+   {
+    "cyr": "хьылъэ",
+    "en": "heavy",
+    "ar": "ثقيل",
+    "note_en": "Adjective meaning 'heavy'.",
+    "note_ar": "صفة بمعنى «ثقيل».",
+    "unsure": false
+   },
+   {
+    "cyr": "щыӀэп",
+    "en": "there is not",
+    "ar": "لا يوجد",
+    "note_en": "Existential verb щыӀэ 'there is' with the negative suffix -п.",
+    "note_ar": "فعل الوجود щыӀэ «يوجد» مع لاحقة النفي -п.",
+    "unsure": false
+   }
+  ],
+  "meaning_en": "The proverb states that nothing is heavier than the earth, making the ground the measure of heaviness. Under the theme of life, time and fate, it points to the weight of the earth that lies beneath all things.",
+  "meaning_ar": "يقرر المثل أنه لا شيء أثقل من الأرض، فيجعلها مقياسًا للثقل. وضمن موضوع الحياة والزمن والقدر، يشير إلى ثقل الأرض التي تقوم عليها كل الأشياء.",
+  "caption": "ЧӀым нахь хьылъэ щыӀэп\nNothing is heavier than the earth.\n\nAn Adyghe proverb on the weight of the ground beneath us. Word by word: чӀы (earth) + нахь (than) + хьылъэ (heavy) + щыӀэп (there is not).\n\nЧӀым нахь хьылъэ щыӀэп\nلا شيء أثقل من التراب.\n\nمثل أديغي عن ثقل الأرض التي نقف عليها.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "CircassianProverbs",
+   "Proverbs",
+   "Adyghebze",
+   "Caucasus",
+   "Wisdom",
+   "الشركس",
+   "الأديغة",
+   "أمثال",
+   "حكمة",
+   "القوقاز"
+  ],
+  "design": {
+   "bg": "#F4ECD8",
+   "bg2": "#E6D7B8",
+   "ink": "#2B2118",
+   "accent": "#9C2F1F",
+   "muted": "#6B5B4A",
+   "layout": "framed",
+   "font": "serif",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g><circle cx=\"290\" cy=\"90\" r=\"36\" fill=\"currentColor\" fill-opacity=\"0.25\"/><circle cx=\"290\" cy=\"90\" r=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"2\"/></g><g><path d=\"M0 250 Q80 190 170 230 T400 220 L400 400 L0 400 Z\" fill=\"currentColor\" fill-opacity=\"0.35\"/><path d=\"M0 290 Q100 245 200 280 T400 270 L400 400 L0 400 Z\" fill=\"currentColor\" fill-opacity=\"0.5\"/><path d=\"M0 330 Q120 300 220 325 T400 318 L400 400 L0 400 Z\" fill=\"currentColor\" fill-opacity=\"0.7\"/><path d=\"M0 368 Q140 345 250 365 T400 360 L400 400 L0 400 Z\" fill=\"currentColor\" fill-opacity=\"0.9\"/></g><g><path d=\"M130 238 Q135 170 205 165 Q270 168 280 238 Z\" fill=\"currentColor\" fill-opacity=\"0.9\"/><path d=\"M160 200 Q185 185 215 190\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.3\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g><line x1=\"60\" y1=\"270\" x2=\"340\" y2=\"270\" stroke=\"currentColor\" stroke-opacity=\"0.3\" stroke-width=\"2\"/><polyline points=\"60,310 90,295 120,310 150,295 180,310 210,295 240,310 270,295 300,310 330,295 360,310\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.4\" stroke-width=\"2\"/></g></svg>",
+   "light": true,
+   "grad": "radial",
+   "style": "parchment"
+  }
+ },
+ "caption": "ЧӀым нахь хьылъэ щыӀэп\n\nلا شيء أثقل من التراب.\nNothing is heavier than the earth.\n\nЧӀым нахь хьылъэ щыӀэп\nNothing is heavier than the earth.\n\nAn Adyghe proverb on the weight of the ground beneath us. Word by word: чӀы (earth) + нахь (than) + хьылъэ (heavy) + щыӀэп (there is not).\n\nЧӀым нахь хьылъэ щыӀэп\nلا شيء أثقل من التراب.\n\nمثل أديغي عن ثقل الأرض التي نقف عليها.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#Circassian #Adyghe #CircassianProverbs #Proverbs #Adyghebze #Caucasus #Wisdom #الشركس #الأديغة #أمثال #حكمة #القوقاز",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
