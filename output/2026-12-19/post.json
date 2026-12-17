@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-19",
+ "proverb": {
+  "id": 454,
+  "dialect": "adyghe",
+  "circassian": "УзымыӀэтыщт къутамэм утемыуцу",
+  "latin": "Uzımı'etıscht qutamem utémıutsu",
+  "english": "Do not stand on a branch that will not bear you.",
+  "arabic": "لا تقف على غصنٍ لا يحملك.",
+  "theme": "Wisdom & knowledge",
+  "source": "Blyagoz & Blyagoz, Русско-адыгейский разговорник (Maykop, 1990), proverb appendix, pp. 277–287 (PDF supplied by MA)",
+  "other_dialect_form": "УзымыӀэтыну къудамэм утемыувэ"
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "УзымыӀэтыщт",
+    "en": "that will not hold you",
+    "ar": "الذي لن يحملك",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "къутамэм",
+    "en": "branch (on the branch)",
+    "ar": "الغصن (على الغصن)",
+    "note_en": "The noun къутамэ 'branch' with the oblique case suffix -м.",
+    "note_ar": "الاسم «къутамэ» (غصن) مع لاحقة الحالة المائلة -м.",
+    "unsure": false
+   },
+   {
+    "cyr": "утемыуцу",
+    "en": "do not stand on it",
+    "ar": "لا تقف عليه",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   }
+  ],
+  "meaning_en": "A person should not rely on support that cannot carry them. The proverb advises judging what is sound before trusting it with one's weight, or one's fortune.",
+  "meaning_ar": "لا ينبغي للمرء أن يعتمد على ما لا يقوى على حمله. ويوصي المثل بالتبصّر في متانة الشيء قبل أن يضع المرء عليه ثقله أو مصيره.",
+  "caption": "Uzımı'etıscht qutamem utémıutsu\nDo not stand on a branch that will not bear you. A Circassian proverb on wisdom: test the ground before trusting it.\n\nلا تقف على غصنٍ لا يحملك.\nمثل شركسي في الحكمة: تثبّت من متانة ما تعتمد عليه.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "CircassianProverbs",
+   "Proverbs",
+   "Wisdom",
+   "AdygeKhabze",
+   "Caucasus",
+   "أمثال",
+   "الشركس",
+   "حكمة",
+   "شركسي",
+   "أديغه"
+  ],
+  "design": {
+   "bg": "#12402F",
+   "bg2": "#071F17",
+   "ink": "#F3EBD3",
+   "accent": "#D4A84B",
+   "muted": "#A9C2B4",
+   "layout": "centered",
+   "font": "display",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 300 C100 280 160 250 220 215 C260 192 300 170 380 150\" stroke-width=\"14\"/><path d=\"M120 268 C130 230 125 200 105 170\" stroke-width=\"7\"/><path d=\"M220 215 C235 175 250 150 245 115\" stroke-width=\"7\"/><path d=\"M300 172 C320 200 335 215 350 245\" stroke-width=\"6\"/><path d=\"M200 205 L212 235 L198 250 L214 275\" stroke-width=\"3\" stroke-opacity=\"0.7\"/></g><g fill=\"currentColor\"><ellipse cx=\"100\" cy=\"160\" rx=\"14\" ry=\"26\" transform=\"rotate(-25 100 160)\" fill-opacity=\"0.8\"/><ellipse cx=\"246\" cy=\"104\" rx=\"14\" ry=\"26\" transform=\"rotate(10 246 104)\" fill-opacity=\"0.8\"/><ellipse cx=\"354\" cy=\"256\" rx=\"13\" ry=\"24\" transform=\"rotate(-30 354 256)\" fill-opacity=\"0.8\"/><ellipse cx=\"380\" cy=\"142\" rx=\"12\" ry=\"22\" transform=\"rotate(60 380 142)\" fill-opacity=\"0.6\"/><ellipse cx=\"60\" cy=\"262\" rx=\"11\" ry=\"20\" transform=\"rotate(70 60 262)\" fill-opacity=\"0.6\"/><polygon points=\"170 372 200 330 230 372\" fill-opacity=\"0.35\"/><circle cx=\"200\" cy=\"312\" r=\"8\" fill-opacity=\"0.5\"/></g></svg>",
+   "angle": 170,
+   "style": "forest"
+  }
+ },
+ "caption": "УзымыӀэтыщт къутамэм утемыуцу\n\nلا تقف على غصنٍ لا يحملك.\nDo not stand on a branch that will not bear you.\n\nUzımı'etıscht qutamem utémıutsu\nDo not stand on a branch that will not bear you. A Circassian proverb on wisdom: test the ground before trusting it.\n\nلا تقف على غصنٍ لا يحملك.\nمثل شركسي في الحكمة: تثبّت من متانة ما تعتمد عليه.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#Circassian #Adyghe #CircassianProverbs #Proverbs #Wisdom #AdygeKhabze #Caucasus #أمثال #الشركس #حكمة #شركسي #أديغه",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
