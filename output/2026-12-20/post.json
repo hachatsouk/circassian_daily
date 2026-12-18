@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-20",
+ "proverb": {
+  "id": 455,
+  "dialect": "adyghe",
+  "circassian": "Сихьэ цакъэрэп, сиш орэп умыӀо",
+  "latin": "Sihe tsaqerep, sish orep umı'o",
+  "english": "Never say, \"My dog does not bite, my horse does not kick.\"",
+  "arabic": "لا تقل: «كلبي لا يعضّ وحصاني لا يرفس».",
+  "theme": "Wisdom & knowledge",
+  "source": "Blyagoz & Blyagoz, Русско-адыгейский разговорник (Maykop, 1990), proverb appendix, pp. 277–287 (PDF supplied by MA)",
+  "other_dialect_form": ""
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Сихьэ",
+    "en": "dog",
+    "ar": "كلبي",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": false
+   },
+   {
+    "cyr": "цакъэрэп",
+    "en": "does not bite",
+    "ar": "لا يعضّ",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "сиш",
+    "en": "horse",
+    "ar": "حصاني",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "орэп",
+    "en": "does not kick",
+    "ar": "لا يرفس",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "умыӀо",
+    "en": "do not say",
+    "ar": "لا تقل",
+    "note_en": "Negative imperative: у- 'you', -мы- negation, Ӏо 'say'.",
+    "note_ar": "صيغة نهي: у- بمعنى «أنت»، و-мы- أداة النفي، والجذر Ӏо بمعنى «قال».",
+    "unsure": false
+   }
+  ],
+  "meaning_en": "One should not boast that one's own dog never bites or one's own horse never kicks. Even the most trusted animals can act unexpectedly, so confident claims call for caution.",
+  "meaning_ar": "لا ينبغي الجزم بأن كلبك لا يعضّ أو أن حصانك لا يرفس. فحتى أقرب الحيوانات قد تفاجئ صاحبها، والثقة المفرطة تستدعي الحذر.",
+  "caption": "Сихьэ цакъэрэп, сиш орэп умыӀо\n\n\n\nلا تقل: «كلبي لا يعضّ وحصاني لا يرفس». مثل شركسي عن الحذر والتواضع: حتى أقرب الرفاق قد يفاجئوننا.",
+  "hashtags": [
+   "CircassianProverbs",
+   "Adyghe",
+   "Circassian",
+   "ProverbOfTheDay",
+   "Wisdom",
+   "Adyga",
+   "Caucasus",
+   "FolkWisdom",
+   "أمثال_شركسية",
+   "الشركس",
+   "حكمة",
+   "أمثال"
+  ],
+  "design": {
+   "bg": "#EEF5F8",
+   "bg2": "#C9DCE6",
+   "ink": "#13303F",
+   "accent": "#1F6F8B",
+   "muted": "#4E6B78",
+   "layout": "split",
+   "font": "sans",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\"><path d=\"M120 340 C70 250 80 90 200 70 C320 90 330 250 280 340\" stroke-width=\"24\" stroke-opacity=\"0.9\"/><path d=\"M150 335 C110 255 118 125 200 105 C282 125 290 255 250 335\" stroke-width=\"3\" stroke-opacity=\"0.4\"/></g><g fill=\"currentColor\"><circle cx=\"94\" cy=\"240\" r=\"5\" fill-opacity=\"0.5\"/><circle cx=\"106\" cy=\"170\" r=\"5\" fill-opacity=\"0.5\"/><circle cx=\"140\" cy=\"110\" r=\"5\" fill-opacity=\"0.5\"/><circle cx=\"306\" cy=\"240\" r=\"5\" fill-opacity=\"0.5\"/><circle cx=\"294\" cy=\"170\" r=\"5\" fill-opacity=\"0.5\"/><circle cx=\"260\" cy=\"110\" r=\"5\" fill-opacity=\"0.5\"/><ellipse cx=\"200\" cy=\"250\" rx=\"38\" ry=\"30\" fill-opacity=\"0.85\"/><ellipse cx=\"150\" cy=\"205\" rx=\"14\" ry=\"18\" fill-opacity=\"0.85\"/><ellipse cx=\"182\" cy=\"178\" rx=\"14\" ry=\"19\" fill-opacity=\"0.85\"/><ellipse cx=\"218\" cy=\"178\" rx=\"14\" ry=\"19\" fill-opacity=\"0.85\"/><ellipse cx=\"250\" cy=\"205\" rx=\"14\" ry=\"18\" fill-opacity=\"0.85\"/></g><g stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"3\"><line x1=\"150\" y1=\"372\" x2=\"250\" y2=\"372\"/></g><polygon points=\"200,358 208,372 200,386 192,372\" fill=\"currentColor\" fill-opacity=\"0.6\"/></svg>",
+   "light": true,
+   "angle": 180,
+   "style": "snow"
+  }
+ },
+ "caption": "Сихьэ цакъэрэп, сиш орэп умыӀо\n\nلا تقل: «كلبي لا يعضّ وحصاني لا يرفس».\nNever say, \"My dog does not bite, my horse does not kick.\"\n\nСихьэ цакъэрэп, сиш орэп умыӀо\n\n\n\nلا تقل: «كلبي لا يعضّ وحصاني لا يرفس». مثل شركسي عن الحذر والتواضع: حتى أقرب الرفاق قد يفاجئوننا.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#CircassianProverbs #Adyghe #Circassian #ProverbOfTheDay #Wisdom #Adyga #Caucasus #FolkWisdom #أمثال_شركسية #الشركس #حكمة #أمثال",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
