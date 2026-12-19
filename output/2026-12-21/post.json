@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-21",
+ "proverb": {
+  "id": 318,
+  "dialect": "kabardian",
+  "circassian": "ПфӀэкӀуэдам щхьэкӀэ умыгъ, къэбгъуэтам умыгуфӀэ",
+  "latin": "Pf'ek'wedam schhek'e umıgh, qebghwetam umıguf'e",
+  "english": "Do not weep over what you have lost, nor rejoice over what you have found.",
+  "arabic": "لا تبكِ على ما ضاع منك، ولا تفرح بما وجدت.",
+  "theme": "Life, time & fate",
+  "source": "Адыгэ псалъэжьхэр, section on counsel, upbringing and knowledge (circassian.ucoz.com)",
+  "other_dialect_form": ""
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "ПфӀэкӀуэдам",
+    "en": "what you have lost",
+    "ar": "ما ضاع منك",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "щхьэкӀэ",
+    "en": "because of, over",
+    "ar": "بسبب، على",
+    "note_en": "Postposition meaning 'because of' or 'for the sake of'.",
+    "note_ar": "أداة تلحق الاسم بمعنى «بسبب» أو «من أجل».",
+    "unsure": false
+   },
+   {
+    "cyr": "умыгъ",
+    "en": "do not weep",
+    "ar": "لا تبكِ",
+    "note_en": "Prohibitive form of гъын 'to weep': у- 'you', мы- negative imperative, root гъ.",
+    "note_ar": "صيغة النهي من الفعل гъын «بكى»: у- «أنت»، мы- أداة النهي، والجذر гъ.",
+    "unsure": false
+   },
+   {
+    "cyr": "къэбгъуэтам",
+    "en": "what you have found",
+    "ar": "ما وجدته",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "умыгуфӀэ",
+    "en": "do not rejoice",
+    "ar": "لا تفرح",
+    "note_en": "Prohibitive form of гуфӀэн 'to rejoice': у- 'you', мы- negative imperative, root гуфӀэ.",
+    "note_ar": "صيغة النهي من الفعل гуфӀэн «فرح»: у- «أنت»، мы- أداة النهي، والجذر гуфӀэ.",
+    "unsure": false
+   }
+  ],
+  "meaning_en": "Loss and gain are both passing states, so neither deserves excessive grief or joy. The proverb teaches steadiness of heart in the face of fortune.",
+  "meaning_ar": "الخسارة والكسب حالان عابران، فلا يستحق أيٌّ منهما حزنًا مفرطًا ولا فرحًا مفرطًا. يعلّم المثل ثبات القلب أمام تقلبات الحظ.",
+  "caption": "ПфӀэкӀуэдам щхьэкӀэ умыгъ, къэбгъуэтам умыгуфӀэ\n\nDo not weep over what you have lost, nor rejoice over what you have found. A Circassian reminder to keep a steady heart as fortune turns.\n\nلا تبكِ على ما ضاع منك، ولا تفرح بما وجدت. تذكير شركسي بأن يبقى القلب ثابتًا مهما تقلبت الأحوال.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "Kabardian",
+   "CircassianProverbs",
+   "ProverbOfTheDay",
+   "Wisdom",
+   "Fate",
+   "الشركس",
+   "أمثال_شركسية",
+   "حكمة",
+   "الأديغة",
+   "الشركسية"
+  ],
+  "design": {
+   "bg": "#86202A",
+   "bg2": "#420B12",
+   "ink": "#FBEFE3",
+   "accent": "#F2C14E",
+   "muted": "#E6BDB4",
+   "layout": "left",
+   "font": "serif",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"200\" y1=\"70\" x2=\"200\" y2=\"330\"/><line x1=\"70\" y1=\"110\" x2=\"330\" y2=\"110\"/><line x1=\"70\" y1=\"110\" x2=\"35\" y2=\"220\" stroke-opacity=\"0.7\" stroke-width=\"3\"/><line x1=\"70\" y1=\"110\" x2=\"105\" y2=\"220\" stroke-opacity=\"0.7\" stroke-width=\"3\"/><line x1=\"330\" y1=\"110\" x2=\"295\" y2=\"220\" stroke-opacity=\"0.7\" stroke-width=\"3\"/><line x1=\"330\" y1=\"110\" x2=\"365\" y2=\"220\" stroke-opacity=\"0.7\" stroke-width=\"3\"/><path d=\"M25 220 Q70 285 115 220 Z\" fill=\"currentColor\" fill-opacity=\"0.25\"/><path d=\"M285 220 Q330 285 375 220 Z\" fill=\"currentColor\" fill-opacity=\"0.25\"/><path d=\"M150 335 L250 335\"/><path d=\"M165 335 L200 312 L235 335\" stroke-opacity=\"0.6\"/></g><circle cx=\"200\" cy=\"62\" r=\"12\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"62\" r=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"3\"/><path d=\"M70 160 C58 180 58 195 70 195 C82 195 82 180 70 160 Z\" fill=\"currentColor\" fill-opacity=\"0.9\"/><circle cx=\"330\" cy=\"190\" r=\"13\" fill=\"currentColor\"/><circle cx=\"330\" cy=\"190\" r=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"3\"/><g fill=\"currentColor\" fill-opacity=\"0.35\"><circle cx=\"60\" cy=\"360\" r=\"5\"/><circle cx=\"80\" cy=\"360\" r=\"5\"/><circle cx=\"100\" cy=\"360\" r=\"5\"/><circle cx=\"300\" cy=\"360\" r=\"5\"/><circle cx=\"320\" cy=\"360\" r=\"5\"/><circle cx=\"340\" cy=\"360\" r=\"5\"/></g></svg>",
+   "angle": 135,
+   "style": "pomegranate"
+  }
+ },
+ "caption": "ПфӀэкӀуэдам щхьэкӀэ умыгъ, къэбгъуэтам умыгуфӀэ\n\nلا تبكِ على ما ضاع منك، ولا تفرح بما وجدت.\nDo not weep over what you have lost, nor rejoice over what you have found.\n\nПфӀэкӀуэдам щхьэкӀэ умыгъ, къэбгъуэтам умыгуфӀэ\n\nDo not weep over what you have lost, nor rejoice over what you have found. A Circassian reminder to keep a steady heart as fortune turns.\n\nلا تبكِ على ما ضاع منك، ولا تفرح بما وجدت. تذكير شركسي بأن يبقى القلب ثابتًا مهما تقلبت الأحوال.\n\nKabardian dialect (East Circassian) · اللهجة القباردية (الشركسية الشرقية)\n\n#Circassian #Adyghe #Kabardian #CircassianProverbs #ProverbOfTheDay #Wisdom #Fate #الشركس #أمثال_شركسية #حكمة #الأديغة #الشركسية",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
