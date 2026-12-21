@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-23",
+ "proverb": {
+  "id": 804,
+  "dialect": "adyghe",
+  "circassian": "Шъоум нахьи чъыер нахь ӀэшӀу",
+  "latin": "Shhoum nahi chhıyer nah 'esh'u",
+  "english": "Sleep is sweeter than honey.",
+  "arabic": "النوم أحلى من العسل.",
+  "theme": "Life, time & fate",
+  "source": "Çerkes Atasözleri [Адыгэ ГущыӀэжъхэр-Псалъэжьхэр], e-book, Adana, 2023, ISBN 978-605-65691-2-8 (PDF supplied by MA)",
+  "other_dialect_form": "Фо нэхърэ жей нэхъ ӀэфӀщ"
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Шъоум",
+    "en": "sleep",
+    "ar": "النوم",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "нахьи",
+    "en": "than",
+    "ar": "من (للمقارنة)",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "чъыер",
+    "en": "honey",
+    "ar": "العسل",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "нахь",
+    "en": "more",
+    "ar": "أكثر",
+    "note_en": "Comparative word meaning \"more\".",
+    "note_ar": "كلمة مقارنة بمعنى «أكثر».",
+    "unsure": false
+   },
+   {
+    "cyr": "ӀэшӀу",
+    "en": "sweet, tasty",
+    "ar": "حلو، لذيذ",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   }
+  ],
+  "meaning_en": "The proverb praises sleep as a pleasure sweeter than even the sweetest things. It values rest as one of life's real comforts.",
+  "meaning_ar": "يمتدح المثل النوم بوصفه لذة أحلى من أحلى الأشياء، ويرى في الراحة نعمة حقيقية من نعم الحياة.",
+  "caption": "Шъоум нахьи чъыер нахь ӀэшӀу\n\nSleep is sweeter than honey. A Circassian proverb on the value of rest.\n\nالنوم أحلى من العسل.\nمثل شركسي عن قيمة الراحة.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "CircassianProverbs",
+   "Proverbs",
+   "ProverbOfTheDay",
+   "Adyghebze",
+   "Caucasus",
+   "Sleep",
+   "الشركس",
+   "أمثال_شركسية",
+   "حكمة",
+   "اللغة_الشركسية"
+  ],
+  "design": {
+   "bg": "#222020",
+   "bg2": "#0E0D0C",
+   "ink": "#F5F0E6",
+   "accent": "#C9A227",
+   "muted": "#A39A8C",
+   "layout": "framed",
+   "font": "display",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"currentColor\" fill-opacity=\"0.9\"><path d=\"M250 50 A70 70 0 1 0 330 150 A56 56 0 1 1 250 50 Z\"/></g><g fill=\"currentColor\" fill-opacity=\"0.8\"><circle cx=\"110\" cy=\"90\" r=\"4\"/><circle cx=\"170\" cy=\"140\" r=\"3\"/><circle cx=\"70\" cy=\"170\" r=\"3\"/><circle cx=\"200\" cy=\"60\" r=\"2.5\"/></g><g fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"3\" stroke-opacity=\"0.9\" stroke-linejoin=\"round\"><polygon points=\"130,230 164.6,250 164.6,290 130,310 95.4,290 95.4,250\"/><polygon points=\"199.3,230 233.9,250 233.9,290 199.3,310 164.7,290 164.7,250\"/><polygon points=\"268.6,230 303.2,250 303.2,290 268.6,310 234,290 234,250\"/></g><g fill=\"currentColor\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"3\" stroke-opacity=\"0.9\" stroke-linejoin=\"round\"><polygon points=\"164.6,290 199.2,310 199.2,350 164.6,370 130,350 130,310\"/><polygon points=\"233.9,290 268.5,310 268.5,350 233.9,370 199.3,350 199.3,310\"/></g><g fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\" stroke-opacity=\"0.6\"><polygon points=\"95.4,290 130,310 130,350 95.4,370 60.8,350 60.8,310\"/><polygon points=\"303.2,290 337.8,310 337.8,350 303.2,370 268.6,350 268.6,310\"/></g></svg>",
+   "grad": "radial",
+   "style": "charcoal"
+  }
+ },
+ "caption": "Шъоум нахьи чъыер нахь ӀэшӀу\n\nالنوم أحلى من العسل.\nSleep is sweeter than honey.\n\nШъоум нахьи чъыер нахь ӀэшӀу\n\nSleep is sweeter than honey. A Circassian proverb on the value of rest.\n\nالنوم أحلى من العسل.\nمثل شركسي عن قيمة الراحة.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#Circassian #Adyghe #CircassianProverbs #Proverbs #ProverbOfTheDay #Adyghebze #Caucasus #Sleep #الشركس #أمثال_شركسية #حكمة #اللغة_الشركسية",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
