@@ -65,7 +65,7 @@ def prepare_day(args, day):
     c = ai.build_content(p, mock=args.mock)
     c["design"] = render.style_for(day, c["design"])                   # a different look every day
     feed = render.slides(p, c, render.FEED)
-    tall = render.slides(p, c, render.TALL)
+    tall = render.obs_slides(ob, day, render.TALL) if ob else render.slides(p, c, render.TALL)   # on a Circassian day the reel and story are about the day
     feed_files = [folder / f"slide_{i:02d}.jpg" for i in range(1, len(feed) + 1)]
     tall_files = [folder / f"frame_{i:02d}.jpg" for i in range(1, len(tall) + 1)]
     render.screenshot(feed, feed_files, render.FEED)
@@ -170,7 +170,7 @@ def publish_day(args, day):
     ids = json.loads(bfile.read_text(encoding="utf-8")) if bfile.exists() else {}      # pieces already with Buffer
     pieces = [
         ("carousel", "post", post["caption"], [{"image": {"url": u, "metadata": {"altText": alt}}} for u in slides]),
-        ("reel", "reel", post["caption"], [{"video": {"url": reel}}]),
+        ("reel", "reel", obs["caption"] if obs else post["caption"], [{"video": {"url": reel}}]),
         ("story", "story", "", [{"image": {"url": story, "metadata": {"altText": alt}}}]),
     ]
     if obs:                                            # the post about the day, later the same day
