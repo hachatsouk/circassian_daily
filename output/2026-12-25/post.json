@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-25",
+ "proverb": {
+  "id": 784,
+  "dialect": "adyghe",
+  "circassian": "Уидэхагъэ урымыпагэу, уиӀофшӀагъэ рыпаг",
+  "latin": "Widexaghe urımıpageu, wi'ofsh'aghe rıpag",
+  "english": "Do not pride yourself on your beauty; pride yourself on your work.",
+  "arabic": "لا تفتخر بجمالك، بل افتخر بعملك.",
+  "theme": "Honour & character",
+  "source": "Çerkes Atasözleri [Адыгэ ГущыӀэжъхэр-Псалъэжьхэр], e-book, Adana, 2023, ISBN 978-605-65691-2-8 (PDF supplied by MA)",
+  "other_dialect_form": "Уи дахагъэм уримыпагэу, уи лэжьыгъэм ирипагэ"
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Уидэхагъэ",
+    "en": "your beauty",
+    "ar": "جمالك",
+    "note_en": "Possessive prefix уи- 'your' plus дэхагъэ 'beauty', formed from дэха 'beautiful' with the noun suffix -гъэ.",
+    "note_ar": "البادئة الملكية уи- بمعنى «ك/خاصتك» مع дэхагъэ «جمال»، المشتقة من дэха «جميل» بلاحقة الاسم -гъэ.",
+    "unsure": false
+   },
+   {
+    "cyr": "урымыпагэу",
+    "en": "do not take pride",
+    "ar": "لا تفتخر",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "уиӀофшӀагъэ",
+    "en": "your accomplished work",
+    "ar": "عملك المُنجَز",
+    "note_en": "Possessive prefix уи- 'your' plus Іофшіагъэ 'work done', from Іоф 'work' and шІагъэ 'made, done'.",
+    "note_ar": "البادئة الملكية уи- بمعنى «ك/خاصتك» مع Іофшіагъэ «العمل المُنجَز»، من Іоф «عمل» وшІагъэ «مصنوع، مُنجَز».",
+    "unsure": false
+   },
+   {
+    "cyr": "рыпаг",
+    "en": "take pride in it",
+    "ar": "افتخر به",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   }
+  ],
+  "meaning_en": "Beauty is a gift and not an achievement, so it is no ground for pride. A person's worth lies in the work they do.",
+  "meaning_ar": "الجمال هبة وليس إنجازًا، فلا يصحّ الافتخار به. وقيمة الإنسان في عمله الذي ينجزه.",
+  "caption": "Do not pride yourself on your beauty; pride yourself on your work. A Circassian proverb on honour and character.\n\nلا تفتخر بجمالك، بل افتخر بعملك. مثل شركسي عن الشرف والخلق.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "CircassianProverbs",
+   "Proverbs",
+   "Wisdom",
+   "Character",
+   "شركسي",
+   "الأديغة",
+   "أمثال",
+   "حكمة",
+   "الشركس",
+   "Adyga"
+  ],
+  "design": {
+   "bg": "#232A63",
+   "bg2": "#0C0E2C",
+   "ink": "#EDEBFF",
+   "accent": "#9DBBFF",
+   "muted": "#B4B3D6",
+   "layout": "split",
+   "font": "display",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g><polygon points=\"100,335 112,347 305,172 293,160\" fill=\"currentColor\" fill-opacity=\"0.55\"/><polygon points=\"268,142 332,206 354,184 290,120\" fill=\"currentColor\" fill-opacity=\"0.55\"/><rect x=\"190\" y=\"250\" width=\"20\" height=\"95\" rx=\"8\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"160\" r=\"95\" fill=\"currentColor\" fill-opacity=\"0.12\"/><circle cx=\"200\" cy=\"160\" r=\"95\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"9\"/><circle cx=\"200\" cy=\"160\" r=\"72\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"3\"/><polygon points=\"200,110 208,152 250,160 208,168 200,210 192,168 150,160 192,152\" fill=\"currentColor\" fill-opacity=\"0.8\"/><circle cx=\"200\" cy=\"360\" r=\"6\" fill=\"currentColor\"/><circle cx=\"170\" cy=\"360\" r=\"4\" fill=\"currentColor\" fill-opacity=\"0.6\"/><circle cx=\"230\" cy=\"360\" r=\"4\" fill=\"currentColor\" fill-opacity=\"0.6\"/></g></svg>",
+   "angle": 165,
+   "style": "indigo"
+  }
+ },
+ "caption": "Уидэхагъэ урымыпагэу, уиӀофшӀагъэ рыпаг\n\nلا تفتخر بجمالك، بل افتخر بعملك.\nDo not pride yourself on your beauty; pride yourself on your work.\n\nDo not pride yourself on your beauty; pride yourself on your work. A Circassian proverb on honour and character.\n\nلا تفتخر بجمالك، بل افتخر بعملك. مثل شركسي عن الشرف والخلق.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#Circassian #Adyghe #CircassianProverbs #Proverbs #Wisdom #Character #شركسي #الأديغة #أمثال #حكمة #الشركس #Adyga",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
