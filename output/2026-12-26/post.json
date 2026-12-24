@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-26",
+ "proverb": {
+  "id": 745,
+  "dialect": "adyghe",
+  "circassian": "Ныбджэгъунчъэр лыем фэд",
+  "latin": "Nıbjeghunchher lıyem fed",
+  "english": "He who has no friend is as one who has no one at all.",
+  "arabic": "من لا صديق له كمن لا أحد له.",
+  "theme": "Friendship & enmity",
+  "source": "Çerkes Atasözleri [Адыгэ ГущыӀэжъхэр-Псалъэжьхэр], e-book, Adana, 2023, ISBN 978-605-65691-2-8 (PDF supplied by MA)",
+  "other_dialect_form": "Ныбжьэгъуншэр зеиншэ пэлъытэщ"
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Ныбджэгъунчъэр",
+    "en": "the friendless one",
+    "ar": "من لا صديق له",
+    "note_en": "Built from ныбджэгъу 'friend' with the privative suffix -нчъэ 'without' and the absolutive ending -р.",
+    "note_ar": "مبنية من ныбджэгъу «صديق» مع اللاحقة السالبة -нчъэ «بدون» وعلامة الحالة المطلقة -р.",
+    "unsure": false
+   },
+   {
+    "cyr": "лыем",
+    "en": "a person, someone",
+    "ar": "شخص، أحد",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "фэд",
+    "en": "is like, resembles",
+    "ar": "يشبه، مثل",
+    "note_en": "Verb meaning 'is like' or 'resembles'.",
+    "note_ar": "فعل بمعنى «يشبه» أو «مثل».",
+    "unsure": false
+   }
+  ],
+  "meaning_en": "A person without friends is left alone in the world, as though no one stood beside them. The proverb teaches that friendship is what gives a person a place among others.",
+  "meaning_ar": "من لا صديق له يبقى وحيدًا في هذه الدنيا كأن لا أحد معه. تعلّم الحكمة أن الصداقة هي ما يمنح الإنسان مكانه بين الناس.",
+  "caption": "Ныбджэгъунчъэр лыем фэд\nNıbjeghunchher lıyem fed\n\nHe who has no friend is as one who has no one at all.\n\nA Circassian proverb on friendship and the worth of true companions.\n\nныбджэгъунчъэр лыем фэд\nمن لا صديق له كمن لا أحد له.\n\nمثل شركسي عن الصداقة وقيمة الرفقاء الحقيقيين.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "CircassianProverbs",
+   "Proverb",
+   "Friendship",
+   "الشركس",
+   "أمثال_شركسية",
+   "الصداقة",
+   "حكمة",
+   "Адыгэ",
+   "Нарт",
+   "CircassianCulture"
+  ],
+  "design": {
+   "bg": "#F4ECD8",
+   "bg2": "#E6D7B8",
+   "ink": "#2B2118",
+   "accent": "#9C2F1F",
+   "muted": "#6B5B4A",
+   "layout": "framed",
+   "font": "serif",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g><circle cx=\"200\" cy=\"200\" r=\"150\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"200\" r=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.15\" stroke-width=\"1\" stroke-dasharray=\"4 8\"/><line x1=\"40\" y1=\"320\" x2=\"360\" y2=\"320\" stroke=\"currentColor\" stroke-opacity=\"0.6\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"150\" r=\"22\" fill=\"currentColor\"/><path d=\"M170 320 L176 185 Q200 172 224 185 L230 320 Z\" fill=\"currentColor\"/><circle cx=\"90\" cy=\"205\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.15\"/><path d=\"M70 320 L74 228 Q90 220 106 228 L110 320 Z\" fill=\"currentColor\" fill-opacity=\"0.15\"/><circle cx=\"310\" cy=\"205\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.15\"/><path d=\"M290 320 L294 228 Q310 220 326 228 L330 320 Z\" fill=\"currentColor\" fill-opacity=\"0.15\"/><polygon points=\"200,52 208,68 192,68\" fill=\"currentColor\" fill-opacity=\"0.5\"/><polygon points=\"200,348 208,332 192,332\" fill=\"currentColor\" fill-opacity=\"0.5\"/></g></svg>",
+   "light": true,
+   "grad": "radial",
+   "style": "parchment"
+  }
+ },
+ "caption": "Ныбджэгъунчъэр лыем фэд\n\nمن لا صديق له كمن لا أحد له.\nHe who has no friend is as one who has no one at all.\n\nНыбджэгъунчъэр лыем фэд\nNıbjeghunchher lıyem fed\n\nHe who has no friend is as one who has no one at all.\n\nA Circassian proverb on friendship and the worth of true companions.\n\nныбджэгъунчъэр лыем фэд\nمن لا صديق له كمن لا أحد له.\n\nمثل شركسي عن الصداقة وقيمة الرفقاء الحقيقيين.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#Circassian #Adyghe #CircassianProverbs #Proverb #Friendship #الشركس #أمثال_شركسية #الصداقة #حكمة #Адыгэ #Нарт #CircassianCulture",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
