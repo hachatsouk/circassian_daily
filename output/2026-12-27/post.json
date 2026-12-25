@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-27",
+ "proverb": {
+  "id": 586,
+  "dialect": "adyghe",
+  "circassian": "Шъхьэм жэр илӀыкӀу",
+  "latin": "Shhhem zher il'ık'u",
+  "english": "The mouth is the head's envoy.",
+  "arabic": "الفم رسولُ الرأس.",
+  "theme": "Speech & silence",
+  "source": "أمثال شركسية / Адыгэ Гушыӏэжъыхэр, International Circassian Club (adiga.org), 2008 (PDF supplied by MA)",
+  "other_dialect_form": ""
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Шъхьэм",
+    "en": "of the head",
+    "ar": "للرأس",
+    "note_en": "Built on шъхьэ 'head' with the oblique case suffix -м.",
+    "note_ar": "مبنية على «шъхьэ» أي «رأس» مع لاحقة الحالة المائلة -м.",
+    "unsure": false
+   },
+   {
+    "cyr": "жэр",
+    "en": "the mouth",
+    "ar": "الفم",
+    "note_en": "Built on жэ 'mouth' with the absolutive case suffix -р.",
+    "note_ar": "مبنية على «жэ» أي «فم» مع لاحقة الحالة المطلقة -р.",
+    "unsure": false
+   },
+   {
+    "cyr": "илӀыкӀу",
+    "en": "is its envoy",
+    "ar": "هو رسوله",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   }
+  ],
+  "meaning_en": "The mouth speaks on behalf of the head, so words carry a person's thoughts out into the world. Speech should therefore be considered with care.",
+  "meaning_ar": "الفم ينطق نيابةً عن الرأس، فالكلمات تحمل أفكار الإنسان إلى العالم. لذلك ينبغي التفكير في الكلام بعناية.",
+  "caption": "Шъхьэм жэр илӀыкӀу\nThe mouth is the head's envoy.\n\nالفم رسولُ الرأس. الكلمات تحمل أفكارنا إلى الناس، فلنتكلم بعناية.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "CircassianProverbs",
+   "Proverbs",
+   "SpeechAndSilence",
+   "Wisdom",
+   "Caucasus",
+   "AdygheKhabze",
+   "شركسي",
+   "أمثال_شركسية",
+   "حكمة",
+   "القوقاز"
+  ],
+  "design": {
+   "bg": "#12402F",
+   "bg2": "#071F17",
+   "ink": "#F3EBD3",
+   "accent": "#D4A84B",
+   "muted": "#A9C2B4",
+   "layout": "centered",
+   "font": "display",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M90 320 L90 250 C45 215 50 120 125 90 C200 65 265 110 255 175 L282 212 L256 222 L258 248 C258 285 225 305 190 305 L190 320 Z\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke-opacity=\"0.9\"/><path d=\"M232 252 Q248 258 262 250\" stroke-opacity=\"0.9\"/><circle cx=\"195\" cy=\"160\" r=\"7\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M285 235 Q305 252 285 270\" stroke-opacity=\"0.8\"/><path d=\"M303 222 Q335 252 303 284\" stroke-opacity=\"0.6\"/><path d=\"M321 209 Q365 252 321 298\" stroke-opacity=\"0.4\"/><path d=\"M130 135 Q160 115 195 125\" stroke-opacity=\"0.5\"/></g><circle cx=\"130\" cy=\"200\" r=\"10\" fill=\"currentColor\" fill-opacity=\"0.35\"/><circle cx=\"110\" cy=\"170\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.25\"/><rect x=\"60\" y=\"345\" width=\"280\" height=\"6\" fill=\"currentColor\" fill-opacity=\"0.3\"/></svg>",
+   "angle": 170,
+   "style": "forest"
+  }
+ },
+ "caption": "Шъхьэм жэр илӀыкӀу\n\nالفم رسولُ الرأس.\nThe mouth is the head's envoy.\n\nШъхьэм жэр илӀыкӀу\nThe mouth is the head's envoy.\n\nالفم رسولُ الرأس. الكلمات تحمل أفكارنا إلى الناس، فلنتكلم بعناية.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#Circassian #Adyghe #CircassianProverbs #Proverbs #SpeechAndSilence #Wisdom #Caucasus #AdygheKhabze #شركسي #أمثال_شركسية #حكمة #القوقاز",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
