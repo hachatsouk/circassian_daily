@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-28",
+ "proverb": {
+  "id": 413,
+  "dialect": "adyghe",
+  "circassian": "Зэмызэгъ зэрылъ унагъор тхьамыкӀагъу",
+  "latin": "Zemızegh zerılh unaghor thamık'aghu",
+  "english": "Wretched is the household where discord lives.",
+  "arabic": "البيت الذي يسكنه الخلاف بيتٌ تعيس.",
+  "theme": "Family",
+  "source": "Blyagoz & Blyagoz, Русско-адыгейский разговорник (Maykop, 1990), proverb appendix, pp. 277–287 (PDF supplied by MA)",
+  "other_dialect_form": ""
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Зэмызэгъ",
+    "en": "discord, disagreement",
+    "ar": "الخلاف، الشقاق",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "зэрылъ",
+    "en": "where it dwells",
+    "ar": "حيث يقيم",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "унагъор",
+    "en": "the household",
+    "ar": "البيت، الأسرة",
+    "note_en": "The noun унагъо means household or family; the suffix -р marks the definite absolutive form.",
+    "note_ar": "الاسم унагъо يعني الأسرة أو البيت، واللاحقة -р تدل على صيغة المطلق المعرّف.",
+    "unsure": false
+   },
+   {
+    "cyr": "тхьамыкӀагъу",
+    "en": "wretched, unhappy",
+    "ar": "تعيس، بائس",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   }
+  ],
+  "meaning_en": "A home where discord lives is a wretched one, whatever its wealth. Peace and agreement are the foundation of a family's happiness.",
+  "meaning_ar": "البيت الذي يسكنه الخلاف بيت تعيس مهما بلغ غناه. فالوفاق والسلام أساس سعادة الأسرة.",
+  "caption": "Зэмызэгъ зэрылъ унагъор тхьамыкӀагъу\n\nWretched is the household where discord lives. A Circassian proverb on family peace, the true wealth of a home.\n\nالبيت الذي يسكنه الخلاف بيتٌ تعيس. مثل شركسي عن السلام الأسري، وهو الثروة الحقيقية للبيت.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "CircassianProverbs",
+   "Proverbs",
+   "FamilyWisdom",
+   "Family",
+   "Adyga",
+   "Caucasus",
+   "أمثال",
+   "أمثال_شركسية",
+   "الشركس",
+   "حكمة"
+  ],
+  "design": {
+   "bg": "#EEF5F8",
+   "bg2": "#C9DCE6",
+   "ink": "#13303F",
+   "accent": "#1F6F8B",
+   "muted": "#4E6B78",
+   "layout": "split",
+   "font": "sans",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"60,190 200,70 340,190\" fill=\"currentColor\" fill-opacity=\"0.15\"/><rect x=\"90\" y=\"190\" width=\"220\" height=\"150\" fill=\"currentColor\" fill-opacity=\"0.08\"/><polyline points=\"210,70 190,120 215,160 185,210 215,260 190,340\" stroke-opacity=\"0.9\" stroke-width=\"6\"/></g><rect x=\"120\" y=\"250\" width=\"45\" height=\"90\" fill=\"currentColor\" fill-opacity=\"0.35\"/><rect x=\"245\" y=\"225\" width=\"40\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.35\"/><circle cx=\"200\" cy=\"40\" r=\"10\" fill=\"currentColor\" fill-opacity=\"0.6\"/><line x1=\"40\" y1=\"350\" x2=\"360\" y2=\"350\" stroke=\"currentColor\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-opacity=\"0.6\"/><polyline points=\"140,370 200,380 260,370\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-opacity=\"0.4\" stroke-linecap=\"round\"/></svg>",
+   "light": true,
+   "angle": 180,
+   "style": "snow"
+  }
+ },
+ "caption": "Зэмызэгъ зэрылъ унагъор тхьамыкӀагъу\n\nالبيت الذي يسكنه الخلاف بيتٌ تعيس.\nWretched is the household where discord lives.\n\nЗэмызэгъ зэрылъ унагъор тхьамыкӀагъу\n\nWretched is the household where discord lives. A Circassian proverb on family peace, the true wealth of a home.\n\nالبيت الذي يسكنه الخلاف بيتٌ تعيس. مثل شركسي عن السلام الأسري، وهو الثروة الحقيقية للبيت.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#Circassian #Adyghe #CircassianProverbs #Proverbs #FamilyWisdom #Family #Adyga #Caucasus #أمثال #أمثال_شركسية #الشركس #حكمة",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
