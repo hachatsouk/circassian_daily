@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-29",
+ "proverb": {
+  "id": 975,
+  "dialect": "adyghe",
+  "circassian": "Жъым игущыӀэ кӀалэм иакъыл текӀо",
+  "latin": "Zhhım iguschı'e k'alem iaqıl ték'o",
+  "english": "The elder's word outweighs the younger's wit.",
+  "arabic": "كلمةُ الشيخ تغلب عقلَ الشابّ.",
+  "theme": "Wisdom & knowledge",
+  "source": "Çerkes Atasözleri [Адыгэ ГущыӀэжъхэр-Псалъэжьхэр], e-book, Adana, 2023, ISBN 978-605-65691-2-8 (PDF supplied by MA)",
+  "other_dialect_form": ""
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Жъым",
+    "en": "the elder's",
+    "ar": "الشيخ / الكبير",
+    "note_en": "Oblique-case form (-м) of жъы 'old', used here as a noun meaning 'the elder'.",
+    "note_ar": "صيغة الحالة المائلة (-м) من «жъы» أي «عجوز/مسن»، وتُستعمل هنا اسمًا بمعنى «الشيخ».",
+    "unsure": false
+   },
+   {
+    "cyr": "игущыӀэ",
+    "en": "his word",
+    "ar": "كلمته",
+    "note_en": "The possessive prefix и- 'his/her' joined to гущыӀэ 'word, speech'.",
+    "note_ar": "البادئة الدالة على الملكية «и-» أي «له/لها» متصلة بكلمة «гущыӀэ» أي «كلمة، كلام».",
+    "unsure": false
+   },
+   {
+    "cyr": "кӀалэм",
+    "en": "the young man's",
+    "ar": "الفتى",
+    "note_en": "Oblique-case form (-м) of кӀалэ 'boy, young man'.",
+    "note_ar": "صيغة الحالة المائلة (-м) من «кӀалэ» أي «فتى، شاب».",
+    "unsure": false
+   },
+   {
+    "cyr": "иакъыл",
+    "en": "his wit",
+    "ar": "عقله",
+    "note_en": "The possessive prefix и- 'his/her' joined to акъыл 'mind, wit'.",
+    "note_ar": "البادئة الدالة على الملكية «и-» أي «له/لها» متصلة بكلمة «акъыл» أي «عقل، فطنة».",
+    "unsure": false
+   },
+   {
+    "cyr": "текӀо",
+    "en": "outweighs, prevails over",
+    "ar": "يغلب، يتفوق على",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   }
+  ],
+  "meaning_en": "The counsel of an experienced elder carries more weight than the quick cleverness of youth. The proverb honours the wisdom that comes with years of living.",
+  "meaning_ar": "كلمة الشيخ صاحب التجربة أثقل وزنًا من ذكاء الشباب وسرعة بديهتهم. ويُكرّم المثل الحكمة التي تأتي مع سنوات العمر.",
+  "caption": "Жъым игущыӀэ кӀалэм иакъыл текӀо\n\nThe elder's word outweighs the younger's wit. A Circassian proverb on the wisdom that comes with years.\n\nكلمةُ الشيخ تغلب عقلَ الشابّ.\nمثل شركسي عن الحكمة التي تأتي مع السنين.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "CircassianProverbs",
+   "Proverbs",
+   "Wisdom",
+   "ElderWisdom",
+   "Adyga",
+   "Caucasus",
+   "شركس",
+   "الشركس",
+   "أمثال_شركسية",
+   "حكمة"
+  ],
+  "design": {
+   "bg": "#86202A",
+   "bg2": "#420B12",
+   "ink": "#FBEFE3",
+   "accent": "#F2C14E",
+   "muted": "#E6BDB4",
+   "layout": "left",
+   "font": "serif",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g><circle cx=\"290\" cy=\"90\" r=\"34\" fill=\"currentColor\" fill-opacity=\"0.25\"/><circle cx=\"290\" cy=\"90\" r=\"20\" fill=\"currentColor\" fill-opacity=\"0.35\"/><path d=\"M0 330 Q100 300 200 325 T400 320 L400 400 L0 400 Z\" fill=\"currentColor\" fill-opacity=\"0.2\"/><line x1=\"20\" y1=\"335\" x2=\"380\" y2=\"335\" stroke=\"currentColor\" stroke-opacity=\"0.6\" stroke-width=\"3\"/><path d=\"M135 335 C145 290 150 260 140 215 C132 185 120 170 105 150 L118 148 C130 160 138 170 146 185 C146 160 142 140 134 120 L148 124 C158 145 162 165 164 190 C170 165 180 150 196 138 L200 150 C184 165 176 185 174 215 C172 260 178 295 190 335 Z\" fill=\"currentColor\" fill-opacity=\"0.85\"/><circle cx=\"115\" cy=\"125\" r=\"42\" fill=\"currentColor\" fill-opacity=\"0.55\"/><circle cx=\"165\" cy=\"90\" r=\"50\" fill=\"currentColor\" fill-opacity=\"0.6\"/><circle cx=\"215\" cy=\"125\" r=\"42\" fill=\"currentColor\" fill-opacity=\"0.55\"/><circle cx=\"165\" cy=\"140\" r=\"38\" fill=\"currentColor\" fill-opacity=\"0.7\"/><circle cx=\"140\" cy=\"100\" r=\"10\" fill=\"currentColor\" fill-opacity=\"0.25\"/><circle cx=\"190\" cy=\"110\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.25\"/><path d=\"M290 335 C290 315 291 300 292 280\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M292 295 C275 292 262 280 258 264 C276 266 288 276 292 295 Z\" fill=\"currentColor\" fill-opacity=\"0.8\"/><path d=\"M292 282 C308 278 320 266 324 250 C306 252 295 262 292 282 Z\" fill=\"currentColor\" fill-opacity=\"0.8\"/><polyline points=\"40 365 70 365 85 352 100 365 130 365\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"3\"/><polyline points=\"270 365 300 365 315 352 330 365 360 365\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"3\"/></g></svg>",
+   "angle": 135,
+   "style": "pomegranate"
+  }
+ },
+ "caption": "Жъым игущыӀэ кӀалэм иакъыл текӀо\n\nكلمةُ الشيخ تغلب عقلَ الشابّ.\nThe elder's word outweighs the younger's wit.\n\nЖъым игущыӀэ кӀалэм иакъыл текӀо\n\nThe elder's word outweighs the younger's wit. A Circassian proverb on the wisdom that comes with years.\n\nكلمةُ الشيخ تغلب عقلَ الشابّ.\nمثل شركسي عن الحكمة التي تأتي مع السنين.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#Circassian #Adyghe #CircassianProverbs #Proverbs #Wisdom #ElderWisdom #Adyga #Caucasus #شركس #الشركس #أمثال_شركسية #حكمة",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
