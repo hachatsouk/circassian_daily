@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-31",
+ "proverb": {
+  "id": 400,
+  "dialect": "adyghe",
+  "circassian": "Лэжьэгъум сихьэ цӀыфы хъугъагъот аӀо",
+  "latin": "Lezcheghum sihe ts'ıfı khughaghot a'o",
+  "english": "At harvest time they say: \"If only my dog were a man.\"",
+  "arabic": "في موسم العمل يقولون: «ليت كلبي كان إنسانًا».",
+  "theme": "Work & patience",
+  "source": "Blyagoz & Blyagoz, Русско-адыгейский разговорник (Maykop, 1990), proverb appendix, pp. 277–287 (PDF supplied by MA)",
+  "other_dialect_form": ""
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Лэжьэгъум",
+    "en": "at work time",
+    "ar": "في وقت العمل",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "сихьэ",
+    "en": "dog",
+    "ar": "كلبي",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": false
+   },
+   {
+    "cyr": "цӀыфы",
+    "en": "a person, a man",
+    "ar": "إنسان",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "хъугъагъот",
+    "en": "would that it had become",
+    "ar": "لو أنه صار",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "аӀо",
+    "en": "they say",
+    "ar": "يقولون",
+    "note_en": "Form of the verb Ӏон (\"to say\") with the third-person plural prefix а-.",
+    "note_ar": "صيغة من الفعل Ӏон («قال») مع بادئة الجمع الغائب а-.",
+    "unsure": false
+   }
+  ],
+  "meaning_en": "When work is pressing, people long for more helping hands, even wishing a dog were a man. The proverb points to how much a busy season depends on those who can work.",
+  "meaning_ar": "حين يشتدّ العمل يتمنّى الناس المزيد من الأيدي العاملة، حتى إنهم يتمنّون أن يكون الكلب إنسانًا. يشير المثل إلى حاجة موسم العمل إلى من يقدرون على العمل.",
+  "caption": "A Circassian proverb about the weight of work and the value of helping hands.\n\nفي موسم العمل يقولون: «ليت كلبي كان إنسانًا».\nمثل شركسي عن ثقل العمل وقيمة الأيدي العاملة.",
+  "hashtags": [
+   "Circassian",
+   "Adyghe",
+   "CircassianProverbs",
+   "Proverbs",
+   "Harvest",
+   "WorkAndPatience",
+   "Caucasus",
+   "الشركس",
+   "أمثال",
+   "حكمة",
+   "الأديغة",
+   "адыгэбзэ"
+  ],
+  "design": {
+   "bg": "#222020",
+   "bg2": "#0E0D0C",
+   "ink": "#F5F0E6",
+   "accent": "#C9A227",
+   "muted": "#A39A8C",
+   "layout": "framed",
+   "font": "display",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"290\" cy=\"90\" r=\"42\" fill=\"currentColor\" fill-opacity=\"0.25\"/><circle cx=\"290\" cy=\"90\" r=\"28\" fill=\"currentColor\" fill-opacity=\"0.35\"/><rect x=\"20\" y=\"375\" width=\"360\" height=\"6\" fill=\"currentColor\" fill-opacity=\"0.6\"/><g stroke=\"currentColor\" stroke-width=\"4\" stroke-opacity=\"0.9\"><line x1=\"90\" y1=\"378\" x2=\"90\" y2=\"150\"/><line x1=\"160\" y1=\"378\" x2=\"160\" y2=\"110\"/><line x1=\"230\" y1=\"378\" x2=\"230\" y2=\"170\"/></g><g fill=\"currentColor\" fill-opacity=\"0.85\"><ellipse cx=\"82\" cy=\"190\" rx=\"7\" ry=\"15\"/><ellipse cx=\"98\" cy=\"190\" rx=\"7\" ry=\"15\"/><ellipse cx=\"82\" cy=\"220\" rx=\"7\" ry=\"15\"/><ellipse cx=\"98\" cy=\"220\" rx=\"7\" ry=\"15\"/><ellipse cx=\"82\" cy=\"250\" rx=\"7\" ry=\"15\"/><ellipse cx=\"98\" cy=\"250\" rx=\"7\" ry=\"15\"/><ellipse cx=\"90\" cy=\"150\" rx=\"7\" ry=\"16\"/><ellipse cx=\"152\" cy=\"150\" rx=\"7\" ry=\"15\"/><ellipse cx=\"168\" cy=\"150\" rx=\"7\" ry=\"15\"/><ellipse cx=\"152\" cy=\"180\" rx=\"7\" ry=\"15\"/><ellipse cx=\"168\" cy=\"180\" rx=\"7\" ry=\"15\"/><ellipse cx=\"152\" cy=\"210\" rx=\"7\" ry=\"15\"/><ellipse cx=\"168\" cy=\"210\" rx=\"7\" ry=\"15\"/><ellipse cx=\"160\" cy=\"108\" rx=\"7\" ry=\"16\"/><ellipse cx=\"222\" cy=\"210\" rx=\"7\" ry=\"15\"/><ellipse cx=\"238\" cy=\"210\" rx=\"7\" ry=\"15\"/><ellipse cx=\"222\" cy=\"240\" rx=\"7\" ry=\"15\"/><ellipse cx=\"238\" cy=\"240\" rx=\"7\" ry=\"15\"/><ellipse cx=\"222\" cy=\"270\" rx=\"7\" ry=\"15\"/><ellipse cx=\"238\" cy=\"270\" rx=\"7\" ry=\"15\"/><ellipse cx=\"230\" cy=\"168\" rx=\"7\" ry=\"16\"/></g><g fill=\"currentColor\"><ellipse cx=\"320\" cy=\"338\" rx=\"32\" ry=\"24\"/><circle cx=\"292\" cy=\"298\" r=\"18\"/><ellipse cx=\"276\" cy=\"304\" rx=\"10\" ry=\"7\"/><polygon points=\"282,284 272,262 296,280\"/><rect x=\"298\" y=\"345\" width=\"10\" height=\"30\"/><rect x=\"330\" y=\"345\" width=\"10\" height=\"30\"/></g><path d=\"M348 330 Q372 320 366 292\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>",
+   "grad": "radial",
+   "style": "charcoal"
+  }
+ },
+ "caption": "Лэжьэгъум сихьэ цӀыфы хъугъагъот аӀо\n\nفي موسم العمل يقولون: «ليت كلبي كان إنسانًا».\nAt harvest time they say: \"If only my dog were a man.\"\n\nA Circassian proverb about the weight of work and the value of helping hands.\n\nفي موسم العمل يقولون: «ليت كلبي كان إنسانًا».\nمثل شركسي عن ثقل العمل وقيمة الأيدي العاملة.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#Circassian #Adyghe #CircassianProverbs #Proverbs #Harvest #WorkAndPatience #Caucasus #الشركس #أمثال #حكمة #الأديغة #адыгэбзэ",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
