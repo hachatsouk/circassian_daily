@@ -1,0 +1,81 @@
+{
+ "date": "2027-01-02",
+ "proverb": {
+  "id": 356,
+  "dialect": "kabardian",
+  "circassian": "Умылъэгъуам щыхьэт утемыхъуэ",
+  "latin": "Umılheghwam schıhet utémıkhwe",
+  "english": "Do not bear witness to what you have not seen.",
+  "arabic": "لا تشهد على ما لم ترَ.",
+  "theme": "Truth & lies",
+  "source": "Адыгэ псалъэжьхэр, section on counsel, upbringing and knowledge (circassian.ucoz.com)",
+  "other_dialect_form": "Умылъэгъугъэм шыхьатэу утемыуцу"
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Умылъэгъуам",
+    "en": "what you have not seen",
+    "ar": "ما لم تَرَه",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "щыхьэт",
+    "en": "witness, testimony",
+    "ar": "شاهد، شهادة",
+    "note_en": "Noun meaning \"witness\" or \"testimony\".",
+    "note_ar": "اسم بمعنى «شاهد» أو «شهادة».",
+    "unsure": false
+   },
+   {
+    "cyr": "утемыхъуэ",
+    "en": "do not become",
+    "ar": "لا تكن",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   }
+  ],
+  "meaning_en": "A person should testify only to what he has seen with his own eyes. Speaking about what one has not witnessed leads to false testimony and injustice.",
+  "meaning_ar": "لا ينبغي للمرء أن يشهد إلا بما رآه بعينيه. فالكلام فيما لم يشهده صاحبه يقود إلى شهادة زور وظلم.",
+  "caption": "Umılheghwam schıhet utémıkhwe\nУмылъэгъуам щыхьэт утемыхъуэ\n\"Do not bear witness to what you have not seen.\" A Circassian proverb on honesty: speak only of what your own eyes have seen.\n\nلا تشهد على ما لم ترَ.\nمثل شركسي عن الصدق: لا تتكلم إلا بما رأته عيناك.",
+  "hashtags": [
+   "CircassianProverbs",
+   "Adyghe",
+   "Kabardian",
+   "Circassian",
+   "ProverbOfTheDay",
+   "TruthAndLies",
+   "Adyghabze",
+   "Caucasus",
+   "أمثال_شركسية",
+   "الشركس",
+   "حكمة_اليوم",
+   "الصدق"
+  ],
+  "design": {
+   "bg": "#232A63",
+   "bg2": "#0C0E2C",
+   "ink": "#EDEBFF",
+   "accent": "#9DBBFF",
+   "muted": "#B4B3D6",
+   "layout": "split",
+   "font": "display",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40 200 Q200 70 360 200 Q200 330 40 200 Z\" stroke-opacity=\"0.95\"/><path d=\"M85 200 Q200 110 315 200\" stroke-opacity=\"0.35\" stroke-width=\"4\"/><path d=\"M85 200 Q200 290 315 200\" stroke-opacity=\"0.35\" stroke-width=\"4\"/></g><circle cx=\"200\" cy=\"200\" r=\"58\" fill=\"currentColor\" fill-opacity=\"0.25\"/><circle cx=\"200\" cy=\"200\" r=\"58\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\"/><circle cx=\"200\" cy=\"200\" r=\"26\" fill=\"currentColor\"/><circle cx=\"214\" cy=\"186\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.4\"/><g stroke=\"currentColor\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-opacity=\"0.6\"><line x1=\"200\" y1=\"40\" x2=\"200\" y2=\"72\"/><line x1=\"120\" y1=\"62\" x2=\"134\" y2=\"90\"/><line x1=\"280\" y1=\"62\" x2=\"266\" y2=\"90\"/><line x1=\"60\" y1=\"110\" x2=\"84\" y2=\"130\"/><line x1=\"340\" y1=\"110\" x2=\"316\" y2=\"130\"/></g><g fill=\"currentColor\" fill-opacity=\"0.7\"><polygon points=\"200,350 212,365 200,380 188,365\"/><polygon points=\"150,358 158,367 150,376 142,367\"/><polygon points=\"250,358 258,367 250,376 242,367\"/></g></svg>",
+   "angle": 165,
+   "style": "indigo"
+  }
+ },
+ "caption": "Умылъэгъуам щыхьэт утемыхъуэ\n\nلا تشهد على ما لم ترَ.\nDo not bear witness to what you have not seen.\n\nUmılheghwam schıhet utémıkhwe\nУмылъэгъуам щыхьэт утемыхъуэ\n\"Do not bear witness to what you have not seen.\" A Circassian proverb on honesty: speak only of what your own eyes have seen.\n\nلا تشهد على ما لم ترَ.\nمثل شركسي عن الصدق: لا تتكلم إلا بما رأته عيناك.\n\nKabardian dialect (East Circassian) · اللهجة القباردية (الشركسية الشرقية)\n\n#CircassianProverbs #Adyghe #Kabardian #Circassian #ProverbOfTheDay #TruthAndLies #Adyghabze #Caucasus #أمثال_شركسية #الشركس #حكمة_اليوم #الصدق",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
