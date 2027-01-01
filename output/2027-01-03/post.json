@@ -1,0 +1,91 @@
+{
+ "date": "2027-01-03",
+ "proverb": {
+  "id": 625,
+  "dialect": "adyghe",
+  "circassian": "Гукъао зимыӀэм пкӀыхьыпӀэшӀу елъэгъу",
+  "latin": "Guqao zimı'em pk'ıhıp'esh'u yelheghu",
+  "english": "He who has no sorrow dreams sweet dreams.",
+  "arabic": "من لا همَّ له يرى أحلامًا جميلة.",
+  "theme": "Life, time & fate",
+  "source": "Çerkes Atasözleri [Адыгэ ГущыӀэжъхэр-Псалъэжьхэр], e-book, Adana, 2023, ISBN 978-605-65691-2-8 (PDF supplied by MA)",
+  "other_dialect_form": "Гукъеуэ зимыӀэм пщӀыхьэпӀэфӀ елъагъу"
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "Гукъао",
+    "en": "sorrow, grief, worry",
+    "ar": "همّ، حزن",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "зимыӀэм",
+    "en": "he who has none",
+    "ar": "من لا يملك",
+    "note_en": "Relative verb form: зи- 'whose', мы- negation, Ӏэ 'to be present', -м oblique case.",
+    "note_ar": "صيغة فعلية موصولة: зи- «الذي له»، мы- للنفي، Ӏэ «يوجد»، والنهاية -м علامة الحالة المائلة.",
+    "unsure": false
+   },
+   {
+    "cyr": "пкӀыхьыпӀэшӀу",
+    "en": "sweet, good dreams",
+    "ar": "أحلام جميلة",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "елъэгъу",
+    "en": "sees",
+    "ar": "يرى",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   }
+  ],
+  "meaning_en": "A person free of sorrow sleeps peacefully and sees sweet dreams. The proverb links a light heart with untroubled rest.",
+  "meaning_ar": "من خلا قلبه من الهمّ نام هانئًا ورأى أحلامًا جميلة. يربط المثل بين القلب الخفيف والراحة الهادئة.",
+  "caption": "Guqao zimı'em pk'ıhıp'esh'u yelheghu\nHe who has no sorrow dreams sweet dreams.\nA light heart brings a quiet night.\n\nГукъао зимыӀэм пкӀыхьыпӀэшӀу елъэгъу\nمن لا همَّ له يرى أحلامًا جميلة.\nالقلب الخفيف يجلب ليلًا هادئًا.",
+  "hashtags": [
+   "CircassianProverbs",
+   "Adyghe",
+   "Circassian",
+   "Proverbs",
+   "Wisdom",
+   "Dreams",
+   "ShapsugLanguage",
+   "الشركس",
+   "أمثال_شركسية",
+   "حكمة",
+   "أحلام",
+   "القوقاز"
+  ],
+  "design": {
+   "bg": "#F4ECD8",
+   "bg2": "#E6D7B8",
+   "ink": "#2B2118",
+   "accent": "#9C2F1F",
+   "muted": "#6B5B4A",
+   "layout": "framed",
+   "font": "serif",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><g><path d=\"M250 60 A140 140 0 1 0 340 270 A115 115 0 1 1 250 60 Z\" fill=\"currentColor\" fill-opacity=\"0.9\"/><circle cx=\"290\" cy=\"110\" r=\"4\" fill=\"currentColor\"/><circle cx=\"335\" cy=\"160\" r=\"3\" fill=\"currentColor\" fill-opacity=\"0.8\"/><circle cx=\"110\" cy=\"90\" r=\"3\" fill=\"currentColor\" fill-opacity=\"0.8\"/><circle cx=\"70\" cy=\"160\" r=\"2.5\" fill=\"currentColor\" fill-opacity=\"0.6\"/><polygon points=\"200,40 205,55 220,55 208,64 213,79 200,70 187,79 192,64 180,55 195,55\" fill=\"currentColor\" fill-opacity=\"0.85\"/><polygon points=\"330,210 333,219 342,219 335,225 338,234 330,228 322,234 325,225 318,219 327,219\" fill=\"currentColor\" fill-opacity=\"0.7\"/><ellipse cx=\"140\" cy=\"300\" rx=\"70\" ry=\"22\" fill=\"currentColor\" fill-opacity=\"0.35\"/><ellipse cx=\"190\" cy=\"285\" rx=\"50\" ry=\"24\" fill=\"currentColor\" fill-opacity=\"0.35\"/><ellipse cx=\"100\" cy=\"290\" rx=\"40\" ry=\"18\" fill=\"currentColor\" fill-opacity=\"0.35\"/><rect x=\"60\" y=\"335\" width=\"280\" height=\"6\" fill=\"currentColor\" fill-opacity=\"0.5\"/><polyline points=\"60,355 90,370 120,355 150,370 180,355 210,370 240,355 270,370 300,355 330,370\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.6\" stroke-width=\"3\"/></g></svg>",
+   "light": true,
+   "grad": "radial",
+   "style": "parchment"
+  }
+ },
+ "caption": "Гукъао зимыӀэм пкӀыхьыпӀэшӀу елъэгъу\n\nمن لا همَّ له يرى أحلامًا جميلة.\nHe who has no sorrow dreams sweet dreams.\n\nGuqao zimı'em pk'ıhıp'esh'u yelheghu\nHe who has no sorrow dreams sweet dreams.\nA light heart brings a quiet night.\n\nГукъао зимыӀэм пкӀыхьыпӀэшӀу елъэгъу\nمن لا همَّ له يرى أحلامًا جميلة.\nالقلب الخفيف يجلب ليلًا هادئًا.\n\nAdyghe dialect (West Circassian) · اللهجة الأديغية (الشركسية الغربية)\n\n#CircassianProverbs #Adyghe #Circassian #Proverbs #Wisdom #Dreams #ShapsugLanguage #الشركس #أمثال_شركسية #حكمة #أحلام #القوقاز",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
