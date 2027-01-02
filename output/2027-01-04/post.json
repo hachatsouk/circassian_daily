@@ -1,0 +1,89 @@
+{
+ "date": "2027-01-04",
+ "proverb": {
+  "id": 293,
+  "dialect": "kabardian",
+  "circassian": "МафӀэм уримыджэгу - пӀэщӀэкӀмэ, пхуэубыдыжынкъым",
+  "latin": "Maf'em urimıjegu - p'esch'ek'me, pxweubıdızhınqım",
+  "english": "Do not play with fire: once it slips from your hand, you will not catch it again.",
+  "arabic": "لا تلعب بالنار؛ إن أفلتت منك فلن تمسكها ثانية.",
+  "theme": "Wisdom & knowledge",
+  "source": "Адыгэ псалъэжьхэр, section on counsel, upbringing and knowledge (circassian.ucoz.com)",
+  "other_dialect_form": ""
+ },
+ "content": {
+  "words": [
+   {
+    "cyr": "МафӀэм",
+    "en": "with fire",
+    "ar": "بالنار",
+    "note_en": "Noun мафӀэ 'fire' with the oblique case suffix -м.",
+    "note_ar": "الاسم مафӀэ بمعنى «نار» مع لاحقة الحالة المائلة -м.",
+    "unsure": false
+   },
+   {
+    "cyr": "уримыджэгу",
+    "en": "do not play",
+    "ar": "لا تلعب",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "пӀэщӀэкӀмэ",
+    "en": "if it slips away",
+    "ar": "إن أفلتت منك",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   },
+   {
+    "cyr": "пхуэубыдыжынкъым",
+    "en": "you will not catch it again",
+    "ar": "لن تمسكها ثانية",
+    "note_en": "",
+    "note_ar": "",
+    "unsure": true
+   }
+  ],
+  "meaning_en": "Fire must not be treated as a toy. Once a dangerous thing escapes control, it cannot be brought back, so caution has to come before the risk.",
+  "meaning_ar": "لا يُعامَل الخطر كلعبة. فإذا خرج الأمر الخطير عن السيطرة تعذّرت استعادته، لذا يجب الحذر قبل المجازفة.",
+  "caption": "Do not play with fire: once it slips from your hand, you will not catch it again.\n\nМафӀэм уримыджэгу - пӀэщӀэкӀмэ, пхуэубыдыжынкъым\n\nلا تلعب بالنار؛ إن أفلتت منك فلن تمسكها ثانية.\n\nمَثَل شركسي عن الحذر والحكمة.",
+  "hashtags": [
+   "Circassian",
+   "CircassianProverbs",
+   "Kabardian",
+   "Adyghe",
+   "Адыгэбзэ",
+   "Proverbs",
+   "Wisdom",
+   "Caucasus",
+   "الشركس",
+   "أمثال_شركسية",
+   "حكمة"
+  ],
+  "design": {
+   "bg": "#12402F",
+   "bg2": "#071F17",
+   "ink": "#F3EBD3",
+   "accent": "#D4A84B",
+   "muted": "#A9C2B4",
+   "layout": "centered",
+   "font": "display",
+   "motif_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"200\" cy=\"200\" r=\"185\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"200\" r=\"170\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.15\" stroke-width=\"1\"/><path d=\"M200 40 C230 110 310 150 300 250 C295 320 250 360 200 360 C150 360 105 320 100 250 C95 190 140 160 160 110 C175 140 185 150 200 150 C210 110 195 80 200 40 Z\" fill=\"currentColor\" fill-opacity=\"0.85\"/><path d=\"M200 170 C225 215 260 240 252 290 C248 325 225 345 200 345 C175 345 152 325 148 290 C142 250 180 225 200 170 Z\" fill=\"currentColor\" fill-opacity=\"0.35\"/><path d=\"M200 240 C215 265 232 280 228 305 C226 322 213 332 200 332 C187 332 174 322 172 305 C168 280 188 265 200 240 Z\" fill=\"currentColor\" fill-opacity=\"0.6\"/><line x1=\"110\" y1=\"372\" x2=\"290\" y2=\"340\" stroke=\"currentColor\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-opacity=\"0.7\"/><line x1=\"110\" y1=\"340\" x2=\"290\" y2=\"372\" stroke=\"currentColor\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-opacity=\"0.7\"/><circle cx=\"320\" cy=\"120\" r=\"5\" fill=\"currentColor\" fill-opacity=\"0.7\"/><circle cx=\"82\" cy=\"150\" r=\"4\" fill=\"currentColor\" fill-opacity=\"0.6\"/><circle cx=\"290\" cy=\"70\" r=\"3\" fill=\"currentColor\" fill-opacity=\"0.6\"/><circle cx=\"120\" cy=\"80\" r=\"3\" fill=\"currentColor\" fill-opacity=\"0.5\"/></svg>",
+   "angle": 170,
+   "style": "forest"
+  }
+ },
+ "caption": "МафӀэм уримыджэгу - пӀэщӀэкӀмэ, пхуэубыдыжынкъым\n\nلا تلعب بالنار؛ إن أفلتت منك فلن تمسكها ثانية.\nDo not play with fire: once it slips from your hand, you will not catch it again.\n\nDo not play with fire: once it slips from your hand, you will not catch it again.\n\nМафӀэм уримыджэгу - пӀэщӀэкӀмэ, пхуэубыдыжынкъым\n\nلا تلعب بالنار؛ إن أفلتت منك فلن تمسكها ثانية.\n\nمَثَل شركسي عن الحذر والحكمة.\n\nKabardian dialect (East Circassian) · اللهجة القباردية (الشركسية الشرقية)\n\n#Circassian #CircassianProverbs #Kabardian #Adyghe #Адыгэбзэ #Proverbs #Wisdom #Caucasus #الشركس #أمثال_شركسية #حكمة",
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg"
+ ],
+ "story": "story.jpg",
+ "reel": "reel.mp4"
+}
